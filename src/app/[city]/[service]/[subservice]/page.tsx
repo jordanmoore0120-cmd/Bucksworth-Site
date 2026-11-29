@@ -101,7 +101,20 @@ const SUB_META: Record<string, string> = {
   "buckeye-az/pest-and-termite/rodent-exclusion": "Rodent and pack rat exclusion in Buckeye, AZ for homes in Verrado, Tartesso, Sundance and Festival Ranch. We remove rats and mice, then seal the gaps they use. Call (480) 422-8388.",
   "goodyear-az/pest-and-termite/bee-wasp-removal": "Bee and wasp removal in Goodyear, AZ: hives in walls, eaves and meter boxes, plus wasp nests, from Estrella Mountain Ranch and Canyon Trails to Palm Valley. Call (480) 422-8388.",
   "casa-grande-az/pest-and-termite/termite-treatment": "Termite inspection and treatment in Casa Grande, AZ, from older homes Downtown to Mission Royale and Coyote Ranch. Inspection first, then a treatment plan. Call (480) 422-8388.",
-  "san-tan-valley-az/pest-and-termite/bee-wasp-removal": "Bee and wasp removal in San Tan Valley, AZ: hives in block walls, meter boxes and eaves, plus wasp nests, from Johnson Ranch and Bella Via to Pecan Creek. Call (480) 422-8388.",
+  "san-tan-valley-az/pest-and-termite/bee-wasp-removal": "Bee and wasp removal in San Tan Valley, AZ: hives in block walls, meter boxes and eaves, plus wasp nests, from Johnson Ranch and Circle Cross Ranch to Pecan Creek. Call (480) 422-8388.",
+  /* 2026-11-29 (site-tasks 54 + 56, GSC striking-distance 2026-11-08, 0-1 clicks each): San Tan Valley scorpion pos 21.6 /
+     485 imp, Apache Junction scorpion pos 20.4 / 332 imp (both Pinal, both already had a local-notes section but the generic
+     meta), Scottsdale roach pos 24.7 / 440, Peoria rodent exclusion pos 17.3 / 366, Scottsdale bed bug pos 18.4 / 333, Peoria
+     bed bug pos 20.1 / 331, Buckeye lawn fertilization pos 17.2 / 400, Green Valley pre-emergent pos 17.6 / 368. Names from
+     neighborhoods.ts; no neighborhood-level ZIPs; city ZIPs from cities.ts. */
+  "san-tan-valley-az/pest-and-termite/scorpion-control": "Bark scorpion control in San Tan Valley, AZ for newer homes in Johnson Ranch, Pecan Creek and Circle Cross Ranch near San Tan Mountain Regional Park. Call (480) 422-8388.",
+  "apache-junction-az/pest-and-termite/scorpion-control": "Bark scorpion control in Apache Junction, AZ for homes below the Superstition Mountains, from Gold Canyon to the Apache Trail. We treat and seal entry points. Call (480) 422-8388.",
+  "scottsdale-az/pest-and-termite/roach-elimination": "Roach control in Scottsdale, AZ for American and German roaches, from older homes in Old Town to McCormick Ranch and Gainey Ranch. Inspection first. Call (480) 422-8388.",
+  "peoria-az/pest-and-termite/rodent-exclusion": "Rodent and pack rat exclusion in Peoria, AZ, from older homes in Old Town Peoria to Vistancia near Lake Pleasant. We remove rats and mice, then seal the gaps. Call (480) 422-8388.",
+  "scottsdale-az/pest-and-termite/bed-bug-treatment": "Bed bug treatment in Scottsdale, AZ for homes, condos and rentals from Old Town to North Scottsdale. We inspect first, then treat and follow up. Call (480) 422-8388.",
+  "peoria-az/pest-and-termite/bed-bug-treatment": "Bed bug treatment in Peoria, AZ for homes and rentals from Old Town Peoria to Vistancia and Terramar. We inspect first, then treat and follow up. Call (480) 422-8388.",
+  "buckeye-az/weed-and-lawn-care/lawn-fertilization": "Lawn fertilization in Buckeye, AZ 85326 and 85396 for Bermuda lawns in Verrado, Sundance and Festival Ranch, timed to desert heat and growth. Call (480) 422-8388.",
+  "green-valley-az/weed-and-lawn-care/pre-emergent-weed-control": "Pre-emergent weed control in Green Valley, AZ 85614 and 85622 for gravel yards and desert landscaping, timed ahead of monsoon and winter rains. Call (520) 284-9930.",
 };
 
 export async function generateMetadata({

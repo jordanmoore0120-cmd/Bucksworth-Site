@@ -743,5 +743,28 @@
       "/queen-creek-az/weed-and-lawn-care/weed-and-feed-program (pos 15.9)",
       "/mesa-az/weed-and-lawn-care (pos 16.0)"
     ]
+  },
+  {
+    "date": "2026-11-29",
+    "slug": "what-is-a-desert-hairy-scorpion-what-coolidge-homeowners-should-know-about-the-giant-hairy-scorpion",
+    "city": "coolidge-az",
+    "vertical": "pest-and-termite",
+    "sub_service": "scorpion-control",
+    "target_question": "what is a desert hairy scorpion (desert hairy scorpion / giant hairy scorpion)",
+    "az_volume": 1000,
+    "queue_rank": null,
+    "source": "Live DataForSEO Google Ads search volume, location Arizona, pulled 2026-11-29 (45 keywords, $0.09): 'desert hairy scorpion' AZ 1,000/mo avg (Jul/Sep/Oct 2026 1,600; Jan 2026 390). Other candidates: 'jumping spider' 8,100 and 'cellar spider' 1,900 (spider ID intent, many spider posts nearby), 'pigeon' 5,400 (no service fit), 'kangaroo rat' 2,900 (wild native rodent, no service fit), 'tumbleweed' 2,400 (topic-check exit 1: Tumbleweed Park posts), 'black widow bite' 2,400 / 'brown widow spider' 1,600 (existing widow posts), 'scorpion sting' 1,600 (3 existing sting posts), 'london rocket' 320 (Jan 880) and 'cheeseweed' 210 (Jan 590) kept for a winter weed post. blog-queue.json exhausted (dated 11-08).",
+    "money_page_linked": "/coolidge-az/pest-and-termite/scorpion-control",
+    "serp_type": "informational (live DataForSEO SERP 2026-11-29, 'desert hairy scorpion', Phoenix mobile: knowledge graph, AI Overview, PAA, video, perspectives; organic = Wikipedia, iNaturalist, exotic-pet care sites, LA Zoo, a pet seller). No pest company ranks; blog post matches the identification intent.",
+    "gate": "topic-check 'desert hairy scorpion' and 'giant desert centipede'-style checks exit 0. 0 blog titles/slugs contain hairy scorpion / Hadrurus; 0 H2/H3 in any data file mention 'hairy'; nothing in gsc-ranking-map or cannibalization.json. Coolidge has 2 older templated scorpion-control posts (04-17, 07-11) about prevention, not identification of this species; the historic-district one is linked.",
+    "information_gain": "Side-by-side ID table (hairy vs bark scorpion) built only from UA AZ1768 facts, the AZ1768 point that hairy scorpions eat bark scorpions, and a month-by-month Arizona search-volume table (DataForSEO) matched to the scorpion season; Coolidge/Pinal farmland-edge local angle.",
+    "primary_source": "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1768-2018.pdf (downloaded and read 2026-11-29)",
+    "words": 1910,
+    "internal_links": 12,
+    "striking_distance_linked": [
+      "/coolidge-az (pos 23.8)",
+      "/florence-az/pest-and-termite (pos 9.2)",
+      "/casa-grande-az (pos 19.5)"
+    ]
   }
 ]

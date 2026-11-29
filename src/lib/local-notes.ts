@@ -16,7 +16,7 @@ const NOTES: Record<string, ContentBlock> = {
   "san-tan-valley-az/pest-and-termite/scorpion-control": {
     heading: "What We See on Scorpion Calls in San Tan Valley",
     paragraphs: [
-      "San Tan Valley is mostly newer construction built on former desert floor, and that changes the scorpion problem. In Bella Via (85143), building has displaced scorpion populations that now shelter in fresh block walls, landscape rock and utility boxes. Johnson Ranch (85143) backs onto desert washes that act as travel routes, and Pecan Creek (85140) borders open desert on the east side. Homes close to San Tan Mountain Regional Park and Goldmine Mountain see the most migration. On these homes we check weep holes, garage door seals and plumbing penetrations carefully, and we re-inspect the perimeter after monsoon storms.",
+      "San Tan Valley is mostly newer construction built on former desert floor, and that changes the scorpion problem. In Circle Cross Ranch, building has displaced scorpion populations that now shelter in fresh block walls, landscape rock and utility boxes. Johnson Ranch (85143) backs onto desert washes that act as travel routes, and Pecan Creek (85140) borders open desert on the east side. Homes close to San Tan Mountain Regional Park and Goldmine Mountain see the most migration. On these homes we check weep holes, garage door seals and plumbing penetrations carefully, and we re-inspect the perimeter after monsoon storms.",
     ],
   },
   "mesa-az/pest-and-termite/mosquito-control": {
@@ -145,7 +145,34 @@ const NOTES: Record<string, ContentBlock> = {
   "san-tan-valley-az/pest-and-termite/bee-wasp-removal": {
     heading: "What We See on Bee and Wasp Calls in San Tan Valley",
     paragraphs: [
-      "San Tan Valley is mostly newer homes built on former desert floor, and bees move in wherever they find a dry cavity and water nearby. In Johnson Ranch and Bella Via, we find hives in block wall gaps, meter boxes and the roof eaves of newer homes. In Pecan Creek on the east side, and on lots near San Tan Mountain Regional Park and Goldmine Mountain, swarms come in from the open desert in spring, and paper wasps build under patio covers and in garage corners all summer. Bees in Arizona can be defensive, so don't spray, plug or knock down a hive yourself. We find where the bees go in, remove the hive or nest, treat the spot and point out the gaps to seal so a new swarm is less likely to move in.",
+      "San Tan Valley is mostly newer homes built on former desert floor, and bees move in wherever they find a dry cavity and water nearby. In Johnson Ranch and Circle Cross Ranch, we find hives in block wall gaps, meter boxes and the roof eaves of newer homes. In Pecan Creek on the east side, and on lots near San Tan Mountain Regional Park and Goldmine Mountain, swarms come in from the open desert in spring, and paper wasps build under patio covers and in garage corners all summer. Bees in Arizona can be defensive, so don't spray, plug or knock down a hive yourself. We find where the bees go in, remove the hive or nest, treat the spot and point out the gaps to seal so a new swarm is less likely to move in.",
+    ],
+  },
+  /* 2026-11-29 (site-tasks 55-56): city sections for Scottsdale roach, Peoria rodent exclusion, Buckeye lawn fertilization
+     and Green Valley pre-emergent (GSC striking-distance 2026-11-08). Neighborhood names from neighborhoods.ts, no
+     neighborhood-level ZIPs. */
+  "scottsdale-az/pest-and-termite/roach-elimination": {
+    heading: "What We See on Roach Calls in Scottsdale",
+    paragraphs: [
+      "Scottsdale roach calls split by the age of the house. In Old Town Scottsdale, older construction and older drain and sewer lines give American roaches an easy way up through floor drains, laundry rooms and garages, especially on hot summer nights. Around McCormick Ranch and Gainey Ranch, mature trees, lakes and heavy landscaping keep mulch and irrigated beds damp, so we find roaches sheltering in planters and block-wall gaps right next to the house. German roaches are a different problem: they ride in on boxes, appliances and secondhand furniture and live in kitchens and bathrooms, in any neighborhood. We figure out which roach you have first, because the treatment and the fixes are not the same.",
+    ],
+  },
+  "peoria-az/pest-and-termite/rodent-exclusion": {
+    heading: "What We See on Rodent Calls in Peoria",
+    paragraphs: [
+      "Peoria rodent calls come from two kinds of neighborhoods. In Old Town Peoria, older homes have more gaps around roof lines, vents and utility lines, and roof rats use citrus trees and overgrown vines to reach them. In North Peoria, in Vistancia, Westwing Mountain and the Lake Pleasant Heights area, homes sit next to open desert, and pack rats move into block walls, landscape rock and parked cars. Terramar's mature landscaping in central Peoria gives rodents cover close to the house. On every exclusion job we find how they get in, remove the rodents, then seal the gaps with materials they can't chew through, so the problem doesn't come back next season.",
+    ],
+  },
+  "buckeye-az/weed-and-lawn-care/lawn-fertilization": {
+    heading: "What We See on Lawn Calls in Buckeye",
+    paragraphs: [
+      "Most Buckeye lawns are Bermuda grass on newer lots in Verrado, Sundance, Tartesso and Festival Ranch, and many of those yards sit on soil that was raw desert a few years ago. That soil holds little organic matter, so a new lawn needs regular feeding to fill in. Bermuda grows hardest in the heat and goes dormant and brown when winter nights turn cold, so we time fertilizer to active growth instead of the calendar, and we adjust when a yard is overseeded with winter ryegrass. Before we feed a lawn, we look at watering, mowing height and any weeds, because fertilizer on a weedy or underwatered lawn feeds the problem too.",
+    ],
+  },
+  "green-valley-az/weed-and-lawn-care/pre-emergent-weed-control": {
+    heading: "What We See on Weed Calls in Green Valley",
+    paragraphs: [
+      "Most Green Valley yards are gravel and desert landscaping, not lawns, from the established neighborhoods around the Green Valley Recreation centers to the semi-rural lots in Desert Hills and the Continental area. Weeds there come in two waves: one after the summer monsoon rains and one after winter rains. Pre-emergent works by stopping seeds as they sprout, so timing matters more than anything. It has to be down and watered in before each wave of rain, or the weeds are already up. We apply it across gravel beds, along walls and in the edges where weeds start, and we spot-treat anything that already came up.",
     ],
   },
 };

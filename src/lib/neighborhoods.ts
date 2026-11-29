@@ -186,7 +186,7 @@ export const NEIGHBORHOODS: Record<string, CityNeighborhoods> = {
     neighborhoods: [
       { name: "Johnson Ranch", zips: ["85143"], desc: "Master-planned community where homes back up to desert washes and scorpion habitat." },
       { name: "Pecan Creek", zips: ["85140"], desc: "Growing neighborhood on the east side with desert-adjacent pest challenges." },
-      { name: "Bella Via", zips: ["85143"], desc: "Newer San Tan community built on former desert floor with displaced scorpion populations." },
+      { name: "Circle Cross Ranch", zips: [], desc: "Newer master-planned San Tan Valley community where construction has displaced scorpion populations into fresh block walls and landscape rock." },
     ],
     landmarks: ["San Tan Mountain Regional Park", "Goldmine Mountain", "Ironwood Drive corridor"],
   },
