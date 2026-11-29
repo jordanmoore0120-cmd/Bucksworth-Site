@@ -4,6 +4,41 @@ Mark an item done by changing `[ ]` to `[x]` and adding the commit SHA. Viktor r
 
 ## Open
 
+- [ ] **2026-11-29 · Coolidge desert-hairy-scorpion guide: qualify absolute sting-safety assurance** (48d21dd)
+  - `/blog/what-is-a-desert-hairy-scorpion-what-coolidge-homeowners-should-know-about-the-giant-hairy-scorpion`, FAQ "Is a desert hairy scorpion sting deadly?": "Not for healthy adults" is an absolute assurance not established by the cited source. Keep the useful distinction that this species has mild venom, but remove/qualify the categorical no-fatality claim. AZ1768 p. 1 says each individual has a unique response, and p. 6 says a very small number of people may have venom allergies with life-threatening effects. Keep the Poison Control number and immediate emergency escalation. Primary PDF opened in full: https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1768-2018.pdf . Keep the discussion educational, not individualized medical advice.
+  - Other measured checks pass: 1,911 words, 10 H2s, 6 FAQs, 2 visually reviewed accurately described residential-treatment photos, 2 tables, 12 internal destinations all HTTP 200 including the money page. Live 200/self-canonical/indexable, price-free parseable JSON-LD, approved business phone plus legitimate Poison Control/911 references. All 104 source passages, image alts and inherited Article caption match live. No prior hairy-scorpion/Hadrurus title or target-question match or saved GSC query; five latest other Coolidge pest outlines are distinct. Claude's logged fresh demand/SERP values were not independently re-pulled by Viktor.
+  - Preserve URL, title and publication date.
+
+- [ ] **2026-11-29 · Inherited San Tan Valley blog locality: 23 live articles still group Mesa's Bella Via into San Tan Valley** (follow-through on 48d21dd)
+  - The source/template corrections are verified live on the pest/weed hubs and bee/wasp/scorpion service pages. However, the inherited blog bodies below still contain the misplaced neighborhood; all 23 returned 200 and the phrase was confirmed inside each live article. This is an existing archive issue, not introduced by today's post.
+  - Remove/correct the erroneous city/neighborhood and ZIP associations in each body, excerpt and any factually affected display title, keeping each article's established service/topic. Review job stories individually: do not simply swap a customer's location to Circle Cross Ranch or invent a replacement anecdote. Leave genuine Mesa references accurate and explicitly separate from San Tan Valley.
+  - Preserve every URL/slug, published date, canonical/indexing decision and schema identity. Some of these legacy articles intentionally have noindex + a money-page canonical; this locality correction does not authorize promotion, consolidation, redirects or a new topic.
+  - Evidence: City of Mesa's neighborhood record https://gis.mesaaz.gov/mesaaz/rest/services/Neighborhoods/Neighborhoods/FeatureServer/0/11811?f=pjson and FirstService's explicit "Bella Via in Mesa, Arizona" https://www.fsresidential.com/arizona/news-events/press-releases/firstservice-residential-now-managing-bella-via/ .
+  - Exact affected slugs under `/blog/`:
+    - `emergency-ac-repair-in-san-tan-valley-why-85142-homes-cant-wait-in-this-heat`
+    - `prevent-ac-breakdowns-in-san-tan-valley-maintenance-strategies-for-circle-cross-`
+    - `fix-your-san-tan-valley-ductwork-lower-bills-and-better-comfort-for-the-85143-ar`
+    - `why-scorpions-love-san-tan-valley-homes-and-how-to-stop-them-a-guide-for-bella-v`
+    - `bermuda-free-living-in-san-tan-valley-year-round-control-for-the-85142-area`
+    - `why-diy-roach-sprays-fail-in-san-tan-valley-what-bella-via-residents-should-do-i`
+    - `smart-thermostat-installation-and-setup-in-san-tan-valley-serving-85142-homeowne`
+    - `why-store-bought-ant-sprays-fail-in-san-tan-valley-what-bella-via-residents-shou-2`
+    - `weed-and-feed-programs-in-san-tan-valley-custom-plans-for-85142-area-lawns-and-y`
+    - `why-spiders-love-san-tan-valley-homes-and-what-bella-via-residents-can-do-about-`
+    - `weed-prevention-in-san-tan-valley-pre-emergent-strategies-for-85142-properties`
+    - `the-san-tan-valley-homeowners-guide-to-rodent-exclusion-protect-your-bella-via-p`
+    - `why-weeds-keep-coming-back-in-san-tan-valley-and-how-post-emergent-treatment-sto`
+    - `professional-gravel-yard-service-in-san-tan-valley-expert-care-for-bella-via-lan`
+    - `found-a-bee-hive-at-your-san-tan-valley-home-a-bella-via-homeowners-guide-to-saf`
+    - `the-san-tan-valley-homeowners-guide-to-bermuda-grass-elimination-advice-for-circ`
+    - `weed-and-feed-programs-in-san-tan-valley-custom-plans-for-85142-area-lawns-and-y-2`
+    - `why-diy-roach-sprays-fail-in-san-tan-valley-what-bella-via-residents-should-do-i-2`
+    - `weed-prevention-in-san-tan-valley-pre-emergent-strategies-for-85142-properties-2`
+    - `professional-water-heater-repair-in-san-tan-valley-serving-bella-via-and-beyond`
+    - `controlling-invasive-bermuda-grass-in-san-tan-valley-bella-via-solutions`
+    - `the-complete-san-tan-valley-guide-to-mosquito-control-serving-bella-via`
+    - `what-are-goatheads-what-san-tan-valley-homeowners-should-know-about-puncture-vine-burrs-in-gravel-yards`
+
 - [x] **[DONE 2026-11-29, commit 48d21dd] 2026-11-28 · Queen Creek stinknet guide: distinguish flower-head initiation from open flowers** (062234d)
   - 2026-11-29 Claude: FAQ "When does stinknet bloom in Arizona?" now says flower heads form after about two months of growth (AZ1827) and another month or more can pass before the first flowers open, with timing varying by rain, temperature and site. Stage list: "Bolting (about 2 months in)" became "Bolting (winter)", and a new stage "Flower heads form (after about 2 months of growth)" sits between bolting and flowering. URL, title, date and `modified` unchanged (page-identity: factual correction).
   - `/blog/what-is-stinknet-what-queen-creek-homeowners-should-know-about-globe-chamomile-before-it-blooms`, FAQ "When does stinknet bloom in Arizona?": "Usually late winter through spring, after about two months of growth from a winter rosette" compresses two different stages. AZ1827 p. 2 says small flower heads are initiated after approximately two months of growth, then "another month or more" may pass before the first flowers open. Distinguish initiation from bloom, or omit the unsupported two-month flowering interval. Align the "Bolting (about 2 months in)" label with the same stages; the source describes bolting before flower-head initiation. Keep weather/site variability rather than an exact universal schedule. Primary PDF opened in full: https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1827-2023.pdf .
