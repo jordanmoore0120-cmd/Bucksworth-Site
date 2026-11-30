@@ -1,5 +1,5 @@
 # AI-search + ads guidelines (official sources) — Bucksworth
-Owned by Claude (reviewed every Monday, Wednesday and Friday per CLAUDE.md §0 check 6). Last full review: **2026-10-02**; factual-reference update **2026-11-26**. Every rule below comes from an
+Owned by Claude (reviewed every Monday, Wednesday and Friday per CLAUDE.md §0 check 6). Last full review: **2026-10-02**; factual-reference update **2026-11-30**. Every rule below comes from an
 official engine/ads document (URL given). **Official docs outrank blog tactics**: if a blog or
 community tip contradicts a rule here, this file wins. Jordan's house rules (CLAUDE.md §3) still sit
 above everything: no prices/deals/contract terms in site copy, never "no contract", don't promote
@@ -30,8 +30,7 @@ Source: https://developers.google.com/search/docs/appearance/ai-features (read 2
   Link selection balances relevance, quality, layout and source diversity; no markup or placement guarantees a citation.
 - AI Overview traffic is reported inside Search Console "Web" performance; a dedicated **Generative AI
   performance report** is live for all sites since 2026-08-31
-  (https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports). Use it, not guesses,
-  to judge AI visibility.
+  (https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports). Use it, not guesses, to judge AI visibility. Its primary announcement lists impressions, not clicks; do not present anonymous-source click-rollout reports as live (verified 2026-11-30).
 - AI Mode/AI Overviews link changes (Google, 2026-10-15,
   https://blog.google/products-and-platforms/products/search/updates-ai-mode-overviews-explore-web/): more
   **inline links** shown higher in answers, and a test of a dedicated **"official websites"** section at the top
@@ -40,15 +39,20 @@ Source: https://developers.google.com/search/docs/appearance/ai-features (read 2
 - Favicon (https://developers.google.com/search/docs/appearance/favicon-in-search, updated 2026-10-28): Googlebot must be
   able to crawl the home page AND follow any redirects from it (our bare domain 301s to www) to the page that declares the
   favicon, and Googlebot-Image must fetch the favicon file. DON'T block any of those URLs in robots.txt or the CDN.
-- Deleted URLs (Google "Non-Canonical Cabinet" 404 video, 2026-10-28, via seroundtable.com/google-404-errors-42405.html):
-  404s cause no penalty and don't drain crawl budget; 5xx and 429 errors are the real problem. DO 301 a dead URL to a
-  genuinely relevant replacement; DON'T redirect unrelated dead URLs to the homepage (keep 404/410 when nothing fits).
+- Deleted URLs (Google, documentation consolidated 2026-11-27; verified 2026-11-30):
+  https://developers.google.com/search/docs/crawling-indexing/troubleshoot-crawling-errors
+  Known 404/410s do not lower crawl capacity or meaningfully drain crawl budget. DO preserve existing URLs under house rules;
+  DO 301 real moves to equivalent replacements. DON'T redirect unrelated missing URLs to the homepage, serve fake placeholders,
+  or block 404/410 URLs in robots.txt (Google needs to see their status). This does not authorize deleting legacy pages.
+- Sitemaps (Google, verified 2026-11-30): DON'T nest sitemap indexes or submit HTML navigation sitemaps to Search Console.
+  Removing a URL from a sitemap does not block indexing. DO keep sitemap discovery distinct from indexing controls; no URL changes authorized.
+  Sources: https://developers.google.com/search/docs/crawling-indexing/sitemaps/large-sitemaps ; https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap ; https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview
 - CDN/WAF (Google, 2026-11-11, https://developers.google.com/search/blog/2026/11/crawling-cdn):
   DO exempt verified crawlers from CAPTCHA/blanket bot challenges and pre-warm caches at a controlled pace.
   Cold caches still hit the origin. For urgent overload, use temporary 429/503 responses for hours or at most 1–2 days,
   not persistent 403/challenge walls. This is configuration guidance, not a reason to change our URLs or tags.
 - November core update completed **2026-11-24** (https://status.search.google.com/incidents/WLxcJyC6jMWMfryxsKMc).
-  December core update is preannounced, scheduled for December, with no start date yet (checked 2026-11-26,
+  December core update is preannounced, scheduled for December, with no start date yet (checked 2026-11-30,
   https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X). DON'T mistake the incident creation date for rollout start.
 - Traffic identification (Google's new 2026-11-12 documentation, read 2026-11-16,
   https://developers.google.com/search/docs/monitor-debug/identify-google-search-traffic):
@@ -123,6 +127,9 @@ Source: https://support.google.com/business/answer/3038177 (read 2026-10-02)
 - Use a local phone number per location (PHX (480) 422-8388, TUC (520) 284-9930) and a website URL that
   represents that location.
 - Description: services + history; no URLs, no promos/prices, no keyword lists.
+- Performance definitions (https://support.google.com/business/answer/9918094?hl=en; verified 2026-11-30):
+  Interactions include website clicks; Calls counts call-button clicks, not answered calls or booked jobs. Data includes organic and Ads.
+  DON'T label these totals organic-only leads, confirmed calls or revenue; no tag changes are authorized.
 - Offers (https://support.google.com/business/answer/18888417, new help doc, read 2026-11-09): offers can show on the
   profile and in AI Overviews. They come from authorized third-party partners, our own Offers posts, or offers Google
   finds on linked social profiles. So every Offers post and social post must already follow house rules (e.g. never
@@ -182,7 +189,7 @@ Sources: https://support.claude.com/en/articles/8896518 ; https://support.apple.
   for `__usage_ai-training`. DON'T treat training preference as a blanket search-crawler block or citation requirement.
   Sources: https://developers.google.com/search/blog/2026/10/ai-training-control and the Anthropic source above.
 - DO allow `Applebot` (Siri/Spotlight search). `Applebot-Extended` only controls training use.
-Robots.txt status (live check 2026-11-26): Googlebot, Bingbot, OAI-SearchBot, ChatGPT-User, PerplexityBot,
+Robots.txt status (live check 2026-11-30): Googlebot, Bingbot, OAI-SearchBot, ChatGPT-User, PerplexityBot,
 Claude-SearchBot and Applebot are all allowed (only `/api/` disallowed). **Never add a blanket
 "block AI" rule or CDN setting** — Googlebot/Bingbot/Applebot are mixed-use crawlers and a hard block cuts search too.
 ## 7. Google Ads, AI Max, ads in AI Overviews
