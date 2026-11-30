@@ -1,60 +1,72 @@
 {
- "generated": "2026-11-23T14:09Z",
+ "generated": "2026-11-30T14:04Z",
  "period": [
-  "2026-10-24",
-  "2026-11-22"
+  "2026-10-31",
+  "2026-11-29"
  ],
  "source": "Google Ads account 4486379637 (read-only pull by Viktor's google-ads-bot). Conversions are tracked actions, not unique customers or verified sales. One visitor may trigger multiple actions. Not matched to FieldRoutes booked jobs. LSA inquiry counts use creation dates within the stated period; geographic counts use Google's conversion attribution.",
  "landing_pages": [
   {
    "url": "https://www.getyourbucksworth.com/lp/pest-control",
-   "clicks": 7,
-   "cost": 40.21,
+   "clicks": 4,
+   "cost": 15.27,
    "lead_conversions": 1.0,
-   "conv_rate": 0.143
+   "conv_rate": 0.25
   }
  ],
  "converting_search_terms": [
   {
    "term": "bucksworth home services",
-   "clicks": 4.0,
-   "cost": 17.74,
+   "clicks": 3.0,
+   "cost": 13.29,
+   "conversions": 1.0
+  },
+  {
+   "term": "bucksworth",
+   "clicks": 1.0,
+   "cost": 4.64,
    "conversions": 1.0
   },
   {
    "term": "bucksworth pest control",
-   "clicks": 3.0,
-   "cost": 6.57,
-   "conversions": 2.0
+   "clicks": 1.0,
+   "cost": 1.57,
+   "conversions": 1.0
   }
  ],
  "top_paid_search_terms": [
   {
    "term": "bucksworth home services",
-   "clicks": 4.0,
-   "cost": 17.74,
-   "conversions": 1.0
-  },
-  {
-   "term": "bucksworth pest control",
    "clicks": 3.0,
-   "cost": 6.57,
-   "conversions": 2.0
+   "cost": 13.29,
+   "conversions": 1.0
   },
   {
    "term": "bucksworth services",
    "clicks": 1.0,
    "cost": 4.92,
    "conversions": 0.0
+  },
+  {
+   "term": "bucksworth",
+   "clicks": 1.0,
+   "cost": 4.64,
+   "conversions": 1.0
+  },
+  {
+   "term": "bucksworth pest control",
+   "clicks": 1.0,
+   "cost": 1.57,
+   "conversions": 1.0
   }
  ],
  "leads_by_zip": [
   {
-   "zip": "85016",
-   "lsa_leads": 2.0
+   "zip": "85143",
+   "lsa_leads": 3.0
   },
   {
-   "zip": "85027",
+   "zip": "85016",
    "lsa_leads": 2.0
   },
   {
@@ -71,7 +83,23 @@
    "lsa_leads": 2.0
   },
   {
+   "zip": "85208",
+   "lsa_leads": 2.0
+  },
+  {
+   "zip": "85209",
+   "lsa_leads": 2.0
+  },
+  {
    "zip": "85248",
+   "lsa_leads": 2.0
+  },
+  {
+   "zip": "85251",
+   "lsa_leads": 2.0
+  },
+  {
+   "zip": "85296",
    "lsa_leads": 2.0
   },
   {
@@ -91,11 +119,11 @@
    "lsa_leads": 2.0
   },
   {
-   "zip": "85009",
+   "zip": "85007",
    "lsa_leads": 1.0
   },
   {
-   "zip": "85015",
+   "zip": "85009",
    "lsa_leads": 1.0
   },
   {
@@ -107,6 +135,10 @@
    "lsa_leads": 1.0
   },
   {
+   "zip": "85027",
+   "lsa_leads": 1.0
+  },
+  {
    "zip": "85032",
    "lsa_leads": 1.0
   },
@@ -115,15 +147,23 @@
    "lsa_leads": 1.0
   },
   {
+   "zip": "85053",
+   "lsa_leads": 1.0
+  },
+  {
+   "zip": "85119",
+   "search_leads": 1.0
+  },
+  {
    "zip": "85120",
    "lsa_leads": 1.0
   },
   {
-   "zip": "85203",
+   "zip": "85142",
    "lsa_leads": 1.0
   },
   {
-   "zip": "85209",
+   "zip": "85201",
    "lsa_leads": 1.0
   },
   {
@@ -135,7 +175,15 @@
    "lsa_leads": 1.0
   },
   {
-   "zip": "85251",
+   "zip": "85233",
+   "lsa_leads": 1.0
+  },
+  {
+   "zip": "85234",
+   "lsa_leads": 1.0
+  },
+  {
+   "zip": "85250",
    "lsa_leads": 1.0
   },
   {
@@ -151,11 +199,11 @@
    "lsa_leads": 1.0
   },
   {
-   "zip": "85286",
+   "zip": "85284",
    "lsa_leads": 1.0
   },
   {
-   "zip": "85296",
+   "zip": "85286",
    "lsa_leads": 1.0
   },
   {
@@ -171,22 +219,18 @@
    "lsa_leads": 1.0
   },
   {
+   "zip": "85395",
+   "lsa_leads": 1.0
+  },
+  {
    "zip": "85396",
    "lsa_leads": 1.0
-  },
-  {
-   "zip": "85143",
-   "lsa_leads": 1.0
-  },
-  {
-   "zip": "85140",
-   "search_leads": 1.0
   }
  ],
  "lsa_leads_by_service": {
-  "lawn_care/MESSAGE": 19,
-  "pest_control/MESSAGE": 32,
-  "lawn_care/PHONE_CALL": 26,
-  "pest_control/PHONE_CALL": 8
+  "lawn_care/PHONE_CALL": 34,
+  "pest_control/MESSAGE": 44,
+  "lawn_care/MESSAGE": 22,
+  "pest_control/PHONE_CALL": 14
  }
 }
