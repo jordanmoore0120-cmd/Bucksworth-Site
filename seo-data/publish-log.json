@@ -766,5 +766,28 @@
       "/florence-az/pest-and-termite (pos 9.2)",
       "/casa-grande-az (pos 19.5)"
     ]
-  }
+  },
+ {
+  "date": "2026-11-30",
+  "slug": "what-is-cheeseweed-what-mesa-homeowners-should-know-about-mallow-weeds-in-winter-yards",
+  "city": "mesa-az",
+  "vertical": "weed-and-lawn-care",
+  "sub_service": "post-emergent-weed-treatment",
+  "target_question": "what is cheeseweed (cheeseweed / mallow weed / little mallow / cheeseweed mallow)",
+  "az_volume": 210,
+  "queue_rank": null,
+  "source": "Live DataForSEO Google Ads search volume, location Arizona, pulled 2026-11-30 (27 keywords, $0.09): 'cheeseweed' 210/mo (Dec 390, Jan 590), 'mallow weed' 170 (Dec 480, Jan 590), 'little mallow' 140, 'cheeseweed mallow' 140 = ~660/mo cluster peaking Dec-Jan. Other candidates: 'london rocket' 320 (Jan-Feb 880; next weed post), 'silverfish' 8,100 and 'earwigs' 4,400 (topic-check exit 1: existing URLs), 'house centipede' 1,600 (no Arizona primary source in hand; pest posts dominated the last 7 days), 'purslane' 1,600 (summer weed, off-season), 'spurge weed' 320 (summer). blog-queue.json exhausted (dated 11-08).",
+  "money_page_linked": "/mesa-az/weed-and-lawn-care/post-emergent-weed-treatment",
+  "serp_type": "informational (live DataForSEO SERP 2026-11-30, 'cheeseweed', Phoenix mobile: knowledge graph, AI Overview, PAA, short videos, perspectives; organic = UCI natural history, stock photo sites, foraging/plant-use sites, Reddit). No weed-control company ranks.",
+  "gate": "topic-check exit 0 for 'cheeseweed' and 'mallow weed'; 0 index.json titles/slugs contain cheeseweed/mallow/malva; 0 matches in gsc-ranking-map.json and cannibalization.json. Mesa's last posts (11-09 bee, 11-21 occasional invaders) are pest, not weed.",
+  "information_gain": "Honest what-works table from UC IPM 74127 (glyphosate, mowing, flaming and solarizing don't work; pre-emergent only partial) + growth-stage action table built on the 49-92 days-to-flower / 15 days-to-seed figures, and an Arizona month-by-month search table showing searches peak in January after plants are rooted. Cheeseweed vs native globemallow ID table (UA AZ Invasive Plants).",
+  "primary_source": "https://ipm.ucanr.edu/home-and-landscape/mallows/ (UC IPM Pest Notes: Mallows, Pub 74127, read in full 2026-11-30); https://azinvasiveplants.arizona.edu/invasive-plant/cheeseweed (read in full)",
+  "words": 2090,
+  "internal_links": 12,
+  "striking_distance_linked": [
+   "/mesa-az/weed-and-lawn-care (pos 16.0)",
+   "/tempe-az/weed-and-lawn-care (pos 15.1)",
+   "/apache-junction-az/weed-and-lawn-care (pos 12.8)"
+  ]
+ }
 ]
