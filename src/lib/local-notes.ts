@@ -175,6 +175,53 @@ const NOTES: Record<string, ContentBlock> = {
       "Most Green Valley yards are gravel and desert landscaping, not lawns, from the established neighborhoods around the Green Valley Recreation centers to the semi-rural lots in Desert Hills and the Continental area. Weeds there come in two waves: one after the summer monsoon rains and one after winter rains. Pre-emergent works by stopping seeds as they sprout, so timing matters more than anything. It has to be down and watered in before each wave of rain, or the weeds are already up. We apply it across gravel beds, along walls and in the edges where weeds start, and we spot-treat anything that already came up.",
     ],
   },
+  /* 2026-11-30 (site-tasks 57-59): city sections on the highest-impression striking-distance sub-service pages that had
+     city meta but no local section (GSC striking-distance 2026-11-08): Phoenix gravel weed (778 imp, pos 20.4), Queen Creek
+     weed & feed (721, 15.9), Marana pre-emergent (588, 18.1), Vail termite (660, 18.1), Green Valley rodent exclusion (586,
+     13.3), Anthem scorpion (535, 18.0), Gilbert mosquito (529, 15.7). Names from neighborhoods.ts only, each checked to sit
+     in that city (fix-list 11-29 Bella Via lesson); Encanterra and Civano left out; no neighborhood-level ZIPs. */
+  "phoenix-az/weed-and-lawn-care/gravel-rock-yard-maintenance": {
+    heading: "What We See on Gravel Yard Weed Calls in Phoenix",
+    paragraphs: [
+      "Phoenix rock yards get weeds from two directions. In North Phoenix and along the South Mountain desert edge, seed blows and washes in from open desert after every rain, so a clean yard can be green again within weeks of a monsoon storm. In older neighborhoods like Arcadia, Encanto-Palmcroft and Maryvale, the gravel is often thin, the landscape fabric has broken down, and Bermuda grass runs in from lawns and alleys. We put pre-emergent down before the winter and monsoon rains to stop new seeds, spray what is already up, and treat driveways, walkways and wall lines where weeds start first.",
+    ],
+  },
+  "queen-creek-az/weed-and-lawn-care/weed-and-feed-program": {
+    heading: "What We See on Weed and Feed Calls in Queen Creek",
+    paragraphs: [
+      "A lot of Queen Creek was farmland not long ago, and you can still see it in the yards. Around Hastings Farms, Sossaman Estates and the farms near Schnepf Farms, larger lots and horse properties mean more open ground, more irrigation and more weed seed blowing in from fields and the Queen Creek Wash. Most of the lawns we treat are Bermuda grass that gets overseeded with winter ryegrass. Our weed and feed program follows the year: pre-emergent in fall and late winter, spot treatments when weeds break through, and fertilizer and micronutrients timed to when the grass is actually growing.",
+    ],
+  },
+  "marana-az/weed-and-lawn-care/pre-emergent-weed-control": {
+    heading: "What We See on Weed Calls in Marana",
+    paragraphs: [
+      "Marana yards sit next to a lot of open ground. Continental Ranch borders desert washes, Gladden Farms is on the western edge near agricultural land, and Dove Mountain climbs into the Tortolita Mountain foothills. All three get weed seed carried in by wind and runoff, and most yards are gravel and desert landscaping where weeds root easily between rocks. Pre-emergent only works if it is in the soil before the seeds sprout, so we apply it in early fall and late winter, ahead of the rains that set off each new flush, and spot-treat anything that is already up.",
+    ],
+  },
+  "vail-az/pest-and-termite/termite-treatment": {
+    heading: "What We See on Termite Calls in Vail",
+    paragraphs: [
+      "Much of Vail is newer construction on former desert, and subterranean termites were in that soil before the houses were. In Del Lago and the newer subdivisions southeast of Tucson, we find mud tubes on slab edges, block walls and garage stem walls, often after monsoon rain softens the soil. In Rocking K Ranch and other semi-rural lots near Saguaro National Park East and the Rincon Mountains, wood piles, sheds, fence posts and landscaping against the house give termites more to work with. We inspect the whole property first, then recommend a treatment for what we find, and every treatment includes a warranty and an annual re-inspection.",
+    ],
+  },
+  "green-valley-az/pest-and-termite/rodent-exclusion": {
+    heading: "What We See on Rodent Calls in Green Valley",
+    paragraphs: [
+      "Pack rats drive most rodent calls in Green Valley. Around the Green Valley Recreation neighborhoods, established desert landscaping, prickly pear and golf course edges give them food and cover right next to homes. In Desert Hills and the Continental area toward Tubac, semi-rural lots back onto open desert, and we often find nests in sheds, under parked cars and in engine compartments. Homes below Madera Canyon and the Santa Rita Mountains see steady traffic coming in from the foothills. We trap and remove first, then seal garage door gaps, roof vents and utility openings, closing gaps as small as a quarter so they can't get back in.",
+    ],
+  },
+  "anthem-az/pest-and-termite/scorpion-control": {
+    heading: "What We See on Scorpion Calls in Anthem",
+    paragraphs: [
+      "Anthem was built right into the Sonoran Desert, and bark scorpions came with it. Homes in Anthem Parkside sit along parks and trails that connect straight to open desert, Anthem Country Club backs onto desert-edge golf terrain, and lots near Daisy Mountain see the most migration in late spring and after monsoon storms. On Anthem homes we usually find scorpions coming in under garage doors, through weep holes in block walls and around plumbing and utility penetrations. We start with a blacklight inspection of the walls, rock borders and garage, seal the gaps we find, then treat the perimeter.",
+    ],
+  },
+  "gilbert-az/pest-and-termite/mosquito-control": {
+    heading: "What We See on Mosquito Calls in Gilbert",
+    paragraphs: [
+      "Gilbert has more standing water than most people realize. Val Vista Lakes is built around water, the Riparian Preserve's ponds sit in the middle of town, and in Agritopia and Higley, former farmland where irrigated gardens and lawns keep yards damp. After monsoon storms, mosquitoes also breed in yard drains, plant saucers, pool covers and anything else that holds water for a week. On every visit we walk the yard for breeding spots first, treat standing water we can't remove with larvicide, then apply a barrier spray to the shaded plants and walls where adult mosquitoes rest during the day.",
+    ],
+  },
 };
 
 export function getLocalNote(
