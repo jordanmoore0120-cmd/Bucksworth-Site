@@ -222,6 +222,21 @@ const NOTES: Record<string, ContentBlock> = {
       "Gilbert has more standing water than most people realize. Val Vista Lakes is built around water, the Riparian Preserve's ponds sit in the middle of town, and in Agritopia and Higley, former farmland where irrigated gardens and lawns keep yards damp. After monsoon storms, mosquitoes also breed in yard drains, plant saucers, pool covers and anything else that holds water for a week. On every visit we walk the yard for breeding spots first, treat standing water we can't remove with larvicide, then apply a barrier spray to the shaded plants and walls where adult mosquitoes rest during the day.",
     ],
   },
+  /* 2026-12-01 (site-tasks 60-61): the last two striking-distance pest/weed sub-service pages with city meta but no local
+     section (GSC striking-distance 2026-11-08): Phoenix overseeding (436 imp, pos 12.5) and Tucson spider prevention (320
+     imp, pos 13.9). Names from neighborhoods.ts, each inside that city; facts from services.ts; no ZIPs, no prices. */
+  "phoenix-az/weed-and-lawn-care/overseeding": {
+    heading: "What We See on Overseeding Calls in Phoenix",
+    paragraphs: [
+      "Most Phoenix lawns we overseed are Bermuda grass in established neighborhoods like Arcadia, Moon Valley and the Biltmore area, where mature trees and grass yards are still common. Bermuda goes dormant and turns brown once winter nights cool off, so a ryegrass overseed is what keeps the yard green through March. Timing decides how well it takes: we seed in the first part of October, after the Bermuda has been scalped short, so the ryegrass reaches the soil and sprouts while the days are still warm. Shady spots under big trees and yards with uneven sprinkler coverage come in patchy, so we check the watering before we seed and leave you a watering schedule for even germination.",
+    ],
+  },
+  "tucson-az/pest-and-termite/spider-prevention": {
+    heading: "What We See on Spider Calls in Tucson",
+    paragraphs: [
+      "Black widows are the spider most Tucson homeowners call us about, and we find them in the same places across town: block walls, meter boxes, pool equipment, garage corners and patio furniture. In Sam Hughes and Midtown, older homes and mature landscaping leave more cracks and clutter where webs go unnoticed. In Rita Ranch and Tanque Verde, homes sit next to open desert, and porch lights pull in the insects spiders feed on, so webs build up along eaves and entryways. We remove webs and egg sacs, treat cracks and crevices and the perimeter, and point out the lighting and clutter that keep feeding them.",
+    ],
+  },
 };
 
 export function getLocalNote(

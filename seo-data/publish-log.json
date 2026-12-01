@@ -789,5 +789,27 @@
    "/tempe-az/weed-and-lawn-care (pos 15.1)",
    "/apache-junction-az/weed-and-lawn-care (pos 12.8)"
   ]
- }
+ },
+  {
+    "date": "2026-12-01",
+    "slug": "what-is-london-rocket-what-chandler-homeowners-should-know-about-winter-mustard-weeds",
+    "city": "chandler-az",
+    "vertical": "weed-and-lawn-care",
+    "sub_service": "post-emergent-weed-treatment",
+    "target_question": "what is london rocket (london rocket / london rocket plant / sahara mustard / wild mustard / mustard weed)",
+    "az_volume": 320,
+    "queue_rank": null,
+    "source": "Live DataForSEO Google Ads search volume, location Arizona, pulled 2026-12-01 (14 keywords, $0.09): 'london rocket' 320/mo (Dec 480, Jan 880, Feb 880, Mar 590), 'london rocket plant' 320 (same series), 'sahara mustard' 170 (Feb 390), 'wild mustard' 110, 'mustard weed' 50, 'yellow flower weed' 70. Other candidates: 'house centipede' 1,600 / 'centipedes in arizona' 880 (summer peak, off-season), 'do scorpions hibernate' 140 (Dec 320). blog-queue.json exhausted (dated 11-08).",
+    "money_page_linked": "/chandler-az/weed-and-lawn-care/post-emergent-weed-treatment",
+    "serp_type": "informational (live DataForSEO SERP 2026-12-01, 'london rocket', Phoenix mobile: AI Overview, short videos, PAA, images; organic = Orion magazine, grocery listing, stock photo sites, Facebook, wryheat blog, Reddit, plant-care/seed sites). No weed-control company or extension page in the top 10.",
+    "gate": "topic-check exit 0 for 'london rocket', 'sahara mustard', 'wild mustard', 'mustard weed'; 0 index.json titles/slugs contain rocket/mustard/sisymbrium/brassica; 0 matches in gsc-ranking-map.json and cannibalization.json. Chandler's last weed post 2026-08-04 (generic post-emergent).",
+    "information_gain": "London rocket vs Sahara mustard vs flixweed ID table (UC IPM + UA), growth-stage action table, and an Arizona month-by-month search table (DataForSEO) showing searches peak Jan-Feb after plants flower while the easy control window is Nov-Dec. Top-10 SERP has no Arizona control guidance.",
+    "primary_source": "https://ipm.ucanr.edu/PMG/WEEDS/london_rocket.html (read in full 2026-12-01); https://azinvasiveplants.arizona.edu/invasive-plant/london-rocket (read in full); https://azinvasiveplants.arizona.edu/invasive-plant/sahara-mustard (read in full)",
+    "words": 2100,
+    "internal_links": 12,
+    "striking_distance_linked": [
+      "/tempe-az/weed-and-lawn-care (pos 15.1)",
+      "/chandler-az/pest-and-termite (pos 23.6)"
+    ]
+  }
 ]
