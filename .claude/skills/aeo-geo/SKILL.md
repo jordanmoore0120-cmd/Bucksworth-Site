@@ -23,6 +23,7 @@ description: AI-search visibility (AEO / AIO / GEO) for Bucksworth — how to ge
   conditions) that other sites don't have. City-swapped templates are scaled-content risk.
 - A consistent entity: the same name/NAP/services everywhere (site, schema, GBP,
   citations). Structured data must match the visible text.
+- Never pay for undisclosed praise posts (Google, 2026-12-01); participate authentically.
 - Mentions and citations OFF the site: AI Overviews and ChatGPT cite Reddit, YouTube,
   Facebook groups, local news, Yelp/Thumbtack/HomeAdvisor-style lists and GBP data.
   The website alone can't win this. Links and mentions (see `pr-backlinks`), GBP
@@ -32,8 +33,8 @@ description: AI-search visibility (AEO / AIO / GEO) for Bucksworth — how to ge
 ## Measure it, don't guess
 - Method: see `dataforseo` → "AI-search visibility". Raw baseline (2026-10-07):
   `seo-data/ai-visibility.json`. AI Overview shown 19/30, cites us 2. ChatGPT names us 0/11.
-- Google Search Console has a Generative AI performance report (live since 2026-08-31).
-  Use it when a Search Console connector is available.
+- Google Search Console has a Generative AI performance report (live since 2026-08-31; clicks + CTR
+  added 2026-12-01). Use it when a Search Console connector is available.
 - Every change you make for AI search should name the question it targets and be
   re-measured later.
 

@@ -1,5 +1,5 @@
 # AI-search + ads guidelines (official sources) — Bucksworth
-Owned by Claude (reviewed every Monday, Wednesday and Friday per CLAUDE.md §0 check 6). Last full review: **2026-10-02**; factual-reference update **2026-11-30**. Every rule below comes from an
+Owned by Claude (reviewed every Monday, Wednesday and Friday per CLAUDE.md §0 check 6). Last full review: **2026-10-02**; factual-reference update **2026-12-02**. Every rule below comes from an
 official engine/ads document (URL given). **Official docs outrank blog tactics**: if a blog or
 community tip contradicts a rule here, this file wins. Jordan's house rules (CLAUDE.md §3) still sit
 above everything: no prices/deals/contract terms in site copy, never "no contract", don't promote
@@ -30,7 +30,12 @@ Source: https://developers.google.com/search/docs/appearance/ai-features (read 2
   Link selection balances relevance, quality, layout and source diversity; no markup or placement guarantees a citation.
 - AI Overview traffic is reported inside Search Console "Web" performance; a dedicated **Generative AI
   performance report** is live for all sites since 2026-08-31
-  (https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports). Use it, not guesses, to judge AI visibility. Its primary announcement lists impressions, not clicks; do not present anonymous-source click-rollout reports as live (verified 2026-11-30).
+  (https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports). Use it, not guesses, to judge AI visibility. **Update 2026-12-01** (https://developers.google.com/search/blog/2026/12/search-generative-ai-insights):
+  the report now shows **clicks and average CTR** as well as impressions (AI Overviews + AI Mode); Insights adds a gradual-rollout
+  Generative AI query-group card with impression share. DO track AI clicks/CTR per page from it when a GSC connector has it.
+- Google "AI search conversation" (Sullivan, 2026-12-01, https://developers.google.com/search/blog/2026/12/the-ai-search-conversation):
+  existing SEO guidance still applies. DO publish distinctive first-hand content with real photos/video and take part in
+  discussions/social authentically under each platform's rules. DON'T pay people to post undisclosed praise (Reddit, groups, reviews).
 - AI Mode/AI Overviews link changes (Google, 2026-10-15,
   https://blog.google/products-and-platforms/products/search/updates-ai-mode-overviews-explore-web/): more
   **inline links** shown higher in answers, and a test of a dedicated **"official websites"** section at the top
@@ -164,7 +169,7 @@ Source: https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a (full
   DON'T confuse these with Google AI Max controls or treat Microsoft's Copilot purchase uplift as Bucksworth/placement performance.
   Source: https://about.ads.microsoft.com/en/blog/post/november-2026/put-ai-to-work-engaging-customers-in-more-places-whats-new-in-microsoft-advertising-this-november
 ## 4. ChatGPT search (OpenAI)
-Source: https://platform.openai.com/docs/bots (verified 2026-11-05).
+Source: https://developers.openai.com/api/docs/bots (old platform.openai.com URL 301s here; content unchanged, verified 2026-12-02).
 The former Publisher FAQ article 12627856 is not a verified publisher source: its current search result
 and directly fetched page are an unrelated Atlas-retirement article (verified 2026-11-23). DON'T use that article to establish publisher rules.
 - DO keep `OAI-SearchBot` and `ChatGPT-User` allowed in robots.txt and allowed by the CDN/firewall.
@@ -248,3 +253,6 @@ updated 2026-07-31) ; https://support.google.com/google-ads/answer/17213585 (rea
 - From Oct 2026 LSA ads no longer show "featured professionals"; headshots are optional and don't affect
   serving (Google Ads account notice, reported seroundtable.com/google-ads-featured-professionals-headshots-42325.html,
   2026-10-19). Photos and reviews still show, so keep real job/team photos current.
+
+## Changelog
+- 2026-12-02: reviewed Google AI features page + Search Central blog (2 Dec 1 posts), OpenAI bots, Perplexity bots, Anthropic crawler doc, Bing webmaster blog; GSC gen-AI report now has clicks/CTR, added Google 2026-12-01 authenticity guidance, OpenAI bots doc URL moved; Perplexity/Anthropic/Bing no change.

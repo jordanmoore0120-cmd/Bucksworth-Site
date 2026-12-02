@@ -811,5 +811,28 @@
       "/tempe-az/weed-and-lawn-care (pos 15.1)",
       "/chandler-az/pest-and-termite (pos 23.6)"
     ]
+  },
+  {
+    "date": "2026-12-02",
+    "slug": "what-is-chickweed-what-gilbert-homeowners-should-know-about-this-winter-lawn-weed",
+    "city": "gilbert-az",
+    "vertical": "weed-and-lawn-care",
+    "sub_service": "post-emergent-weed-treatment",
+    "target_question": "what is chickweed (chickweed / common chickweed / mouse ear chickweed)",
+    "az_volume": 260,
+    "queue_rank": null,
+    "source": "Live DataForSEO Google Ads search volume, location Arizona, pulled 2026-12-02: 'chickweed' 260/mo (Nov-25 210, Dec-25 260, Jan 320, Feb 260, Mar 320, Apr 260, Jun 170); 'common chickweed' 30; long-tail chickweed variants 10 each. Rejected: 'pack rats' 2,900 and 'roof rats' 1,600 / 'roof rats arizona' 720 (topic-check exit 1: existing Tucson roof/pack rat post, Gold Canyon kissing-bug post and 5 roof-rat posts own them); 'drywood termites' 320 + 'termite droppings' 210 + 'termite frass' 170 (no drywood service in knowledge/ or services.ts: Sentricon + Termidor only; flagged for Jordan); 'dandelion' 5,400 (flower/edible intent, 'how to get rid of dandelions' only 10). blog-queue.json exhausted (dated 11-08).",
+    "money_page_linked": "/gilbert-az/weed-and-lawn-care/post-emergent-weed-treatment",
+    "serp_type": "informational (live DataForSEO SERP 2026-12-02, 'chickweed', Phoenix mobile: knowledge graph, AI Overview, short videos, PAA, video; organic = plant photo/ID sites, envirde, UC IPM, plant-care app, edible/herbal blogs). No weed-control company in the top 10.",
+    "gate": "topic-check exit 0 for 'chickweed'; 0 index.json titles/slugs contain chickweed/stellaria; 0 matches in gsc-ranking-map.json and cannibalization.json. Gilbert's last weed post 2026-07-09 (Bermuda control, Power Ranch).",
+    "information_gain": "Common vs sticky/mouseear chickweed ID table, growth-stage action table (5-6 week cycle, ~800 seeds/plant, 7-8 yrs to deplete 95% of seed bank), the overseeding conflict (pre-emergent vs ryegrass seed; triclopyr injures Bermuda) and an Arizona month-by-month search table.",
+    "primary_source": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn74129.html (UC IPM Pest Notes: Chickweeds, pub 74129, read in full 2026-12-02)",
+    "words": 2150,
+    "internal_links": 12,
+    "striking_distance_linked": [
+      "/gilbert-az (pos 11.3)",
+      "/mesa-az/weed-and-lawn-care (pos 16.0)",
+      "/queen-creek-az/weed-and-lawn-care/weed-and-feed-program (pos 15.9)"
+    ]
   }
 ]
