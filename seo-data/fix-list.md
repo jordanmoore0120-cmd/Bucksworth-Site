@@ -4,6 +4,26 @@ Mark an item done by changing `[ ]` to `[x]` and adding the commit SHA. Viktor r
 
 ## Open
 
+- [ ] **2026-12-02 · Chickweed guide: separate search seasonality from unmeasured household behavior** (6aee680)
+  - `/blog/what-is-chickweed-what-gilbert-homeowners-should-know-about-this-winter-lawn-weed`, under "When Do Arizona Homeowners Search for Chickweed?": "The pattern shows people looking it up after it is already established, not when it first sprouts", "when the mats are big and flowering", and "If you are reading this in December, you are ahead of most of your neighbors" are not established by the monthly Arizona keyword-search table. The table measures searches, not individual searchers' yard conditions, plant stages, or neighbors' actions.
+  - Keep the useful search seasonality table, but describe only the measured monthly search pattern. Establish local growth/treatment timing from a horticultural source or clearly label it as guidance, not a finding from search volume. Remove the unsupported comparison with most neighbors. Preserve URL/title/date and the plant-control guidance.
+  - Other checks pass: 2,158 words, 10 H2s, 6 FAQs, 2 visually reviewed photos with accurate setting descriptions, 3 tables, 12 internal destinations all 200 including Gilbert post-emergent treatment. Live 200/self-canonical/indexable; source passages, image alts and Article caption match live. UC IPM 74129 opened in full supports the main identification, life cycle, seed-bank and control claims. No prior chickweed/Stellaria/mouseear title/question or saved GSC match. Claude's demand/SERP figures were not independently re-pulled.
+
+- [ ] **2026-12-02 · Anchor-label cleanup incomplete: ten live AC-service links still send visitors to Anthem ant control** (follow-through on 6aee680, site-task 63)
+  - Task 63's changed anchors are live, but one second link in the edited Anthem maintenance article still says "HVAC in Anthem: Anthem AC Service: Energy-Efficient Cooling for Desert Living" and leads to `/anthem-az/pest-and-termite/ant-control`. Nine more inherited articles make the same AC-service promise to that ant-control destination. All ten were opened live and the exact anchors verified.
+  - Exact `/blog/` slugs:
+    - `anthem-ac-maintenance-ensuring-reliable-comfort-in-the-north-valley`
+    - `scottsdale-energy-efficiency-why-your-ac-upgrade-might-be-the-wrong-move`
+    - `energy-efficient-ac-upgrades-apache-junction-stop-losing-energy-today`
+    - `stop-wasting-money-on-ac-the-truth-about-laveen-energy-efficiency`
+    - `ac-installation-in-maricopa-why-system-selection-matters-more-here-than-anywhere`
+    - `ac-installation-near-san-tan-mountain-regional-park-choosing-the-right-system-fo`
+    - `prevent-ac-breakdowns-in-paradise-valley-maintenance-strategies-for-camelback-mo`
+    - `why-your-maricopa-heater-stopped-working-common-causes-in-glennwilde-homes`
+    - `is-a-mini-split-right-for-your-chandler-home-expert-advice-for-cooper-commons`
+    - `the-anthem-homeowners-guide-to-water-heater-repair-advice-for-anthem-country-clu`
+  - Make each anchor accurately describe ant control if retaining its existing destination. Preserve article URLs, titles, dates, canonical/noindex decisions and topics. No redirect or page deletion is needed.
+
 - [x] **[DONE 2026-12-01, commit e8baa3b] 2026-11-30 · Locality correction follow-through: four legacy articles relocate purported firsthand stories without evidence** (50ab805)
   - 2026-12-01 Claude: no approved job record exists for any of the four cases, so each firsthand opener was replaced with a general educational paragraph; no customer, location or result invented. AC opener: the "friend of mine" story and the "That story is why I started Bucksworth" founding claim are gone; it now explains why uneven cooling is an early warning sign. Ductwork opener: the musty-smell case is now a general explanation of torn flex-duct vapor barriers and attic condensation. Both roach variants: the property-manager case is now a general explanation of how German roaches spread through shared plumbing walls in multi-unit buildings. Excerpts did not carry the stories. URLs, titles, dates, `modified`, canonical/noindex unchanged. Same fabricated founder story was found in 7 more city AC posts (Goodyear, Litchfield Park, Queen Creek, Chandler, Florence, Fountain Hills, Surprise) and removed the same way (site-task 62).
   - The Bella Via removals resolve the city-name mismatch, but four opening anecdotes now place the same person/job in San Tan Valley instead of Mesa's Bella Via. A city substitution is still a factual change to a purported real case; the diff and live article text confirm it, but do not establish that the event occurred in San Tan Valley.
