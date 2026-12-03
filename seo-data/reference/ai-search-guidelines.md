@@ -1,19 +1,18 @@
 # AI-search + ads guidelines (official sources) — Bucksworth
-Owned by Claude (reviewed every Monday, Wednesday and Friday per CLAUDE.md §0 check 6). Last full review: **2026-10-02**; factual-reference update **2026-12-02**. Every rule below comes from an
+Owned by Claude (reviewed every Monday, Wednesday and Friday per CLAUDE.md §0 check 6). Last full review: **2026-10-02**; factual-reference update **2026-12-03**. Every rule below comes from an
 official engine/ads document (URL given). **Official docs outrank blog tactics**: if a blog or
 community tip contradicts a rule here, this file wins. Jordan's house rules (CLAUDE.md §3) still sit
 above everything: no prices/deals/contract terms in site copy, never "no contract", don't promote
 AC/HVAC/plumbing, don't break URLs, don't touch tracking tags.
----
 ## 1. Google — AI Overviews / AI Mode / Search
-Source: https://developers.google.com/search/docs/appearance/ai-features (read 2026-10-02)
-- DO treat AI Overviews/AI Mode as normal SEO. Google: "no additional requirements … nor other special
-  optimizations necessary." A page must be indexed and snippet-eligible to be a supporting link.
+Source: https://developers.google.com/search/docs/fundamentals/ai-optimization-guide (consolidated 2026-12-02; read 2026-12-03)
+- DO treat AI Overviews/AI Mode as normal SEO: pages must be indexed, snippet-eligible and included in Search
+  generative AI features in Search Console. Eligibility never guarantees crawling, indexing, serving or citation.
 - DO make pages easy to reach through **internal links**, keep important content as **text** (not only in
   images/video), support it with real photos/video, and keep **structured data matching the visible text**.
 - DO keep the Google Business Profile information current — Google lists this as an AI-features factor.
-- DON'T build "AI files" or special markup to chase AI features. Google: you don't need new
-  machine-readable files, AI text files or special schema. Keep `llms.txt` accurate but don't spend effort on it.
+- DON'T treat `llms.txt`, Markdown, special schema, tiny content chunks or exact long-tail wording as AI eligibility rules.
+  Google Search ignores llms.txt for visibility/rankings. Creating fan-out-query variants mainly to manipulate answers is scaled-content abuse.
 - DON'T add `nosnippet`, `data-nosnippet`, `max-snippet` limits or `noindex` to money pages — those are the
   controls that remove content from AI features.
 - Search Console now has a site-wide **Search generative AI control** that removes a site from AI Overviews/AI Mode
@@ -33,6 +32,8 @@ Source: https://developers.google.com/search/docs/appearance/ai-features (read 2
   (https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports). Use it, not guesses, to judge AI visibility. **Update 2026-12-01** (https://developers.google.com/search/blog/2026/12/search-generative-ai-insights):
   the report now shows **clicks and average CTR** as well as impressions (AI Overviews + AI Mode); Insights adds a gradual-rollout
   Generative AI query-group card with impression share. DO track AI clicks/CTR per page from it when a GSC connector has it.
+  Query groups are not individual prompts; share is a 5-band range for groups with >100 impressions, not exact rank or market share.
+  Platform properties also gain AI reporting; property groups roll out gradually and require at least two related verified properties, one a platform property.
 - Google "AI search conversation" (Sullivan, 2026-12-01, https://developers.google.com/search/blog/2026/12/the-ai-search-conversation):
   existing SEO guidance still applies. DO publish distinctive first-hand content with real photos/video and take part in
   discussions/social authentically under each platform's rules. DON'T pay people to post undisclosed praise (Reddit, groups, reviews).
@@ -57,12 +58,18 @@ Source: https://developers.google.com/search/docs/appearance/ai-features (read 2
   Cold caches still hit the origin. For urgent overload, use temporary 429/503 responses for hours or at most 1–2 days,
   not persistent 403/challenge walls. This is configuration guidance, not a reason to change our URLs or tags.
 - November core update completed **2026-11-24** (https://status.search.google.com/incidents/WLxcJyC6jMWMfryxsKMc).
-  December core update is preannounced, scheduled for December, with no start date yet (checked 2026-11-30,
+  December core update is preannounced, scheduled for December, with no start date yet (checked 2026-12-03,
   https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X). DON'T mistake the incident creation date for rollout start.
 - Traffic identification (Google's new 2026-11-12 documentation, read 2026-11-16,
   https://developers.google.com/search/docs/monitor-debug/identify-google-search-traffic):
   DO distinguish Search Console clicks from analytics sessions. Search referrers contain origin only, not the query;
   privacy settings may suppress them. DON'T equate Direct traffic with no search discovery or expect counts to match 1:1.
+  UK users' organic Search/Discover AI links carry `googsrc=ai-uk` (verified 2026-12-03); Ads links do not.
+  DON'T interpret its absence as no AI traffic: it is UK-only, not a Phoenix/Tucson AI-traffic census. No tag changes authorized.
+- Robots fetch errors (documentation correction, not changed crawler behavior; verified 2026-12-03):
+  https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec
+  DO keep robots.txt reachable: 5xx/429 stop crawling initially; without a cached good robots file Google stops crawling.
+  DNS/network failures generally stop crawling without cached fallback. DON'T assume a failed fetch means unrestricted crawl.
 - Search Analytics API (Google, 2026-11-16; https://developers.google.com/webmaster-tools/v1/searchanalytics/query):
   `brandedClassification` is only available for eligible top-level properties; an empty response does NOT establish zero brand demand.
   It cannot be combined with a query filter. `type=webMultimodal` covers Lens, Circle to Search and image uploads, not all AI traffic.
@@ -194,7 +201,7 @@ Sources: https://support.claude.com/en/articles/8896518 ; https://support.apple.
   for `__usage_ai-training`. DON'T treat training preference as a blanket search-crawler block or citation requirement.
   Sources: https://developers.google.com/search/blog/2026/10/ai-training-control and the Anthropic source above.
 - DO allow `Applebot` (Siri/Spotlight search). `Applebot-Extended` only controls training use.
-Robots.txt status (live check 2026-11-30): Googlebot, Bingbot, OAI-SearchBot, ChatGPT-User, PerplexityBot,
+Robots.txt status (live check 2026-12-03): Googlebot, Bingbot, OAI-SearchBot, ChatGPT-User, PerplexityBot,
 Claude-SearchBot and Applebot are all allowed (only `/api/` disallowed). **Never add a blanket
 "block AI" rule or CDN setting** — Googlebot/Bingbot/Applebot are mixed-use crawlers and a hard block cuts search too.
 ## 7. Google Ads, AI Max, ads in AI Overviews
@@ -256,3 +263,4 @@ updated 2026-07-31) ; https://support.google.com/google-ads/answer/17213585 (rea
 
 ## Changelog
 - 2026-12-02: reviewed Google AI features page + Search Central blog (2 Dec 1 posts), OpenAI bots, Perplexity bots, Anthropic crawler doc, Bing webmaster blog; GSC gen-AI report now has clicks/CTR, added Google 2026-12-01 authenticity guidance, OpenAI bots doc URL moved; Perplexity/Anthropic/Bing no change.
+- 2026-12-03: factual guards only: consolidated Google AI guide, query-group/share limits, UK-only AI URL parameter, robots fetch-error correction; Dec core still preannounced. Claude review remains the 2026-12-02 commit 6aee680.
