@@ -834,5 +834,27 @@
       "/mesa-az/weed-and-lawn-care (pos 16.0)",
       "/queen-creek-az/weed-and-lawn-care/weed-and-feed-program (pos 15.9)"
     ]
+  },
+  {
+    "date": "2026-12-03",
+    "slug": "what-is-prickly-lettuce-what-san-tan-valley-homeowners-should-know-about-this-winter-weed-and-sowthistle",
+    "city": "san-tan-valley-az",
+    "vertical": "weed-and-lawn-care",
+    "sub_service": "post-emergent-weed-treatment",
+    "target_question": "what is prickly lettuce (prickly lettuce / sow thistle / sowthistle / prickly sow thistle / spiny sow thistle)",
+    "az_volume": 210,
+    "queue_rank": null,
+    "source": "Live DataForSEO Google Ads search volume, location Arizona, pulled 2026-12-03 (2 pulls, 38 keywords, $0.18): 'prickly lettuce' 210/mo (Jan-Feb 320, Mar-Apr 390), 'sow thistle' 140 (Jan 260), 'sowthistle' 140, 'prickly sow thistle' 40, 'spiny sow thistle' 40. Rejected: 'silverfish' 8,100 (topic-check exit 1: legacy /silverfish-pest-control owns it), 'roly poly' 1,000 / 'pillbugs' 480 (pill bug post 11-27), 'carpenter ants' 1,600 (summer peak; ant posts), 'wild lettuce' 390 (medicinal/herbal intent, CPC 1.38), 'nutsedge' 260 and 'spurge' 320 (summer weeds, off-season), 'poa annua' 90, 'henbit' 70, 'filaree' 70 (low volume). blog-queue.json exhausted (dated 11-08).",
+    "money_page_linked": "/san-tan-valley-az/weed-and-lawn-care/post-emergent-weed-treatment",
+    "serp_type": "informational (live DataForSEO SERP 2026-12-03, 'prickly lettuce', Phoenix mobile: AI Overview, images, PAA, short videos, video; organic = Facebook plant posts, iNaturalist, foraging/medicinal blogs, CDFA, plant-care app). No weed-control company in the top 10.",
+    "gate": "topic-check exit 0 for 'prickly lettuce', 'sow thistle' and 'wild lettuce'; 0 index.json titles/slugs contain prickly lettuce/sowthistle/sow thistle/lactuca/sonchus; 0 matches in gsc-ranking-map.json, cannibalization.json and publish-log target_questions. San Tan Valley's last weed post 2026-11-22 (goatheads, different topic and summer weed).",
+    "information_gain": "Prickly lettuce vs annual sowthistle ID table (midvein spines, leaf color, clasping lobes, hollow stem, flower shape), growth-stage action table, low-desert vs northern-Arizona flowering-time caveat, seed output (several hundred to tens of thousands per plant, viable up to 3 years), disturbed-soil link to STV's new neighborhoods beside open land, and an Arizona month-by-month search table for both names (labeled as searches only).",
+    "primary_source": "University of Arizona Cooperative Extension / NAZ Invasive Plants, 'A Northern Arizona Homeowner's Guide to Identifying and Managing Prickly Lettuce' (https://azinvasiveplants.arizona.edu/sites/azinvasiveplants.arizona.edu/files/2024-01/Prickly%2Blettuce.pdf, read in full); UC IPM weed gallery: prickly lettuce (https://ipm.ucanr.edu/PMG/WEEDS/prickly_lettuce.html) and annual sowthistle (https://ipm.ucanr.edu/PMG/WEEDS/annual_sowthistle.html), read 2026-12-03",
+    "words": 2070,
+    "internal_links": 11,
+    "striking_distance_linked": [
+      "/san-tan-valley-az (pos 17.0)",
+      "/queen-creek-az/weed-and-lawn-care/weed-and-feed-program (pos 15.9)"
+    ]
   }
 ]
