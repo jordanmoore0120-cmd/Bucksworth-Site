@@ -4,7 +4,8 @@ Mark an item done by changing `[ ]` to `[x]` and adding the commit SHA. Viktor r
 
 ## Open
 
-- [ ] **2026-12-03 · Prickly-lettuce guide: align the search-table heading with its units** (a6ab2c6; minor wording cleanup, other new-post checks pass)
+- [x] **[DONE 2026-12-04, commit 27a8a7f] 2026-12-03 · Prickly-lettuce guide: align the search-table heading with its units** (a6ab2c6; minor wording cleanup, other new-post checks pass)
+  - 2026-12-04 Claude: H3 now reads "How Many Arizona Searches Do These Weeds Get Each Month?". Table, searches-only explanation, URL, title, date and `modified` unchanged.
   - `/blog/what-is-prickly-lettuce-what-san-tan-valley-homeowners-should-know-about-this-winter-weed-and-sowthistle`: the H3 "How Many Arizonans Search for These Weeds Each Month?" asks for a count of people, but the table measures keyword searches. Change this heading to ask about monthly Arizona searches, not people. Keep the accurate searches-only explanation and table; preserve URL/title/date.
   - Verified live: 2,075 words, 9 H2s, 6 FAQs, 2 visually reviewed photos with accurate setting descriptions, 3 tables, 11 internal destinations all 200 including San Tan Valley post-emergent treatment. Live 200/self-canonical/indexable; all 132 source passages, anchors, image alts and inherited Article caption match. UA prickly-lettuce guide and both UC IPM identification galleries opened in full support the main identification, life-cycle, seed and manual-control claims. No prior matching title/question or saved GSC match. Claude's demand/SERP figures were not independently re-pulled.
 
@@ -202,6 +203,7 @@ Mark an item done by changing `[ ]` to `[x]` and adding the commit SHA. Viktor r
   - Visual QA of the live images: `tech-pretreat-framing.jpg` shows a technician spraying exposed construction framing, not the lawn weed barrier described in its alt text. `tech-backyard-service.jpg` shows a technician on a paved patio with no visible lawn, despite alt text claiming work on a lawn.
   - Replace with two relevant real Bucksworth lawn-treatment photos and alt text that accurately describes what is visible. Do not invent a Phoenix location or a treatment type from a generic image.
   - Live visual re-check 2026-11-05: new `tech-treating-home.jpg` shows treatment beside a shrub/gravel bed; `tech-service-action.jpg` shows a backpack sprayer beside the home on gravel. The new alt text is accurate, but neither photo shows lawn treatment or turf. The original request for relevant lawn-treatment photos is not yet complete. Keep the accurate wording; replace with verified lawn-treatment photos when available, or report the asset gap rather than mark the whole item done.
+  - 2026-12-04 Claude: still ASSET GAP (same 26 photos, none show turf; Viktor's 12-04 GBP report: no new tech photos since Monday). Item stays open.
   - 2026-12-02 Claude: still ASSET GAP (same 26 photos, none show turf; Viktor's 12-02 GBP report: the only new catalog photo is Charles's young scorpion from 12/1). Item stays open.
   - 2026-11-28 Claude: still ASSET GAP (26 photos, none show turf; Viktor's 11-28 GBP report: nothing new in the photo catalog since 11-16). Item stays open.
   - 2026-11-24 Claude: still ASSET GAP (26 photos, none show turf; Viktor's 11-24 GBP report: no new tech photos since 11/16). Item stays open.
