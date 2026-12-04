@@ -856,5 +856,28 @@
       "/san-tan-valley-az (pos 17.0)",
       "/queen-creek-az/weed-and-lawn-care/weed-and-feed-program (pos 15.9)"
     ]
+  },
+  {
+    "date": "2026-12-04",
+    "slug": "what-is-filaree-what-casa-grande-homeowners-should-know-about-storksbill-in-winter-rock-yards",
+    "city": "casa-grande-az",
+    "vertical": "weed-and-lawn-care",
+    "sub_service": "post-emergent-weed-treatment",
+    "target_question": "what is filaree (filaree / erodium cicutarium / redstem filaree / storksbill / stork's bill)",
+    "az_volume": 210,
+    "queue_rank": null,
+    "source": "Live DataForSEO Google Ads search volume, location Arizona, pulled 2026-12-04 (2 pulls, 43 keywords): 'filaree' 70/mo (Jan-Mar 140), 'erodium cicutarium' 90 (Jan-Feb 210, Mar 260), 'redstem filaree' 20, 'filaree weed' 10, 'storksbill' 10, 'stork's bill' 10 = ~210/mo cluster. Rejected: 'do scorpions hibernate' 140 (Dec 320; already rejected 11-xx: legacy /blog/safe-scorpion-prevention-during-winter-nights answers it), 'mud tubes termites' 320 (overlaps signs-of-termites series), 'subterranean termites' 720 and 'what do termites look like' 1,900 (topic-check exit 1), 'henbit' 70 / 'purple deadnettle' 40 (lower, spring peak), 'poa annua' 90. blog-queue.json exhausted (dated 11-08).",
+    "money_page_linked": "/casa-grande-az/weed-and-lawn-care/post-emergent-weed-treatment",
+    "serp_type": "informational (live DataForSEO SERP 2026-12-04, 'filaree', Phoenix mobile: AI Overview, images, PAA, organic, short videos; organic = garlic farm/stock photo/flower-ID/plant posts). No weed-control company in the top 10.",
+    "gate": "topic-check exit 0 for 'filaree'; 0 index.json titles/slugs contain filaree/erodium/storksbill; 0 matches in gsc-ranking-map.json, cannibalization.json and publish-log target_questions; only passing list mentions in 5 legacy weed posts (no H2/target). Casa Grande's last weed post 2026-08-04 (weed & feed); last Casa Grande post 11-23 (camel spider, pest).",
+    "information_gain": "Three-species filaree ID table (redstem/whitestem/broadleaf: leaf division, stem color, seed leaves), the hygroscopic self-drilling seed mechanism and why it makes one untreated corner worse every year, growth-stage action table, where to check first in Casa Grande yards next to farm fields and open desert, pre-emergent vs already-emerged seedling limit, and an Arizona month-by-month search table for 'filaree' + 'erodium cicutarium' (labeled searches only).",
+    "primary_source": "UC IPM Weeds Identification Gallery: Filarees, Erodium spp. (https://ipm.ucanr.edu/PMG/WEEDS/filarees.html, updated 11/2025, read in full 2026-12-04); UC IPM Weed Management in Landscapes (https://ipm.ucanr.edu/home-and-landscape/weed-management-in-landscapes/, read 2026-12-04).",
+    "words": 2210,
+    "internal_links": 12,
+    "striking_distance_linked": [
+      "/casa-grande-az (pos 19.5)",
+      "/coolidge-az/weed-and-lawn-care (pos 13.6)",
+      "/maricopa-az/weed-and-lawn-care (pos 13.6)"
+    ]
   }
 ]
