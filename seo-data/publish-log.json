@@ -879,5 +879,27 @@
       "/coolidge-az/weed-and-lawn-care (pos 13.6)",
       "/maricopa-az/weed-and-lawn-care (pos 13.6)"
     ]
+  },
+  {
+    "date": "2026-12-05",
+    "slug": "what-is-desert-broom-what-apache-junction-homeowners-should-know-about-the-fluffy-white-shrub-in-gravel-yards",
+    "city": "apache-junction-az",
+    "vertical": "weed-and-lawn-care",
+    "sub_service": "post-emergent-weed-treatment",
+    "target_question": "what is desert broom (desert broom / broom baccharis / desert broom plant / baccharis sarothroides / desert broom weed / desert broom allergy)",
+    "az_volume": 1020,
+    "queue_rank": null,
+    "source": "Live DataForSEO Google Ads search volume, location Arizona, pulled 2026-12-05 (2 pulls, 44 keywords): 'desert broom' 880/mo (Nov-Dec 2025 1,600; 'broom baccharis' and 'desert broom plant' report the same grouped 880), 'baccharis sarothroides' 90, 'desert broom weed' 30, 'desert broom allergy' 20 (Dec 110) = ~1,020/mo cluster. Rejected: 'how to get rid of roof rats' (queue #4, topic-check exit 1: 15 roof-rat URLs), 'pack rats' 2,900 (topic-check exit 1: Tucson roof rat/pack rat post), 'tumbleweed' 2,400 (topic-check exit 1, Tumbleweed Park pages; mixed intent), 'russian thistle' 480 (kept for a later run), 'earwigs' 4,400 / 'wolf spider' 12,100 / 'giant desert centipede' 1,000 (summer peaks, Dec at seasonal low), 'shepherd's purse' 170, 'henbit' 70. blog-queue.json exhausted (dated 11-08).",
+    "money_page_linked": "/apache-junction-az/weed-and-lawn-care/post-emergent-weed-treatment",
+    "serp_type": "informational (live DataForSEO SERP 2026-12-05, 'desert broom', Phoenix mobile: knowledge graph, AI overview, PAA, organic, perspectives, video, images; organic = native-plant/botanical/extension pages, one HOA invasive-plants page). No weed-control company in the top 16.",
+    "gate": "topic-check exit 0 for 'desert broom', 'russian thistle', 'packrat'; 0 index.json titles/slugs or publish-log target_questions contain desert broom/baccharis; 0 matches in gsc-ranking-map.json and cannibalization.json; ~20 legacy posts mention it only in passing (no H2/H3 or target). Apache Junction's last weed post 2026-11-14 (DIY weed killer recipes, different intent).",
+    "information_gain": "Male-vs-female ID table (only females seed; males shed fall pollen), fluff-is-seed-not-pollen allergy clarification, season-by-season action table, size-based removal decision table (pull / post-emergent / cut-and-treat regrowth per ASU / pre-emergent), Apache Junction seed-source map (85119 desert edge, 85120 Apache Trail washes, drip emitters, culverts), and an Arizona month-by-month 'desert broom' search table (labeled searches only).",
+    "primary_source": "Arizona State University landscape plant guide, Baccharis sarothroides (https://www.asu.edu/lib/camartin/plants/Plant%20html%20files/baccharissarothroides.html, read 2026-12-05); Wikipedia Baccharis sarothroides (stems/leaves/habitat, read 2026-12-05).",
+    "words": 2203,
+    "internal_links": 12,
+    "striking_distance_linked": [
+      "/apache-junction-az (pos 11.0)",
+      "/apache-junction-az/weed-and-lawn-care (pos 12.8)"
+    ]
   }
 ]

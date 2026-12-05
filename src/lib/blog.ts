@@ -297,49 +297,83 @@ export function extractFirstImage(content: string): { url: string; alt: string }
   return { url, alt };
 }
 
-/** Extract FAQ Q&A pairs from post content for FAQ schema */
+/** Decode the HTML entities our posts use so schema text reads like the visible page. */
+function decodeEntities(s: string): string {
+  const named: Record<string, string> = {
+    amp: "&", nbsp: " ", quot: '"', apos: "'", lt: "<", gt: ">",
+    rsquo: "\u2019", lsquo: "\u2018", rdquo: "\u201D", ldquo: "\u201C",
+    ndash: "\u2013", mdash: "\u2014", hellip: "\u2026", deg: "\u00B0", times: "\u00D7",
+  };
+  return s.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (m, e: string) => {
+    if (e[0] === "#") {
+      const code = e[1] === "x" || e[1] === "X" ? parseInt(e.slice(2), 16) : parseInt(e.slice(1), 10);
+      return Number.isFinite(code) ? String.fromCodePoint(code) : " ";
+    }
+    return named[e.toLowerCase()] ?? " ";
+  });
+}
+
+/** HTML -> readable text. Block/cell boundaries become spaces so words never run together. */
+function faqText(html: string): string {
+  return decodeEntities(
+    html
+      .replace(/<br\s*\/?>/gi, " ")
+      .replace(/<\/(p|li|td|th|tr|div|h[1-6])>/gi, " ")
+      .replace(/<[^>]+>/g, "")
+  ).replace(/\s+/g, " ").trim();
+}
+
+const FAQ_H2 = /<h2[^>]*>((?:(?!<\/h2>)[\s\S])*?(?:Frequently\s+Asked|FAQ|Common\s+Questions)(?:(?!<\/h2>)[\s\S])*?)<\/h2>/i;
+
+/**
+ * Extract FAQ Q&A pairs for FAQPage schema.
+ * - Only reads the post's FAQ section when it has one (body H3s and tables are not FAQs).
+ * - Answers are complete, never cut at a character count (fix-list 2026-12-04).
+ * - A pair whose answer holds a table, or is not a clean one-line question with a
+ *   readable answer (<= 1,500 chars), is skipped whole rather than cut.
+ */
 export function extractFaqPairs(content: string): { question: string; answer: string }[] {
   const pairs: { question: string; answer: string }[] = [];
-  const stripTags = (s: string) => s.replace(/<[^>]+>/g, "").replace(/&[^;]+;/g, " ").replace(/\s+/g, " ").trim();
+  const isQuestion = (q: string) => {
+    const l = q.toLowerCase();
+    return q.includes("?") || ["how", "what", "why", "do", "can", "is", "will", "are"].some((w) => l.startsWith(w));
+  };
+  const push = (rawQ: string, rawA: string, needQ: (q: string) => boolean) => {
+    if (/<table/i.test(rawA)) return;
+    const q = faqText(rawQ);
+    const a = faqText(rawA);
+    // A real question is one line; a very long "answer" is article body or footer the HTML
+    // swallowed. Skip such pairs whole rather than truncate them.
+    if (q.length > 10 && q.length <= 200 && a.length > 20 && a.length <= 1500 && needQ(q)) {
+      pairs.push({ question: q, answer: a });
+    }
+  };
+
+  // Scope: the FAQ H2 section (up to the next H2) when the post has one, else the whole post.
+  let scope = content;
+  const faqHead = FAQ_H2.exec(content);
+  if (faqHead) {
+    const rest = content.slice(faqHead.index + faqHead[0].length);
+    const next = rest.search(/<h2[\s>]/i);
+    scope = next === -1 ? rest : rest.slice(0, next);
+  }
 
   // Pattern 1: <h3>Question</h3> <p>Answer</p>
-  const h3Pattern = /<h3[^>]*>(.*?)<\/h3>\s*<p>([\s\S]*?)(?=<h[23]|<\/div|$)/gi;
+  const h3Pattern = /<h3[^>]*>([\s\S]*?)<\/h3>\s*(<p[\s>][\s\S]*?)(?=<h[23][\s>]|<\/div|$)/gi;
   let match;
-  while ((match = h3Pattern.exec(content)) !== null) {
-    const q = stripTags(match[1]);
-    const a = stripTags(match[2]);
-    if (q.length > 10 && a.length > 20 && (q.includes("?") || q.toLowerCase().startsWith("how") || q.toLowerCase().startsWith("what") || q.toLowerCase().startsWith("why") || q.toLowerCase().startsWith("do") || q.toLowerCase().startsWith("can") || q.toLowerCase().startsWith("is") || q.toLowerCase().startsWith("will") || q.toLowerCase().startsWith("are"))) {
-      pairs.push({ question: q, answer: a.slice(0, 500) });
-    }
-  }
+  while ((match = h3Pattern.exec(scope)) !== null) push(match[1], match[2], isQuestion);
 
   // Pattern 2: <strong>Q: Question</strong> ... A: Answer
   if (pairs.length === 0) {
-    const qPattern = /<strong>Q:\s*(.*?)<\/strong>[\s\S]*?A:\s*([\s\S]*?)(?=<strong>Q:|<h[23]|<\/div|$)/gi;
-    while ((match = qPattern.exec(content)) !== null) {
-      const q = stripTags(match[1]);
-      const a = stripTags(match[2]);
-      if (q.length > 10 && a.length > 20) {
-        pairs.push({ question: q, answer: a.slice(0, 500) });
-      }
-    }
+    const qPattern = /<strong>Q:\s*([\s\S]*?)<\/strong>[\s\S]*?A:\s*([\s\S]*?)(?=<strong>Q:|<h[23][\s>]|<\/div|$)/gi;
+    while ((match = qPattern.exec(scope)) !== null) push(match[1], match[2], () => true);
   }
 
   // Pattern 3: FAQ section with <strong>Question?</strong><br />Answer inside <p> tags
   // Common in older Marblism/WP posts where FAQs use bold questions instead of h3 headings
-  if (pairs.length === 0) {
-    const faqSectionMatch = content.match(/Frequently\s+Asked\s+Questions[^<]*<\/h2>([\s\S]*?)(?=<h2|<\/div class|$)/i);
-    if (faqSectionMatch) {
-      const faqSection = faqSectionMatch[1];
-      const strongQPattern = /<p>\s*<strong>(.*?)<\/strong>\s*(?:<br\s*\/?>)?\s*([\s\S]*?)<\/p>/gi;
-      while ((match = strongQPattern.exec(faqSection)) !== null) {
-        const q = stripTags(match[1]);
-        const a = stripTags(match[2]);
-        if (q.length > 10 && a.length > 20 && q.includes("?")) {
-          pairs.push({ question: q, answer: a.slice(0, 500) });
-        }
-      }
-    }
+  if (pairs.length === 0 && faqHead) {
+    const strongQPattern = /<p>\s*<strong>([\s\S]*?)<\/strong>\s*(?:<br\s*\/?>)?\s*([\s\S]*?)<\/p>/gi;
+    while ((match = strongQPattern.exec(scope)) !== null) push(match[1], match[2], (q) => q.includes("?"));
   }
 
   return pairs.slice(0, 10); // Max 10 FAQ items
