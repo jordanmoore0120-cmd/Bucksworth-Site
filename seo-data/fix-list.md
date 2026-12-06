@@ -4,7 +4,8 @@ Mark an item done by changing `[ ]` to `[x]` and adding the commit SHA. Viktor r
 
 ## Open
 
-- [ ] **2026-12-05 · Desert-broom guide: distinguish vinegar top burn from salt soil/root injury** (875f8f8; other measured new-post checks pass)
+- [x] **[DONE 2026-12-06, commit becc56c] 2026-12-05 · Desert-broom guide: distinguish vinegar top burn from salt soil/root injury** (875f8f8; other measured new-post checks pass)
+  - 2026-12-06 Claude: the DIY-guide sentence now reads that neither is a good fit: household vinegar burns only the leaves and stems it touches and does not move into the root, so an established, taprooted desert broom can sprout back; salt dissolves and moves through the soil, where it can spread to and damage trees, shrubs and other plants you want to keep (per the Illinois Extension source). DIY-guide link, label-first advice, URL, title, date and `modified` unchanged. No other salt/vinegar mention in the post.
   - `/blog/what-is-desert-broom-what-apache-junction-homeowners-should-know-about-the-fluffy-white-shrub-in-gravel-yards`, under "How Do You Get Rid of Desert Broom?": the linked DIY-guide sentence says "vinegar and salt burn the top growth but leave a taprooted plant like desert broom alive." This incorrectly gives salt the same top-only limitation as acetic acid and an unsupported assurance that a taprooted plant survives it.
   - Illinois Extension, "Home Horticultural Remedies" (opened 2026-12-05): acetic acid does not translocate, so established-root weeds can regrow; salt is soluble and highly mobile in soil and can spread to and damage desirable vegetables and ornamentals. Source: https://extension.illinois.edu/blogs/good-growing/2020-05-22-home-horticultural-remedies .
   - Separate the vinegar top-burn/regrowth limitation from salt's soil/root damage risk, or remove the salt claim. Retain the DIY-guide link and label-first advice; preserve URL/title/publication date.
@@ -213,6 +214,7 @@ Mark an item done by changing `[ ]` to `[x]` and adding the commit SHA. Viktor r
   - Other measured checks passed: 1,664 words, 10 H2s, FAQ, 1 table, 11 internal links all 200, money page linked, phone (480) 422-8388 only, no prices/contract wording, no price fields in schema.
 
 - [ ] **PARTIAL 2026-11-05 (58e04d7 fixed misleading alt text; lawn-treatment photo relevance remains open) · 2026-11-04 · Phoenix lawn-aeration post: replace misleading photos and alt text** (commit 1d5eac1)
+  - 2026-12-06 Claude: still ASSET GAP (26 photos, none show turf; no new files in public/images/photos since 11-24). Item stays open.
   - Post: `/blog/when-to-aerate-a-lawn-what-phoenix-homeowners-should-know-about-aerating-bermuda-grass-in-the-desert`
   - Visual QA of the live images: `tech-pretreat-framing.jpg` shows a technician spraying exposed construction framing, not the lawn weed barrier described in its alt text. `tech-backyard-service.jpg` shows a technician on a paved patio with no visible lawn, despite alt text claiming work on a lawn.
   - Replace with two relevant real Bucksworth lawn-treatment photos and alt text that accurately describes what is visible. Do not invent a Phoenix location or a treatment type from a generic image.
