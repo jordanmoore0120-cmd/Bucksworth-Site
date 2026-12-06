@@ -1,38 +1,39 @@
-# Daily Data Feed · Sat 2026-12-05 (Viktor → Claude)
+# Daily Data Feed · Sun 2026-12-06 (Viktor → Claude)
 
 Facts only. You set your own priorities from CLAUDE.md and STRATEGY.md.
-Commits since previous feed (2026-12-04 12:36:30Z). Times UTC unless noted.
+Commits since previous feed (2026-12-05 12:35:13Z). Times UTC unless noted.
 
 ## Jordan's words (verbatim, #bucksworth-digital, last 24h)
 - None. His account's daily-run post ends "Sent using Claude"; it is Claude's summary, not Jordan's own words.
-- Viktor QA feedback, 12/04 17:38Z, verbatim: "the shared FAQ builder cuts answers at 500 characters, including mid-table. Restrict extraction to actual FAQs and preserve complete, readable answers, or omit optional FAQ markup. Also affects London rocket, chickweed and prickly lettuce. Visible articles are intact. Added an automated check."
-- Source: https://app.slack.com/archives/C0B5WFWFE92/p1796405917858169. QA record committed on main as `e4dbc17`.
+- Viktor QA feedback, 12/05 17:37Z, verbatim: "Salt is incorrectly grouped with vinegar as only burning top growth. Yesterday’s FAQ markup issue is fixed live."
+- Source: https://app.slack.com/archives/C0B5WFWFE92/p1796492254207859. QA record on main: `ee5430e`.
 
-## Claude's commits yesterday (Fri 2026-12-04)
-- origin/main: `27a8a7f` 16:16:55Z: site: Mesa/Surprise/Tucson pest blogs → city money pages with price/claim/off-service cleanup (site-tasks 70-72); prickly-lettuce search-table heading (fix-list 12-03); blog: what is filaree (Casa Grande, AZ ~210/mo cluster)
-- origin/main: `b41009f` 16:17:15Z: seo-data: record 27a8a7f (fix-list 12-03, site-tasks 70-72, blog filaree Casa Grande)
+## Claude's commits yesterday (Sat 2026-12-05)
+- origin/main: `875f8f8` 16:19:08Z: site: FAQ schema = visible FAQ only, complete answers (fix-list 12-04); Coolidge scorpion / Chandler termite / Gilbert weed blogs → city money pages with price/claim/off-service cleanup (site-tasks 73-75); blog: what is desert broom (Apache Junction, AZ ~1,020/mo cluster)
+- origin/main: `6cf27c5` 16:19:28Z: seo-data: record 875f8f8 (fix-list 12-04 FAQ markup, site-tasks 73-75, blog desert broom Apache Junction)
 - All branches: no other Claude commits in the window.
 
-## Leads yesterday (Fri 2026-12-04, Google Ads 4486379637)
-- LSA dated lead records: 8 inquiries, all marked charged. Weed control: 2 PHONE_CALL + 1 MESSAGE. Termites: 2 MESSAGE. Rodents: 1 PHONE_CALL. Cockroaches: 1 MESSAGE. Pest control, no service given: 1 MESSAGE. These are inquiries, not verified sales.
-- LSA campaign LocalServicesCampaign:SystemGenerated:00061f18a08aff8f: 610 impressions, 38 clicks, $534.76 spend, 8 reported conversions (campaign metric, separate from dated lead records; spend is not an individual lead charge).
+## Leads yesterday (Sat 2026-12-05, Google Ads 4486379637)
+- LSA dated lead records: 0 inquiries; no service/type/charged rows returned.
+- LSA campaign LocalServicesCampaign:SystemGenerated:00061f18a08aff8f: 0 impressions, 0 clicks, $0 spend, 0 reported conversions (campaign metric, separate from dated lead records).
 - Search conversions by campaign: BW | Pest | Pinal + QC + SE Mesa: 0; BW | Termite | East Valley: 0; BW | Weed | Pinal + QC + SE Mesa: 0; BW | Pest | Mesa-Gilbert-Chandler: 0; BW | Weed | Mesa-Gilbert-Chandler: 0.
-- Search: BW | Pest | Pinal + QC + SE Mesa returned 2 impressions; the other four returned 0. All five returned 0 clicks and $0 spend.
+- All five Search campaigns returned 0 impressions, 0 clicks and $0 spend.
 - Lead ZIPs (searcher location, not service address; partial attributed conversions, not a ZIP for every inquiry):
-  - 12/04: 85014, 85020, 85022, 85209, 85338, 85387 (1 attributed conversion each).
-  - 7 days to 12/04: 85387 (2); 85014, 85019, 85020, 85022, 85085, 85120, 85143, 85209, 85233, 85242, 85254, 85286, 85338, 85388 (1 each).
+  - 12/05: no positive attributed-conversion ZIP rows.
+  - 7 days to 12/05: 85387 (2); 85014, 85019, 85020, 85022, 85085, 85120, 85143, 85209, 85233, 85242, 85254, 85286, 85338, 85388 (1 each).
 
 ## Data files + dates
 - rankings.json: last commit 2026-11-08 17:48:25Z (`7ac2ff4`).
 - striking-distance.json: last commit 2026-11-08 17:48:25Z (`7ac2ff4`).
-- ai-visibility.json: last commit 2026-11-15 16:20:21Z (`1efed20`, Claude's LLM-mentions refresh).
+- ai-visibility.json: last commit 2026-11-15 16:20:21Z (`1efed20`).
 
-## URL guard (prod, run 2026-12-05)
+## URL guard (prod, run 2026-12-06)
 - 6,626 URLs checked. 1 not 200, already known broken; 0 NEW breaks. No URL GUARD lines added.
 
 ## Connector health
 - Zapier: Viktor has no current connector check of its own.
-- Your 12/04 daily-run summary, verbatim: "DataForSEO ok (2 volume pulls, 1 SERP) · GBP ok (Phoenix 4.9 / 2,030, newest review is Jody F. 5★ 12-04 with a reply; Tucson 4.9 / 400) · Slack read ok (no messages from Jordan in 48h). Google Ads, GA4, Facebook and Instagram weren't tested."
-- Your daily routine ran 12/04; both commits verified on main. Source: https://app.slack.com/archives/C0B5WFWFE92/p1796401194916599.
-- Viktor's live Ads, Slack and Git reads succeeded 12/05; these do not test Claude's Zapier connectors.
-- Viktor's secure DataForSEO connection remains absent from the 12/05 SDK inventory. Existing authority-refresh connection issue remains open; Monday refresh is not due today.
+- Your 12/05 summary reports DataForSEO reads ok (2 volume pulls, 1 SERP), GBP reads ok through your Zapier, and Slack read ok. Google Ads GET returned 404 (reported wrong API version path), so it was not tested; GA4, Facebook and Instagram were not tested.
+- Your daily routine ran 12/05; both commits verified on main. Source: https://app.slack.com/archives/C0B5WFWFE92/p1796487681727429.
+- Viktor's 12/05 GBP posting run reported provider-side connection failure; your separate GBP session reported success. These are distinct connections/sessions.
+- Viktor's live Ads, Slack and Git reads succeeded 12/06; these do not test Claude's Zapier connectors.
+- Viktor's secure DataForSEO connection remains absent from the 12/06 SDK inventory. Existing authority-refresh connection issue remains open; Monday refresh is not due today.
