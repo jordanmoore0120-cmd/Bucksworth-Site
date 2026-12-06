@@ -901,5 +901,27 @@
       "/apache-junction-az (pos 11.0)",
       "/apache-junction-az/weed-and-lawn-care (pos 12.8)"
     ]
+  },
+  {
+    "date": "2026-12-06",
+    "slug": "what-is-russian-thistle-what-maricopa-homeowners-should-know-about-the-weed-that-becomes-a-tumbleweed",
+    "city": "maricopa-az",
+    "vertical": "weed-and-lawn-care",
+    "sub_service": "post-emergent-weed-treatment",
+    "target_question": "what is russian thistle (russian thistle / salsola tragus / russian thistle weed / tumbleweed plant / russian thistle allergy)",
+    "az_volume": 640,
+    "queue_rank": null,
+    "source": "Live DataForSEO Google Ads search volume, location Arizona, pulled 2026-12-06 (2 pulls, 16 keywords): 'russian thistle' 480/mo (Mar-Apr 2026 590, Dec 2025 390), 'tumbleweed plant' 70, 'salsola tragus' 40, 'russian thistle weed' 30, 'russian thistle allergy' 20 = ~640/mo cluster. Rejected: 'kissing bug' 4,400 / 'kissing bugs in arizona' 1,000 (topic-check exit 1: Gold Canyon kissing-bug post), 'arizona brown spider' 1,900 (brown recluse wording still waiting on Jordan), 'house centipede' 1,600 (legacy /centipede-pest-control 301s + centipede GSC queries), 'firebrat' 590 (near-variant of silverfish, which legacy /silverfish-pest-control owns), 'poa annua' 90, 'henbit' 70. blog-queue.json exhausted (dated 11-08).",
+    "money_page_linked": "/maricopa-az/weed-and-lawn-care/post-emergent-weed-treatment",
+    "serp_type": "informational (live DataForSEO SERP 2026-12-06, 'russian thistle', Phoenix mobile, depth 20: extension/plant-guide/forum/DIY-herbicide pages; no weed-control company in the top 20).",
+    "gate": "topic-check exit 0 for 'russian thistle'; 0 index.json titles/slugs or publish-log target_questions contain russian thistle/salsola; only 'tumbleweed' hits are Tumbleweed Park HVAC/plumbing posts (place name, different intent); gsc-ranking-map has one 'goathead and tumbleweed removal marana' query (Marana, no Maricopa page); nothing in cannibalization.json. Maricopa's last weed post 2026-07-17 (weed & feed, different intent).",
+    "information_gain": "Four-stage ID table (pine-needle seedling to tumbleweed, with hand-pull feasibility per stage), loose-soil germination fact turned into a 'do not rake or dig this winter' step, 12-hour root fact, >90% of seed gone within a year = two clean seasons run the seed bank down, glyphosate-resistance caution, fire/skin/livestock risk list, spiny-weed lookalike table (goatheads, prickly lettuce, desert broom), Maricopa farm-edge/new-neighborhood seed source angle, and an Arizona month-by-month search table (labeled searches only).",
+    "primary_source": "UC Statewide IPM Program, Pest Notes: Russian Thistle, Publication 7486 (https://ipm.ucanr.edu/PMG/PESTNOTES/pn7486.html, read 2026-12-06).",
+    "words": 2215,
+    "internal_links": 12,
+    "striking_distance_linked": [
+      "/maricopa-az/weed-and-lawn-care (11-08 list)",
+      "/maricopa-az/pest-and-termite (11-08 list)"
+    ]
   }
 ]
