@@ -923,5 +923,28 @@
       "/maricopa-az/weed-and-lawn-care (11-08 list)",
       "/maricopa-az/pest-and-termite (11-08 list)"
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "slug": "what-is-buffelgrass-what-tucson-homeowners-should-know-about-the-invasive-grass-that-fuels-desert-fires",
+    "city": "tucson-az",
+    "vertical": "weed-and-lawn-care",
+    "sub_service": "post-emergent-weed-treatment",
+    "target_question": "what is buffelgrass (buffelgrass / buffel grass / buffelgrass arizona / cenchrus ciliaris / buffelgrass tucson / buffelgrass removal)",
+    "az_volume": 1000,
+    "queue_rank": null,
+    "source": "Live DataForSEO Google Ads search volume, location Arizona, pulled 2026-12-07 (2 pulls, 39 keywords): 'buffelgrass' 1,000/mo (Dec 2025 1,300, Feb 2026 1,900 peak, Jun 480 low); 'buffel grass' 1,000 (same Google cluster, not added); 'buffelgrass arizona' 110, 'cenchrus ciliaris' 30, 'buffelgrass tucson' 30, 'buffelgrass removal' 20. Also pulled: purslane 1,600 (summer peak), dandelion 5,400 (national/edible intent), silverleaf nightshade 480, clover in lawn 480, foxtail weed 390, spurge 320, termite mud tubes 320, nutsedge 260, oxalis 260, horseweed 260, bur clover 110, poa annua 90, henbit 70, fiddleneck 50. Rejected: black widow 5,400 (topic-check exit 1, 5 URLs), bermuda/crabgrass/fountain grass (topic-check exit 1). blog-queue.json exhausted (dated 11-08).",
+    "money_page_linked": "/tucson-az/weed-and-lawn-care/post-emergent-weed-treatment",
+    "serp_type": "informational (live DataForSEO SERP 2026-12-07, 'buffelgrass', Tucson mobile, depth 20: knowledge graph + AI Overview + PAA + short videos + perspectives + images; organic = plant-guide, azcentral, FWS, research and stock-photo pages; no weed-control company in the top 20).",
+    "gate": "topic-check exit 0 for 'buffelgrass' and 'buffel grass'; 0 index.json titles/slugs or publish-log target_questions contain buffel; ~45 legacy weed posts mention buffelgrass once in passing, none target it; nothing in gsc-ranking-map or cannibalization.json. Tucson's last post 2026-10-02 (drain flies, different vertical).",
+    "information_gain": "Dormant vs growing ID table with spray/dig feasibility, hairy-ligule + rough-rachis checks, three native look-alikes (bristlegrass, tanglehead, Arizona cottontop) + fountain grass, fire figures (1,400F, 20 ft flames, football field in <3 min), seed in 6 weeks, UA Extension 50%-green spray rule and 2-4% glyphosate, root-ball removal and bag-to-trash (not green waste), USGS Saguaro NP finding that repeat treatment <3 years apart matters most, Pima County unincorporated enforcement steps (notice, plan, lien), a Tucson season planner labeled as our guidance, and an Arizona monthly search table labeled searches only.",
+    "primary_source": "UA Cooperative Extension, 'What to Do if There Is Buffelgrass on Your Property' (Ben Tully, April 2026, https://extension.arizona.edu/publication/what-do-if-there-bufflegrass-your-property); 'Buffelgrass and Fountain Grass Identification Pocket Guide', 2nd ed. 2017 (https://desertmuseum.org/buffelgrass/buffelgrass_identification.pdf, text read in full); USGS news 2023-05-01 on the Saguaro NP 2011-2020 study; UA AZ1482 Non-Native Invasive Plants of Arizona (2019); Pima County Public Library buffelgrass page. All read 2026-12-07.",
+    "words": 2225,
+    "internal_links": 12,
+    "striking_distance_linked": [
+      "/tucson-az/weed-and-lawn-care (11-08 list, pos 14.9)",
+      "/sahuarita-az/weed-and-lawn-care (11-08 list, pos 17.0)",
+      "/marana-az/weed-and-lawn-care/pre-emergent-weed-control (11-08 list, pos 18.1)"
+    ]
   }
 ]
