@@ -66,3 +66,10 @@ Terms, Privacy Policy, and an **Accessibility Statement** must reflect what the 
 | llms.txt | Exists ✓. Now leads with pest/termite + weed and says 35 cities ✓ (live check 2026-10-02). Google says llms.txt is not needed for AI features; keep it accurate, don't invest more in it |
 | Accessibility Statement | **/accessibility → 404 ✗** |
 | Privacy / Terms | Live (200) ✓. Content review still needed |
+
+## Official-source factual guards (verified 2026-12-07)
+The historical 40–60-word/Speakable suggestions above are third-party ideas, not Google eligibility requirements. Google's consolidated guide says no ideal length, mandatory tiny chunks or special AI schema/files. Keep important information as visible text; structured data must match it.
+Source: https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
+CI's Dec 6 service-map article supplies no controlled evidence that coded polygons overcome proximity, guarantee territory-wide rankings, or cause AI engines to ignore all businesses without geographic schema. Do not treat these claims as engine requirements or Bucksworth measurements. `areaServed` can use Text, Place, AdministrativeArea or GeoShape; valid vocabulary is not a ranking promise.
+Sources: https://www.ciwebgroup.com/blog/why-visual-service-area-maps-fail-ai-search/ ; https://schema.org/areaServed ; Google source above. No site or profile edits authorized.
+The September audit above is historical, not current status. Its reported `PestControlService` does not establish a valid schema.org type; see the official-source correction in ai-search-guidelines.md.
