@@ -946,5 +946,27 @@
       "/sahuarita-az/weed-and-lawn-care (11-08 list, pos 17.0)",
       "/marana-az/weed-and-lawn-care/pre-emergent-weed-control (11-08 list, pos 18.1)"
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "slug": "what-are-foxtails-what-gold-canyon-homeowners-should-know-about-the-winter-grass-that-hurts-dogs",
+    "city": "gold-canyon-az",
+    "vertical": "weed-and-lawn-care",
+    "sub_service": "pre-emergent-weed-control",
+    "target_question": "what are foxtails (foxtail / foxtails / foxtail weed / foxtail grass / foxtail plant / foxtails and dogs / red brome)",
+    "az_volume": 1000,
+    "queue_rank": null,
+    "source": "Live DataForSEO Google Ads search volume, location Arizona, pulled 2026-12-08 (3 pulls, 45 keywords): 'foxtail' 1,000/mo (Dec 2025 390, Jan 390, Feb 480, Mar 1,300); 'foxtails' 1,000 (Mar-Apr 1,300); 'foxtail weed' 390; 'foxtail plant' 260; 'foxtail grass' 140; 'foxtail dog'/'foxtails and dogs' 140; 'what is a foxtail' 110; 'red brome' 110. Also pulled: pack rat 2,900 (rejected: topic-check exit 1, Tucson roof-rat/pack-rat post + Gold Canyon kissing-bug post), deer mouse 1,000 (low-desert accuracy risk), dandelion 5,400 (national intent), field mice 480, spurge 320, nutsedge 260, oxalis 260, house mouse 260, wild oats 140, bur clover 110, poa annua 90. blog-queue.json exhausted (dated 11-08).",
+    "money_page_linked": "/gold-canyon-az/weed-and-lawn-care/pre-emergent-weed-control",
+    "serp_type": "informational (live DataForSEO SERP 2026-12-08, 'foxtail weed', Phoenix desktop, depth 20: AI Overview + PAA + images + popular products + related searches; organic = lawn-brand blogs, hay forums, Wikipedia, stock photos, extension pages; no weed-control company in the top 20).",
+    "gate": "topic-check exit 0 for 'foxtail' (also spurge/nutsedge/oxalis/foxtail-family checked); 0 index.json titles/slugs or publish-log target_questions contain foxtail; 5 legacy data files mention foxtail in passing, none target it; nothing in gsc-ranking-map or cannibalization.json. Gold Canyon's last post was the kissing-bug guide (pest vertical).",
+    "information_gain": "Names the two winter foxtails Arizonans actually meet (hare/wall barley Hordeum murinum and red brome Bromus rubens) vs the summer Setaria foxtails in national lawn articles and the high-country native foxtail barley (H. jubatum, 5,000-7,500 ft per UA); side-by-side ID table (auricles, seed head, color, where in 85118); Arizona monthly search table labeled searches only showing Mar = 3x Jan (act Dec-Feb); dog-awn signs by body part with vet referral; red brome fire-fuel note (USGS/USFS); Gold Canyon lot hot spots as our field guidance.",
+    "primary_source": "UA Cooperative Extension, M. Pena, 'Hare Barley' (2 May 2023, vegetableipmupdates.arizona.edu, read in full); UC IPM Weed Gallery 'Hare barley'; USDA Forest Service FEIS Bromus rubens; UA Arizona invasive plants 'Foxtail barley grass'; USGS red brome/Sonoran fire pages; AKC and PetMD on foxtail signs. All read 2026-12-08.",
+    "words": 2130,
+    "internal_links": 12,
+    "striking_distance_linked": [
+      "/apache-junction-az/weed-and-lawn-care (11-08 list, pos 12.8)",
+      "/mesa-az/weed-and-lawn-care (11-08 list, pos 16.0)"
+    ]
   }
 ]

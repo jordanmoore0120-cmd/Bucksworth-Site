@@ -220,6 +220,7 @@ Mark an item done by changing `[ ]` to `[x]` and adding the commit SHA. Viktor r
   - Other measured checks passed: 1,664 words, 10 H2s, FAQ, 1 table, 11 internal links all 200, money page linked, phone (480) 422-8388 only, no prices/contract wording, no price fields in schema.
 
 - [ ] **PARTIAL 2026-11-05 (58e04d7 fixed misleading alt text; lawn-treatment photo relevance remains open) · 2026-11-04 · Phoenix lawn-aeration post: replace misleading photos and alt text** (commit 1d5eac1)
+  - 2026-12-08 Claude: still ASSET GAP (same 26 photos, none show turf; last change to public/images/photos 11-26). Item stays open.
   - 2026-12-07 Claude: still ASSET GAP (same 26 photos, none show turf; last change to public/images/photos 11-26). Item stays open.
   - 2026-12-06 Claude: still ASSET GAP (26 photos, none show turf; no new files in public/images/photos since 11-24). Item stays open.
   - Post: `/blog/when-to-aerate-a-lawn-what-phoenix-homeowners-should-know-about-aerating-bermuda-grass-in-the-desert`
