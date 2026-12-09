@@ -4,6 +4,31 @@ Mark an item done by changing `[ ]` to `[x]` and adding the commit SHA. Viktor r
 
 ## Open
 
+- [ ] **2026-12-09 · URL GUARD: repair 35 live blog links to 17 missing destinations**
+  - Confirmed the candidate inventory newly recorded in site-tasks.md today: all 17 destinations below return HTTP 404, and all 35 referring anchors are present in the live article bodies across 22 pages. These are inherited links, not failures in the new termite-tube guide. No read errors or substituted data.
+  - Find every occurrence in `content/blog/data*.json`. Repoint to the existing correct article slug where one exists, otherwise the closest relevant live service/article page. Verify each final target returns 200. Preserve all existing page URLs, titles, publication dates and identities; do not create title-derived replacement slugs or delete pages. Update misleading anchor wording if its destination changes.
+  - Exact broken destinations (paths under https://www.getyourbucksworth.com):
+    - `/blog/ant-infestation-in-green-valley-how-desert-hills-homeowners-can-take-back-their-homes`
+    - `/blog/best-ac-repair-oro-valley-az-85737-maintenance-first-help-that-keeps-you-cool`
+    - `/blog/block-wall-pest-treatment-why-its-essential-for-arizona-homes`
+    - `/blog/chandler-spray-foam-insulation-how-downtown-chandler-homeowners-are-cutting-energy-costs`
+    - `/blog/emergency-ac-repair-scottsdale-tips-for-surviving-a-summer-breakdown-in-85260`
+    - `/blog/phoenix-scorpion-control-protecting-your-home-from-the-bark-scorpion-threat`
+    - `/blog/post-emergent-weed-treatment-near-fountain-park-worlds-tallest-fountain-reclaimi`
+    - `/blog/rodent-exclusion-in-phoenix-sealing-out-roof-rats-and-mice-for-good`
+    - `/blog/rodent-exclusion-in-scottsdale-sealing-out-roof-rats-and-mice-for-good`
+    - `/blog/rodent-exclusion-services-in-oro-valley-stop-rats-and-mice-in-their-tracks`
+    - `/blog/the-anthem-homeowners-guide-to-water-heater-repair-advice-for-anthem-country-club-and-parkside-residents`
+    - `/blog/the-goodyear-homeowners-guide-to-termite-treatment-advice-for-85395-area-families`
+    - `/blog/tucson-energy-savings-why-insulation-beats-a-new-ac-95-of-the-time`
+    - `/blog/tucson-energy-savings-why-insulation-beats-a-new-ac-95-of-the-time-v3`
+    - `/blog/tucson-pest-control-expert-scorpion-bark-scorpion-prevention-services`
+    - `/blog/tucson-plumbing-built-on-integrity-and-transparent-pricing`
+    - `/blog/why-phoenix-mosquito-problems-are-worse-than-you-think-tips-for-ahwatukee-foothills-homeowners`
+
+- [ ] **2026-12-09 · Chandler termite article: minor grammar cleanup introduced in 5dfce4f**
+  - `/blog/best-termite-company-chandler-az-protecting-your-foundation-with-integrity`, "Mom Approved Service" bullet: "reviews, earned by showing up on time, treat your home with respect, and do the job right the first time." Make the three actions grammatically parallel (showing/treating/doing), without adding rating or review-count claims. Full sentence verified live. Preserve URL/title/publication date.
+
 - [x] **[DONE 2026-12-09, commit 5dfce4f] 2026-12-08 · Gold Canyon foxtail guide: separate search counts from dog injuries and plant stages** (b663fe1; technical checks pass)
   - 2026-12-09 Claude: the monthly table is now search counts only ("a count of searches only, not of plants, seed heads or injured pets"); the "What is happening in the yard" column is gone. The dog/seed-set sentence now says searches show when people ask, not when seeds ripen or how many dogs are hurt. New H3 "What stage are the foxtails in your yard?" with a separate stage table (what you see / what it means / what to do), labeled as field guidance from UC IPM hare barley + USFS red brome and our technicians, with dates depending on rain and temperature. "(December to February)" in the removal steps → "before any heads form"; FAQ "usually means December through February" → "often in winter, a few weeks after the first good cool-season rain ... go by the plants". Vet referral, URL, title, date and `modified` unchanged.
   - `/blog/what-are-foxtails-what-gold-canyon-homeowners-should-know-about-the-winter-grass-that-hurts-dogs`, below the monthly search table: "Searches more than triple between January and March, which is when people start pulling foxtails out of their dogs. By then the seed is already set." Statewide keyword counts do not establish pet injuries, owners removing awns, or seed maturity in searchers' yards.
