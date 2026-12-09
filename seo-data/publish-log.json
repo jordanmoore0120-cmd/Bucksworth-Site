@@ -968,5 +968,27 @@
       "/apache-junction-az/weed-and-lawn-care (11-08 list, pos 12.8)",
       "/mesa-az/weed-and-lawn-care (11-08 list, pos 16.0)"
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "slug": "what-are-termite-tubes-what-san-tan-valley-homeowners-should-know-about-mud-tubes-on-the-foundation",
+    "city": "san-tan-valley-az",
+    "vertical": "pest-and-termite",
+    "sub_service": "termite-treatment",
+    "target_question": "what are termite tubes (termite tubes / termite mud tubes / mud tubes / what do termite mud tubes look like)",
+    "az_volume": 1000,
+    "queue_rank": null,
+    "source": "Live DataForSEO Google Ads search volume, location Arizona, pulled 2026-12-09: 'termite tubes' 1,000/mo (Nov-Jan 1,300, Oct 2026 2,400, Jun-Jul 720); 'termite mud tubes' 320; 'mud tubes' 140; 'what do termite mud tubes look like' 10. Also pulled: giant desert centipede 1,000 and desert centipede 1,000 (rejected: /centipede-pest-control legacy page owns centipede, topic-check exit 1 on 'arizona centipede'), centipede sting 480, do scorpions hibernate 140 (rejected: existing /blog/safe-scorpion-prevention-during-winter-nights), arizona giant centipede 110. silverfish/roof rats/what do scorpions eat: topic-check exit 1. blog-queue.json exhausted (dated 11-08).",
+    "money_page_linked": "/san-tan-valley-az/pest-and-termite/termite-treatment",
+    "serp_type": "informational (live DataForSEO SERP 2026-12-09, 'termite tubes', Phoenix mobile, depth 20: AI Overview + knowledge graph + images + PAA + short videos + forums + video + local pack; organic = pest-company explainers, Reddit, WDO articles). Blog post that links up to the money page fits; local pack handled by GBP.",
+    "gate": "topic-check exit 0 for 'termite tubes' and 'termite mud tubes'; 0 index.json titles/slugs or publish-log target_questions contain 'mud tube'/'termite tube'; 4 legacy posts mention mud tubes in passing as one sign among many (Casa Grande/Mesa/QC 'signs of termites' posts target the broader signs question); nothing in gsc-ranking-map or cannibalization.json. San Tan Valley had 1 termite post (treatment guide, different intent). Picked STV over Queen Creek because QC already has a 'signs of termites' post.",
+    "information_gain": "Arizona-specific: names the desert subterranean termite (Heterotermes aureus) and UA's description of its tubes (small, round, nearly airtight, light-colored fecal lining, often 24+ in. high); separates them from Gnathamitermes desert-termite mud sheeting on dead plants/firewood, which UA says does not cause structural damage (most national guides skip this); 4-row mud-type risk table; UA 'avoid stucco below grade' tied to slab-on-grade stucco homes; scrape-and-recheck activity test; DIY vs pro table from UA's liquid/bait options.",
+    "primary_source": "University of Arizona Cooperative Extension AZ1369, 'Arizona Termites of Economic Importance' (Baker & Marchosky, June 2005), read in full 2026-12-09. UC IPM pn7415 returned HTTP 503 and was not used.",
+    "words": 2290,
+    "internal_links": 12,
+    "striking_distance_linked": [
+      "/san-tan-valley-az (11-08 list, pos 17.0)",
+      "/florence-az/pest-and-termite (11-08 list, pos 9.2)"
+    ]
   }
 ]
