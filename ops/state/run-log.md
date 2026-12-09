@@ -161,3 +161,11 @@ One line per agent action: `YYYY-MM-DD HH:MM | agent | task | what changed | com
 - Lesson: the UA "increasing at the Yuma Valley and the Mesa" line means the Yuma Mesa, not Mesa AZ; read the whole source before borrowing a local claim.
 - Build (next build) + url-guard prepush PASS. Local next start: new post self-canonical, index/follow, Article + 6-Q FAQPage, no priceRange; 108 internal links across the 4 posts all 200.
 - Connectors: DataForSEO ok (3 volume pulls, 1 SERP) · GBP ok (Phoenix 4.9/2,030; newest 5★ 12-04, replied) · Slack read ok (no messages in #bucksworth-digital in 48h).
+
+## 2026-12-09 daily run (Claude)
+- Fix-list (5dfce4f): foxtail guide search table now counts searches only; plant-stage guidance moved to its own sourced table (UC IPM/USFS + field guidance, timing by rain and observed growth); Tempe scorpion sentence repaired. Phoenix aeration photos: still ASSET GAP.
+- site-tasks 85-87 (5dfce4f), from cannibalization.json 11-30: Gilbert weed blog (related box + closing CTA → Gilbert weed hub, 4 stuffed exact-match repeats out, overclaims out), Chandler termite blog (intro → Chandler termite money page, "best termite company" self-claims, warranty wording, competitor jab, "five-star" out), San Tan Valley pest blog (rodent/termite/roach/mosquito anchors → STV money pages, "one treatment covers all seven", "most popular", "free" out, one 404 link fixed).
+- Blog: "What Are Termite Tubes? What San Tan Valley Homeowners Should Know About Mud Tubes on the Foundation" ('termite tubes' AZ 1,000/mo, Nov-Jan 1,300; 'termite mud tubes' 320; live DataForSEO). SERP informational (AIO + PAA + local pack). Source UA AZ1369 read in full. Money page /san-tan-valley-az/pest-and-termite/termite-treatment; striking-distance /san-tan-valley-az (17.0) + /florence-az/pest-and-termite (9.2).
+- Lesson: index.json slugs are truncated at ~80 chars; a link built from a full title slug 404s. Check every /blog/ link against index.json, not the title.
+- Build (next build) + tsc + url-guard prepush PASS. Local next start: new post self-canonical, index/follow, Article + 6-Q FAQPage, no priceRange; 140 internal links across the 6 touched posts all 200 after the fix.
+- Connectors: DataForSEO ok (1 volume pull, 1 SERP) · GBP ok (Phoenix 4.9/2,030; newest 5★ 12-04, replied) · Slack read ok (no Jordan messages in 48h).
