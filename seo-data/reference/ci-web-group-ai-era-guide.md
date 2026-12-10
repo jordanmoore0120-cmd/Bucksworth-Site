@@ -67,9 +67,12 @@ Terms, Privacy Policy, and an **Accessibility Statement** must reflect what the 
 | Accessibility Statement | **/accessibility → 404 ✗** |
 | Privacy / Terms | Live (200) ✓. Content review still needed |
 
-## Official-source factual guards (verified 2026-12-07)
+## Official-source factual guards (verified 2026-12-10)
 The historical 40–60-word/Speakable suggestions above are third-party ideas, not Google eligibility requirements. Google's consolidated guide says no ideal length, mandatory tiny chunks or special AI schema/files. Keep important information as visible text; structured data must match it.
 Source: https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
 CI's Dec 6 service-map article supplies no controlled evidence that coded polygons overcome proximity, guarantee territory-wide rankings, or cause AI engines to ignore all businesses without geographic schema. Do not treat these claims as engine requirements or Bucksworth measurements. `areaServed` can use Text, Place, AdministrativeArea or GeoShape; valid vocabulary is not a ranking promise.
 Sources: https://www.ciwebgroup.com/blog/why-visual-service-area-maps-fail-ai-search/ ; https://schema.org/areaServed ; Google source above. No site or profile edits authorized.
 The September audit above is historical, not current status. Its reported `PestControlService` does not establish a valid schema.org type; see the official-source correction in ai-search-guidelines.md.
+
+CI's Dec 9 seasonal GEO article supplies no primary engine documentation or controlled evidence for a universal 90–120-day entity-resolution clock, mandatory December rebuild or guaranteed spring AI recommendations. Google's consolidated guide says existing SEO applies and eligibility does not guarantee inclusion. Do not turn the vendor timeline into an engine rule or a site-rebuild instruction. Source: https://www.ciwebgroup.com/blog/why-december-perfect-time-launch-2027-geo-strategy/ ; Google source above (read 2026-12-10).
+CI's Dec 7 ROI phases and Dec 8 texting comparison are vendor frameworks, not verified Bucksworth results or tests of every CRM. Their guaranteed revenue/100% follow-up and 98% open-rate assertions lack linked primary measurements; they do not authorize new SMS systems, tracking edits or appointment writes. Sources: https://www.ciwebgroup.com/blog/tracking-roi-ai-consulting-services/ ; https://www.ciwebgroup.com/blog/chiirp-integration-vs-native-crm-texting/ (read 2026-12-10).
