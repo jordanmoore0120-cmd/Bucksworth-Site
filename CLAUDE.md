@@ -69,7 +69,8 @@ content that RANKS and DRIVES PHONE CALLS, built on real search intent, with zer
 
 **You pull your own data (Jordan 2026-10-07).** Zapier connectors are live. Each session, pull what
 your work needs straight from the source: GSC/GA4, Google Ads/LSA, GBP (both listings, reviews,
-posts), Facebook/Instagram and DataForSEO. Don't wait for Viktor's files. Viktor's
+posts), Facebook/Instagram and DataForSEO. Don't wait for Viktor's files. **Search Console + GA4: read the daily Drive
+feed (folder "Bucksworth Claude Data", see `.claude/skills/search-console-ga4`) every session.** Viktor's
 `seo-data/*.json` and `daily-brief.md` are a backup and a cross-check only. If they disagree with a
 live pull, the live pull wins. Note the conflict in your run summary.
 

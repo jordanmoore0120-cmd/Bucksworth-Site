@@ -5,13 +5,27 @@ description: Google Search Console + GA4 for getyourbucksworth.com — property 
 
 # Search Console + GA4
 
-## Access (as of 2026-10-07)
-- **Search Console:** Claude has NO direct connector yet. Use the repo data Viktor's
-  pipeline writes weekly: `seo-data/gsc-ranking-map.json`, `seo-data/striking-distance.json`
-  and `seo-data/performance.json`. Check each file's date and say how old the data is.
-  If you need a live query, ask in Slack. A direct connector is on the build list.
-- **GA4:** Zapier app "Google Analytics 4" (6 actions). It returned `access_token missing`
-  on 2026-10-06, so Jordan has to reconnect it. Test it before relying on it.
+## Access (updated 2026-12-10): read the Drive feed FIRST
+- **Daily feed in Google Drive, folder "Bucksworth Claude Data"** (folder id `1UywKgqDnHFPyR3hA7OUtY4vR3aMJ99yv`,
+  Jordan's Drive; read it with your Google Drive connector). An Apps Script under Jordan's Google
+  account ("Bucksworth Data Feed for Claude (Viktor)", GCP project `bucksworth-data-feed`) refreshes it
+  every day ~4am AZ. Check `_feed-status.json` first: `generated_at`, row counts per file, and `errors`
+  (non-empty = that file is stale; say so in your run summary and ping Viktor in #bucksworth-digital).
+  Each file is `{generated_at, rows:[...]}`:
+  - `gsc-daily-90d.json`: date, clicks, impressions, ctr, position
+  - `gsc-query-page-28d.json` / `gsc-query-page-prev28d.json`: query + page, last 28 final days vs the
+    28 days before (use for cannibalization, striking distance, period deltas)
+  - `gsc-page-28d.json`, `gsc-device-country-28d.json` (device split)
+  - `ga4-daily-90d.json`: sessions, totalUsers, engagedSessions, keyEvents
+  - `ga4-channels-28d.json`: channel group + source/medium
+  - `ga4-landing-pages-28d.json`: landingPage + channel, sessions, engagedSessions, keyEvents, bounceRate
+  - `ga4-events-28d.json`: eventName + pagePath (calls/forms = key events)
+  - `ga4-cities-28d.json`: visitor city (top 300)
+- GA4 property for the live site: `properties/538697254` ("buck 2026 analytics", stream
+  `G-ZDL1V7HMVV`). Ignore the old properties (369427854 old WP site, 390450885 phoenix subdomain).
+- `seo-data/gsc-ranking-map.json`, `striking-distance.json`, `performance.json` are OLD (last 2026-11-08).
+  Use the Drive feed instead. The Zapier GA4 app has been broken since 2026-10-06; don't rely on it.
+- Google Ads/LSA data: `seo-data/ads-insights.json` (Viktor, every Monday) + Viktor's weekly review in Slack.
 - Property: `sc-domain:getyourbucksworth.com` (domain property). Live host is
   `https://www.getyourbucksworth.com` (the apex 301s to www). GA4 tag `G-ZDL1V7HMVV`.
 
