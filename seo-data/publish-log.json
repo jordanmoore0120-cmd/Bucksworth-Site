@@ -990,5 +990,28 @@
       "/san-tan-valley-az (11-08 list, pos 17.0)",
       "/florence-az/pest-and-termite (11-08 list, pos 9.2)"
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "slug": "what-is-clover-in-a-lawn-what-queen-creek-homeowners-should-know-about-bur-clover-and-winter-lawn-weeds",
+    "city": "queen-creek-az",
+    "vertical": "weed-and-lawn-care",
+    "sub_service": "weed-and-feed-program",
+    "target_question": "why is there clover in my lawn (clover in lawn / clover in grass / bur clover / white clover / how to get rid of clover in lawn)",
+    "az_volume": 480,
+    "queue_rank": null,
+    "source": "Live DataForSEO Google Ads search volume, location Arizona, pulled 2026-12-10: 'clover in lawn' 480/mo (Mar 1,000, Dec-Jan 260), 'clover in grass' 480 (Mar 1,000), 'white clover' 210, 'bur clover' 110, 'clover weed' 50, 'how to get rid of clover in lawn' 40, 'black medic' 30, 'clover in bermuda grass' 10. Also pulled: black widow spider 5,400 (rejected: topic-check exit 1, 12+ existing widow posts incl. Mesa/Phoenix question posts), termite swarmers 260, poa annua 90, henbit 70, dandelion weed 70, arizona weeds 260, oxalis 260. blog-queue.json exhausted (dated 11-08).",
+    "money_page_linked": "/queen-creek-az/weed-and-lawn-care/weed-and-feed-program",
+    "striking_distance_linked": [
+      "/queen-creek-az/weed-and-lawn-care/weed-and-feed-program (721 imp, pos 15.9, striking-distance.json 11-08)"
+    ],
+    "serp_type": "informational/mixed (live DataForSEO SERP 2026-12-10, 'clover in lawn', Phoenix mobile, depth 20: AI Overview + PAA + video + forums + images + perspectives; organic = Reddit, extension 'Lawn and Turfgrass Weeds: White Clover', Scotts, RHS, clover-lawn pros/cons and get-rid-of guides). No local pack. Blog post linking up to the QC weed-and-feed money page fits.",
+    "gate": "topic-check exit 0 for 'clover in lawn' and 'clover in grass'; 0 index.json titles/slugs or publish-log target_questions contain 'clover'; nothing in gsc-ranking-map or cannibalization.json for clover. QC has stinknet (11-28) and weed-killer-pets (11-13) question posts, different questions; H2 outline differs from the 5 latest winter-weed posts (look-alike table + search table + 4-step order).",
+    "information_gain": "Separates the four 'clover' plants Arizona homeowners mean (white clover perennial, bur clover and black medic annuals, oxalis look-alike) with flowers/pods/life cycle per UC IPM Pest Notes 7490; UC's nitrogen-fixation explanation and 'yellow turf and green clover' quote; fall germination at 50-60F soil tied to QC overseeding season; UC note that 2,4-D injures but does not control clover (why store weed-and-feed leaves clover); bee-sting and bur-in-pet-fur concerns; search-count table labeled searches only.",
+    "photos": "tech-backyard-service.jpg, tech-treating-home.jpg (alts describe only what is visible; no turf shown; service area stated separately). ASSET GAP: no turf photos in public/images/photos.",
+    "words": 1767,
+    "h2": 8,
+    "faq": 5,
+    "internal_links": 11
   }
 ]
