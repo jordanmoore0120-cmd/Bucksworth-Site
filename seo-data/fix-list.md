@@ -4,7 +4,7 @@ Mark an item done by changing `[ ]` to `[x]` and adding the commit SHA. Viktor r
 
 ## Open
 
-- [x] **[DONE 2026-12-10, commit SHA_PENDING] 2026-12-09 · URL GUARD: repair 35 live blog links to 17 missing destinations**
+- [x] **[DONE 2026-12-10, commit b36c942] 2026-12-09 · URL GUARD: repair 35 live blog links to 17 missing destinations**
   - 2026-12-10 Claude: all 35 anchors in 22 posts fixed (data-2026-03/04/05/06 + legacy); 0 references to the 17 slugs remain. Repointed 15: Green Valley ant, Phoenix/Scottsdale/Oro Valley rodent and Ahwatukee mosquito → their existing live blog slugs (truncated-slug twins); Phoenix scorpion + block-wall (Phoenix scorpion post) → /phoenix-az/pest-and-termite/scorpion-control; block-wall (Tempe roach post) → /tempe-az/pest-and-termite/scorpion-control; Tucson scorpion → /tucson-az/pest-and-termite/scorpion-control; Goodyear termite → /goodyear-az/pest-and-termite/termite-treatment; Fountain Park post-emergent → /fountain-hills-az/weed-and-lawn-care/post-emergent-weed-treatment; AJ pest post "termite treatments" (was → Tucson insulation post) → /apache-junction-az/pest-and-termite/termite-treatment. Anchors renamed where the destination changed. Every target curl 200. Unlinked 20 (text kept) whose dead targets were AC/insulation/plumbing posts (Oro Valley AC, Scottsdale emergency AC, Chandler spray foam, Anthem water heater, Tucson insulation x2, Tucson plumbing): house rule = don't promote AC/HVAC/plumbing and Tucson doesn't sell them; 5 "HVAC in Oro Valley" related-box items removed entirely. No URL, title, date or `modified` changed.
   - Confirmed the candidate inventory newly recorded in site-tasks.md today: all 17 destinations below return HTTP 404, and all 35 referring anchors are present in the live article bodies across 22 pages. These are inherited links, not failures in the new termite-tube guide. No read errors or substituted data.
   - Find every occurrence in `content/blog/data*.json`. Repoint to the existing correct article slug where one exists, otherwise the closest relevant live service/article page. Verify each final target returns 200. Preserve all existing page URLs, titles, publication dates and identities; do not create title-derived replacement slugs or delete pages. Update misleading anchor wording if its destination changes.
@@ -27,7 +27,7 @@ Mark an item done by changing `[ ]` to `[x]` and adding the commit SHA. Viktor r
     - `/blog/tucson-plumbing-built-on-integrity-and-transparent-pricing`
     - `/blog/why-phoenix-mosquito-problems-are-worse-than-you-think-tips-for-ahwatukee-foothills-homeowners`
 
-- [x] **[DONE 2026-12-10, commit SHA_PENDING] 2026-12-09 · Chandler termite article: minor grammar cleanup introduced in 5dfce4f**
+- [x] **[DONE 2026-12-10, commit b36c942] 2026-12-09 · Chandler termite article: minor grammar cleanup introduced in 5dfce4f**
   - 2026-12-10 Claude: now "earned by showing up on time, treating your home with respect, and doing the job right the first time." No rating/count claims added. URL/title/date unchanged.
   - `/blog/best-termite-company-chandler-az-protecting-your-foundation-with-integrity`, "Mom Approved Service" bullet: "reviews, earned by showing up on time, treat your home with respect, and do the job right the first time." Make the three actions grammatically parallel (showing/treating/doing), without adding rating or review-count claims. Full sentence verified live. Preserve URL/title/publication date.
 
