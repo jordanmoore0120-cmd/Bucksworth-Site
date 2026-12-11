@@ -1013,5 +1013,32 @@
     "h2": 8,
     "faq": 5,
     "internal_links": 11
-  }
+  },
+ {
+  "date": "2026-12-11",
+  "slug": "what-is-nutsedge-what-coolidge-homeowners-should-know-about-nutgrass-that-comes-back-every-spring",
+  "city": "coolidge-az",
+  "vertical": "weed-and-lawn-care",
+  "sub_service": "post-emergent-weed-treatment",
+  "target_question": "what is nutsedge (nutsedge / nutgrass / purple nutsedge / yellow nutsedge / does nutsedge die in winter)",
+  "az_volume": 260,
+  "queue_rank": null,
+  "source": "Live DataForSEO Google Ads search volume, location Arizona, pulled 2026-12-11: 'nutsedge' 260/mo (Aug-Sep 390, Dec 2025 170), 'nutgrass' 140 (Aug 210), 'how to get rid of nutsedge' 10, 'how to get rid of nutgrass' 10. Also pulled and rejected: 'dandelions' 5,400 (head term mostly non-weed intent; 'dandelion weed' 70, 'how to get rid of dandelions' 10), 'sahara mustard' 170 (already covered by the 12-01 London rocket post's Sahara mustard section), 'oxalis' 260 (look-alike section in the 12-10 clover post), 'purslane' 1,600 (mostly edible/summer intent), 'how to get rid of mice' 390 (15+ rodent posts), 'spurge weed' 320, 'annual bluegrass'/'poa annua' 90, 'henbit' 70. blog-queue.json exhausted (dated 11-08).",
+  "money_page_linked": "/coolidge-az/weed-and-lawn-care/post-emergent-weed-treatment",
+  "striking_distance_linked": [
+   "/coolidge-az/weed-and-lawn-care (378 imp, pos 13.6, striking-distance.json 11-08)"
+  ],
+  "serp_type": "informational (live DataForSEO SERP 2026-12-11, 'nutsedge', Phoenix mobile, depth 20: knowledge graph + PAA + video + perspectives + images; organic = lawn-care company blogs (Blue Sky Landscaping, Sunco Lawns, Weedex, Advance Lawn Care, Fairway Green, Perennial Lawn Care), UGA/U Arkansas extension, AOL/JustAnswer). No local pack. Lawn-care companies rank for the informational term, so a blog post linking up to the Coolidge post-emergent money page fits.",
+  "gate": "topic-check exit 0 for 'nutsedge' and 'nutgrass'; 0 index.json titles or publish-log target_questions contain nutsedge/nutgrass; existing mentions are one-line passing references inside 2026-05/06 templated weed-and-feed/post-emergent posts (no nutsedge H2/H3, no nutsedge target) and the 11-14 DIY weed killer post; nothing in gsc-ranking-map or cannibalization.json. Coolidge's last post was the 11-29 desert hairy scorpion (pest), different vertical.",
+  "information_gain": "Arizona-specific species split from UA AZ1818 (purple more prevalent and harder in the low desert; yellow at higher elevations; program aimed at purple also controls yellow); Kopec UA turf note on 4-6 buds per tuber, first flush at Bermuda green-up and fall decline (why it 'disappears' in December); why pre-emergent fails on purple nutsedge; UA two-stage season program (burndown + low mowing to the solstice, then July + mid-August systemic treatments, limit to two for resistance); MSMA no longer allowed on residential turf; search table labeled searches only.",
+  "sources": [
+   "https://extension.arizona.edu/sites/default/files/2024-08/az1818-2020.pdf",
+   "https://turf.arizona.edu/tips794.html"
+  ],
+  "photos": "tech-service-action.jpg, branded-truck-home.jpg (alts describe only what is visible; service area stated separately). ASSET GAP: no turf photos.",
+  "words": 2050,
+  "h2": 10,
+  "faq": 6,
+  "internal_links": 12
+ }
 ]
