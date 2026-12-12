@@ -1040,5 +1040,35 @@
   "h2": 10,
   "faq": 6,
   "internal_links": 12
+ },
+ {
+  "date": "2026-12-12",
+  "slug": "are-there-brown-recluse-spiders-in-arizona-what-florence-homeowners-should-know-about-the-arizona-recluse",
+  "city": "florence-az",
+  "vertical": "pest-and-termite",
+  "sub_service": "spider-prevention",
+  "target_question": "are there brown recluse spiders in arizona (brown recluse arizona / arizona brown spider / arizona recluse / desert recluse / are there brown recluse in arizona)",
+  "az_volume": 1600,
+  "queue_rank": null,
+  "source": "Live DataForSEO Google Ads search volume, location Arizona, pulled 2026-12-12: 'brown recluse arizona' 1,600/mo (peak Jun 2,400), 'arizona brown spider' 1,900, 'desert recluse' 720, 'arizona recluse' 390, 'are there brown recluse in arizona' 260. Also pulled and rejected: 'silverfish' 6,600 (topic-check exit 1: /silverfish-pest-control and /residential/silverfish-pest-control own it), 'desert centipede' 1,000 (kept for a later run), 'wolf spider arizona' 1,900 (many templated wolf-spider posts), 'pack rats' 2,900 (Tucson pack-rat post + kissing-bug post), 'carpenter bees' 3,600 (wood-borer bee posts 11-02/11-09), 'purslane' 1,600 (edible intent), 'subterranean termites' 720 (12-09 mud-tube post overlaps). blog-queue.json exhausted (dated 11-08).",
+  "money_page_linked": "/florence-az/pest-and-termite/spider-prevention",
+  "striking_distance_linked": [
+   "/florence-az/pest-and-termite (167,794 imp, pos 9.2, striking-distance.json 11-08)"
+  ],
+  "serp_type": "informational (live DataForSEO SERP 2026-12-12, 'brown recluse arizona', Phoenix mobile, depth 20: AI overview + organic + PAA + images; organic = Reddit ID threads, species pages for Loxosceles arizonica, and pest-company blogs incl. a Chandler 'Are Brown Recluse Spiders In Chandler Dangerous?' post). No local pack. Pest-company blogs rank, so a post linking to the Florence spider-prevention money page fits.",
+  "gate": "topic-check exit 0 for 'brown recluse arizona' and 'arizona recluse spider'; 0 index.json titles or publish-log target_questions contain recluse; nothing in cannibalization.json; gsc-ranking-map has 1 query ('commercial brown recluse exterminator phoenix' -> /phoenix-az/pest-and-termite/spider-prevention, commercial service intent, different). ~25 templated June-July 2026 city spider posts carry a city-swapped FAQ H3 'How do I know if I have brown recluse spiders in my <city> home?' (identification sub-question, not their target; flagged for correction because it implies brown recluses live in AZ). Florence's last post was 07-15 (black widows/wolf spiders), different question.",
+  "information_gain": "Range fact that L. reclusa is not established in AZ (UC IPM 7468 range map: SE Nebraska-SW Ohio-Texas-N Georgia); L. arizonica most common AZ recluse (UA News, Cordes); UC IPM 5-trait recluse ID (6 eyes in 3 dyads etc.) and AZ look-alike table; bite odds (Cordes 10-20% necrosis; UC ~10%), MRSA misdiagnosis (29% in 11-center study) and multiple-lesion rule; UC IPM prevention steps; search table labeled searches only.",
+  "sources": [
+   "https://ipm.ucanr.edu/pdf/pestnotes/pnbrownrecluse.pdf",
+   "https://news.arizona.edu/news/5-things-you-might-not-know-about-brown-recluse"
+  ],
+  "word_count": 2014,
+  "internal_links": 12,
+  "images": [
+   "/images/photos/tech-pest-control.jpg",
+   "/images/photos/tech-treating-home.jpg"
+  ],
+  "h2": 9,
+  "faq": 6
  }
 ]
