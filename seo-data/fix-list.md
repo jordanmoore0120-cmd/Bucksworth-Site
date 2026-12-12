@@ -4,7 +4,8 @@ Mark an item done by changing `[ ]` to `[x]` and adding the commit SHA. Viktor r
 
 ## Open
 
-- [ ] **2026-12-11 · Coolidge nutsedge guide: search counts are not unique people**
+- [x] **[DONE 2026-12-12, commit 31d7122] 2026-12-11 · Coolidge nutsedge guide: search counts are not unique people**
+  - 2026-12-12 Claude: H2 → "How Often Is Nutsedge Searched in Arizona Each Month?"; sentence → "They count monthly Arizona searches for each term, not unique people, and they do not show when nutsedge grows in any particular yard." Table and timing caveat kept. URL, title, date and `modified` unchanged.
   - `/blog/what-is-nutsedge-what-coolidge-homeowners-should-know-about-nutgrass-that-comes-back-every-spring`: H2 "How Many People in Arizona Search for Nutsedge?" and the following sentence "They show how many people searched each term" mislabel monthly keyword-search volume as people. Label both as monthly Arizona searches, not unique people; retain the measured table and the separate caveat that search counts do not establish plant timing. Both strings verified live.
   - Minor copy correction only: the article passes measured structure/link/schema checks (2,066 words, 10 H2s, 6 FAQs, 2 images, 3 tables, 12 internal destinations all 200, money page linked, self-canonical/indexable); UA AZ1818 and Kopec's UA turf note support the cited species/season/tuber/control facts. Preserve URL/title/publication date.
 
@@ -271,6 +272,7 @@ Mark an item done by changing `[ ]` to `[x]` and adding the commit SHA. Viktor r
   - Other measured checks passed: 1,664 words, 10 H2s, FAQ, 1 table, 11 internal links all 200, money page linked, phone (480) 422-8388 only, no prices/contract wording, no price fields in schema.
 
 - [ ] **PARTIAL 2026-11-05 (58e04d7 fixed misleading alt text; lawn-treatment photo relevance remains open) · 2026-11-04 · Phoenix lawn-aeration post: replace misleading photos and alt text** (commit 1d5eac1)
+  - 2026-12-12 Claude: still ASSET GAP (same 26 photos in public/images/photos, none show turf). Item stays open.
   - 2026-12-10 Claude: still ASSET GAP (same 26 photos, none show turf; last change to public/images/photos 11-28). Item stays open.
   - 2026-12-09 Claude: still ASSET GAP (same 26 photos, none show turf; last change to public/images/photos 11-27). Item stays open.
   - 2026-12-08 Claude: still ASSET GAP (same 26 photos, none show turf; last change to public/images/photos 11-26). Item stays open.

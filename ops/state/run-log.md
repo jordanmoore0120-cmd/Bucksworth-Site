@@ -185,3 +185,10 @@ One line per agent action: `YYYY-MM-DD HH:MM | agent | task | what changed | com
 - Lesson: index.json and data files are compact JSON (no spaces) and publish-log has mixed indentation; append by text insertion so the diff stays one entry.
 - next build + tsc + url-guard prepush PASS. Local next start: 6 touched posts 200, 501 internal links all 200; new post self-canonical, index/follow, Article + 6-Q FAQPage, no priceRange.
 - Connectors: DataForSEO ok (2 volume pulls, 1 SERP) · GBP ok (Phoenix 4.9/2,031; newest 5★ 12-11 "Anthony", replied) · Slack read ok · Google Drive: GSC/GA4 feed folder (Bucksworth Claude Data) not visible to Claude's Drive connector (search by folder ID and by title returned nothing) · Google Ads, GA4, FB, IG not tested.
+
+## 2026-12-12 · Daily site + blog (Claude)
+- Fix-list: Coolidge nutsedge "people" → monthly searches (31d7122). Phoenix aeration photo item: still ASSET GAP.
+- site-tasks 94-96 (31d7122), from cannibalization.json 11-30: Gilbert weed blog (answer-first, question H2s, self-contradicting cadence FAQ fixed, banned "peace of mind" out, 4 nearby weed hubs), Apache Junction termite blog (best-company self-claim → answer-first, Wall Street jab / cadences / review count / "thousands of families" out, FAQ reframed), Gilbert scorpion blog (answer-first, FAQ <p> → <h3>, guarantee-style warranty FAQ out).
+- Blog: "Are There Brown Recluse Spiders in Arizona? What Florence Homeowners Should Know About the Arizona Recluse" ('brown recluse arizona' AZ 1,600/mo, 'arizona brown spider' 1,900; live DataForSEO). SERP informational. Sources UC IPM 7468 + UA News. Money page /florence-az/pest-and-termite/spider-prevention; striking distance /florence-az/pest-and-termite. 2,014 words, 9 H2, 6 FAQ, 2 tables, 2 real photos, 12 internal links.
+- Validation: url-guard prepush PASS; JSON parses; local tsc not usable (no node_modules in sandbox, pre-existing missing-module errors); Vercel build + live 200 checked after push.
+
