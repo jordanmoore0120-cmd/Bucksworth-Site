@@ -192,3 +192,9 @@ One line per agent action: `YYYY-MM-DD HH:MM | agent | task | what changed | com
 - Blog: "Are There Brown Recluse Spiders in Arizona? What Florence Homeowners Should Know About the Arizona Recluse" ('brown recluse arizona' AZ 1,600/mo, 'arizona brown spider' 1,900; live DataForSEO). SERP informational. Sources UC IPM 7468 + UA News. Money page /florence-az/pest-and-termite/spider-prevention; striking distance /florence-az/pest-and-termite. 2,014 words, 9 H2, 6 FAQ, 2 tables, 2 real photos, 12 internal links.
 - Validation: url-guard prepush PASS; JSON parses; local tsc not usable (no node_modules in sandbox, pre-existing missing-module errors); Vercel build + live 200 checked after push.
 
+
+## 2026-12-13 · Daily site + blog (Claude)
+- Fix-list: Florence recluse photo alts/caption + scope claims (eda483b). Phoenix aeration photo item: still ASSET GAP (same 26 photos, none show turf).
+- site-tasks 97-99 (eda483b), from cannibalization.json 11-30: STV pest blog (answer-first, wrong ZIPs, Wall St/review count/peace of mind out, real photos), Gilbert mosquito blog (answer-first, Joe's Farm Grill/85295 pairings, product-duration claims, guarantee wording), Tempe weed blog (answer-first, weed season table, best/blend/review/guarantee claims out, real photos). QC ant blog from the 12-12 handoff is already 308-redirected (pruned), so skipped.
+- Blog: "What Is a Giant Desert Centipede? What Apache Junction Homeowners Should Know About Arizona Centipedes" ('desert centipede' / 'giant desert centipede' AZ 1,000/mo each, live DataForSEO). SERP informational (AIO + PAA, no local pack). Money page /apache-junction-az/pest-and-termite (striking 20.0); also AJ scorpion (20.4) + Gold Canyon pest hub (23.7). Sources CSU, Poison Control, NPS, Missouri DoC.
+- Validation: npm install + `next build` PASS, tsc PASS, url-guard prepush PASS, JSON parses, all internal links on touched posts 200 live (one wrong London rocket slug caught and fixed before push).
