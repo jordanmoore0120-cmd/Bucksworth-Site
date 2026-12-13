@@ -1070,5 +1070,39 @@
   ],
   "h2": 9,
   "faq": 6
+ },
+ {
+  "date": "2026-12-13",
+  "slug": "what-is-a-giant-desert-centipede-what-apache-junction-homeowners-should-know-about-arizona-centipedes",
+  "city": "apache-junction-az",
+  "vertical": "pest-and-termite",
+  "sub_service": "pest-and-termite (general pest; no centipede sub-service)",
+  "target_question": "what is a giant desert centipede (giant desert centipede / desert centipede / arizona centipede / centipedes in arizona / are centipedes poisonous / centipede bite)",
+  "az_volume": 1000,
+  "queue_rank": null,
+  "source": "Live DataForSEO Google Ads search volume, location Arizona, pulled 2026-12-13: 'desert centipede' 1,000/mo, 'giant desert centipede' 1,000, 'are centipedes poisonous' 880, 'arizona centipede' 480, 'centipedes in arizona' 480, 'centipede bite' 480, 'giant centipede arizona' 110. 'house centipede' 1,600 not targeted (different species). blog-queue.json (11-08) exhausted; 'desert centipede' was the item kept for a later run on 12-12.",
+  "money_page_linked": "/apache-junction-az/pest-and-termite",
+  "striking_distance_linked": [
+   "/apache-junction-az/pest-and-termite (2,173 imp, pos 20.0, striking-distance.json 11-08)",
+   "/apache-junction-az/pest-and-termite/scorpion-control (332 imp, pos 20.4)",
+   "/gold-canyon-az/pest-and-termite (398 imp, pos 23.7)"
+  ],
+  "serp_type": "informational (live DataForSEO SERP 2026-12-13, 'giant desert centipede', Phoenix: AI overview + People Also Ask + species/fact pages, video, iNaturalist; no local pack). Post supports the AJ pest hub.",
+  "gate": "topic-check exit 0 for 'desert centipede'; 0 index.json titles or publish-log target_questions contain 'centipede'; nothing in cannibalization.json; gsc-ranking-map has 6 centipede queries, all commercial service intent ('centipede pest control phoenix az' etc. -> /phoenix-az/pest-and-termite), different intent. AJ's other recent posts: termite swarmers 11-17, tarantula hawk 11-25 (different questions).",
+  "information_gain": "Four-way look-alike table (S. heros vs S. polymorpha vs house centipede vs millipede, with risk column); pseudohead/rear-leg explanation (CSU) for which end bites; Poison Control first-aid + escalation table; prey-driven prevention tied to crickets/roaches; AJ desert-edge harborage list.",
+  "sources": [
+   "https://webdoc.agsci.colostate.edu/bspm/Chilopoda/DesertCentipede.pdf",
+   "https://www.poison.org/articles/are-centipede-stings-harmful-191",
+   "https://www.nps.gov/amis/learn/nature/myriapods.htm",
+   "https://mdc.mo.gov/discover-nature/field-guide/giant-redheaded-centipede"
+  ],
+  "word_count": 2186,
+  "internal_links": 12,
+  "images": [
+   "/images/photos/truck-superstitions.jpg",
+   "/images/photos/tech-outdoor-service.jpg"
+  ],
+  "h2": 9,
+  "faq": 6
  }
 ]
