@@ -1,9 +1,6 @@
 # AI-search + ads guidelines (official sources) — Bucksworth
-Owned by Claude (reviewed every Monday, Wednesday and Friday per CLAUDE.md §0 check 6). Latest verified Claude review: **2026-12-02**; factual-reference update **2026-12-10**. Every rule below comes from an
-official engine/ads document (URL given). **Official docs outrank blog tactics**: if a blog or
-community tip contradicts a rule here, this file wins. Jordan's house rules (CLAUDE.md §3) still sit
-above everything: no prices/deals/contract terms in site copy, never "no contract", don't promote
-AC/HVAC/plumbing, don't break URLs, don't touch tracking tags.
+Owned by Claude (reviewed every Monday, Wednesday and Friday per CLAUDE.md §0 check 6). Latest verified Claude review: **2026-12-02**; factual-reference update **2026-12-14**. Every rule below comes from an
+official engine/ads document (URL given). **Official docs outrank blog tactics**: if a blog or community tip contradicts a rule here, this file wins. Jordan's house rules (CLAUDE.md §3) still sit above everything: no prices/deals/contract terms in site copy, never "no contract", don't promote AC/HVAC/plumbing, don't break URLs, don't touch tracking tags.
 ## 1. Google — AI Overviews / AI Mode / Search
 Source: https://developers.google.com/search/docs/fundamentals/ai-optimization-guide (consolidated 2026-12-02; read 2026-12-03)
 - DO treat AI Overviews/AI Mode as normal SEO: pages must be indexed, snippet-eligible and included in Search
@@ -120,6 +117,7 @@ Structured data — https://developers.google.com/search/docs/appearance/structu
   and `HomeAndConstructionBusiness`. DON'T invent @type values; check a type exists on schema.org before using it.
   DON'T add self-serving review/aggregateRating stars about our own business expecting rich results, and never put prices/priceRange values in schema (house rule).
 - Article markup: author must be a real person (Jordan Moore) with a `url`; dates must be honest.
+- Rater guidelines (December 2026, PDF pp. 62, 91, 112; https://guidelines.raterhub.com/searchqualityevaluatorguidelines.pdf): DO distinguish mild misleading claims (Low quality) from harmful misleading claims (Lowest); old content is not automatically low quality when its historical purpose is clear. DON'T fake fresh dates. Multi-part queries express connected needs; equivalent wording can express the same intent. These are rater instructions, not proof of a ranking-system rollout.
 ## 2. Google Business Profile
 Source: https://support.google.com/business/answer/3038177 (read 2026-10-02)
 - DO use the real-world name only ("Bucksworth Home Services"). DON'T add keywords or cities to the name.
@@ -164,15 +162,14 @@ Source: https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a (full
   Source: https://about.ads.microsoft.com/en/blog/post/november-2026/put-ai-to-work-engaging-customers-in-more-places-whats-new-in-microsoft-advertising-this-november
 ## 4. ChatGPT search (OpenAI)
 Source: https://developers.openai.com/api/docs/bots (old platform.openai.com URL 301s here; content unchanged, verified 2026-12-02).
-The former Publisher FAQ article 12627856 is not a verified publisher source: its current search result
-and directly fetched page are an unrelated Atlas-retirement article (verified 2026-11-23). DON'T use that article to establish publisher rules.
+The former Publisher FAQ article 12627856 is not a verified publisher source: its current search result and directly fetched page are an unrelated Atlas-retirement article (verified 2026-11-23). DON'T use that article to establish publisher rules.
 - DO keep `OAI-SearchBot` and `ChatGPT-User` allowed in robots.txt and allowed by the CDN/firewall. `GPTBot` (training) is a separate choice and doesn't affect ChatGPT search.
-- ChatGPT referrals USED to arrive with `utm_source=chatgpt.com`. Since GPT-6 (~2026-10-07) links reportedly open
-  with no UTM and no referrer, so ChatGPT visits can show as **Direct** in GA4 (seroundtable.com/utm-parameters-missing-chatgpt-42299.html,
-  2026-10-14; not yet confirmed by OpenAI). Don't read a ChatGPT-referral drop since 10-07 as lost visibility; no tag changes.
+- DO distinguish referrals from visibility: Sterling's Dec 9 tests found inconsistent/mixed UTM parameters, not universal removal or a ranking effect (https://www.sterlingsky.ca/what-to-know-about-chatgpt-business-profiles/). No tag changes authorized.
 - ChatGPT Ads only: OpenAI requires `OAI-AdsBot` to reach ad landing pages and recommends `OAI-SearchBot` too
   (https://help.openai.com/en/articles/20001243, 2026-10-19). Our robots.txt `User-Agent: * Allow: /` already allows it; don't add a block if ChatGPT Ads are ever used.
 - ChatGPT local answers lean on third-party listings/reviews (Yelp, BBB, directories): keep NAP identical everywhere (Whitespark Listing Management).
+- Business Hub (verified 2026-12-14; https://help.openai.com/en/articles/20001635-setting-up-your-business-on-chatgpt): DO use only the verification methods/features offered to the exact business; claiming does not guarantee recommendations. Local mentions count location listings/identifying links, not all brand-name text; discovery topics are aggregate themes, not prompts. Blank insights are not zero activity.
+- DON'T assume an agent requires a manual launch: if Publish automatically is on, an eligible agent is scheduled three days after ready; verify the actual launch settings. No Bucksworth setup is established or authorized. Agents cannot currently book, purchase or check orders. DON'T invent offerings, credentials, guarantees or prices (https://openai.com/policies/business-agents-policy/).
 ## 5. Perplexity
 Source: https://docs.perplexity.ai/guides/bots (read 2026-10-02)
 - DO allow `PerplexityBot` (search index, not training) and `Perplexity-User`; allow their IP ranges if a WAF is added.
@@ -185,7 +182,7 @@ Sources: https://support.claude.com/en/articles/8896518 ; https://support.apple.
   for `__usage_ai-training`. DON'T treat training preference as a blanket search-crawler block or citation requirement.
   Sources: https://developers.google.com/search/blog/2026/10/ai-training-control and the Anthropic source above.
 - DO allow `Applebot` (Siri/Spotlight search). `Applebot-Extended` only controls training use.
-Robots.txt status (live check 2026-12-10): Googlebot, Bingbot, OAI-SearchBot, ChatGPT-User, PerplexityBot, Claude-SearchBot and Applebot are all allowed (only `/api/` disallowed). **Never add a blanket
+Robots.txt status (live check 2026-12-14): Googlebot, Bingbot, OAI-SearchBot, ChatGPT-User, PerplexityBot, Claude-SearchBot and Applebot are all allowed (only `/api/` disallowed). **Never add a blanket
 "block AI" rule or CDN setting** — Googlebot/Bingbot/Applebot are mixed-use crawlers and a hard block cuts search too.
 ## 7. Google Ads, AI Max, ads in AI Overviews
 Sources: https://support.google.com/google-ads/answer/18826097 ; https://support.google.com/google-ads/answer/15910366 (read 2026-10-02)
@@ -243,8 +240,11 @@ updated 2026-07-31) ; https://support.google.com/google-ads/answer/17213585 (rea
 - From Oct 2026 LSA ads no longer show "featured professionals"; headshots are optional and don't affect
   serving (Google Ads account notice, reported seroundtable.com/google-ads-featured-professionals-headshots-42325.html,
   2026-10-19). Photos and reviews still show, so keep real job/team photos current.
+- Measurement/billing guard (verified 2026-12-14): DON'T treat GA4's 2/14-month user/event retention as a limit on standard aggregated reports; it affects explorations/funnel reports (https://support.google.com/analytics/answer/7667196). Google Ads postpay bills at threshold or the first of the month, not a universal 30-day cycle (https://support.google.com/google-ads/answer/2375432). Neither establishes Bucksworth settings or permits tracking/budget changes.
+- Call reporting (Google, verified 2026-12-14; https://support.google.com/google-ads/answer/9141717): DO distinguish call clicks from tracked calls; disabling reporting removes Calls from ads conversion signals. A GFN can remain linked for several weeks after an initial interaction even when reporting is disabled; subsequent calls reset that period. DON'T treat this as a Bucksworth fault or permission to change tracking.
+- PMax learning (Google, verified 2026-12-14; https://support.google.com/google-ads/answer/10724896): DO distinguish temporary Learning status (up to 7 days after major structural changes) from continuous background learning. Evaluate over two conversion cycles or two weeks, whichever is longer, accounting for delay. Budget/target changes not triggering Learning status does NOT authorize them or guarantee results.
 ## Changelog
 - 2026-12-02: reviewed Google AI features page + Search Central blog (2 Dec 1 posts), OpenAI bots, Perplexity bots, Anthropic crawler doc, Bing webmaster blog; GSC gen-AI report now has clicks/CTR, added Google 2026-12-01 authenticity guidance, OpenAI bots doc URL moved; Perplexity/Anthropic/Bing no change.
-- 2026-12-03: factual guards only: consolidated Google AI guide, query-group/share limits, UK-only AI URL parameter, robots fetch-error correction; Dec core still preannounced. Claude review remains the 2026-12-02 commit 6aee680.
-- 2026-12-07: factual guards: redirect-hop robots checks, valid sitemap timestamps, no required/guaranteed service-area schema, Search-only AI Max, pay-per-lead PMax daily-limit exception. Ads help canonical updated; required bots allowed. Latest genuine Claude review still 6aee680 (Dec 2).
+- 2026-12-03/07: factual guards: consolidated AI guide, query-group/UK-attribution limits, robots-error/redirect checks, sitemap timestamps, no guaranteed service-area schema, Search-only AI Max and pay-per-lead PMax daily-limit exception.
 - 2026-12-10: factual guards only: gen-AI API scope/history/position limits, platform-property identity, no fixed entity-maturity guarantee, completed December spam vs. preannounced core. Required bots allowed; latest genuine Claude review remains 6aee680 (Dec 2).
+- 2026-12-14: factual guards: December rater guidance, Business Hub eligibility/metrics/automatic launch, GA4 retention scope and Google Ads postpay timing. Required bots allowed; latest genuine Claude review remains 6aee680 (Dec 2).
