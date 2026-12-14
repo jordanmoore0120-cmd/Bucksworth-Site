@@ -1104,5 +1104,39 @@
   ],
   "h2": 9,
   "faq": 6
+ },
+ {
+  "date": "2026-12-14",
+  "slug": "what-is-a-velvet-ant-what-chandler-homeowners-should-know-about-cow-killer-wasps",
+  "city": "chandler-az",
+  "vertical": "pest-and-termite",
+  "sub_service": "bee-wasp-removal",
+  "target_question": "what is a velvet ant (velvet ant / velvet ants / cow killer / red velvet ant / velvet ant arizona / velvet ant sting)",
+  "az_volume": 1300,
+  "queue_rank": null,
+  "source": "Live DataForSEO Google Ads search volume, location Arizona, pulled 2026-12-14: 'velvet ant' 1,300/mo (Jul 2026 2,400, Dec 2025 590), 'velvet ants' 1,300, 'cow killer' 590, 'red velvet ant' 320, 'cow killer ant' 170, 'velvet ant arizona' 140, 'velvet ant sting' 70. blog-queue.json (11-08) exhausted. Rejected today: 'silverfish' 6,600 (topic-check exit 1, legacy /silverfish-pest-control owns it), 'pack rat' 2,900 (existing posts), 'paper wasp' 1,300 (40+ posts cover wasps), 'drywood termites' 320 (no drywood service in knowledge/).",
+  "money_page_linked": "/chandler-az/pest-and-termite/bee-wasp-removal",
+  "striking_distance_linked": [
+   "/chandler-az/pest-and-termite (4,661 imp, pos 23.6, striking-distance.json 11-08)",
+   "/san-tan-valley-az/pest-and-termite/bee-wasp-removal (393 imp, pos 19.1)"
+  ],
+  "serp_type": "informational (live DataForSEO SERP 2026-12-14, 'velvet ant', Phoenix: AI overview + knowledge graph + People Also Ask + images + short videos; no local pack). Post supports the Chandler bee/wasp money page.",
+  "gate": "topic-check exit 0 for 'velvet ant'; 0 index.json titles/slugs and 0 publish-log target_questions contain 'velvet'; nothing in gsc-ranking-map.json or cannibalization.json (12-14). Chandler's other stinging-insect posts: bumble/carpenter/honey bee 10-10, wasp nest removal 06-22 (different questions).",
+  "information_gain": "Velvet ant vs harvester ant vs fire ant ID table; female vs male sting table; sourced human first aid (VT) + 911 escalation and dog escalation (VCA); host-driven explanation of why they appear (ground-nesting bees/wasps on bare soil) with honest 'no spray keeps them away' guidance; real AZ month-by-month search table labeled as searches only.",
+  "sources": [
+   "https://citybugs.tamu.edu/factsheets/biting-stinging/wasps/ent-3004",
+   "https://pubs.ext.vt.edu/ENTO/ENTO-22/ENTO-22.html",
+   "https://mdc.mo.gov/discover-nature/field-guide/velvet-ants",
+   "https://www.usgs.gov/media/images/dasymutilla-gloriosa-right-side-2-cochise-co-az",
+   "https://vcahospitals.com/know-your-pet/first-aid-for-insect-stings-in-dogs"
+  ],
+  "word_count": 2185,
+  "internal_links": 11,
+  "images": [
+   "/images/photos/tech-backyard-service.jpg",
+   "/images/photos/tech-spraying-early.jpg"
+  ],
+  "h2": 9,
+  "faq": 6
  }
 ]
