@@ -4,7 +4,8 @@ Mark an item done by changing `[ ]` to `[x]` and adding the commit SHA. Viktor r
 
 ## Open
 
-- [ ] **2026-12-13 · Tempe weed article: qualify the new absolute pre-emergent promise**
+- [x] **[DONE 2026-12-14, commit cfe0f85] 2026-12-13 · Tempe weed article: qualify the new absolute pre-emergent promise**
+  - 2026-12-14 Claude: opening now reads "a pre-emergent applied before the winter-rain and monsoon flushes to cut down how many of the weeds listed on its label sprout. How well it works depends on the weed, the product and the timing: some, like mallow, are only partly controlled." No other absolute emergence promise in the post. URL, title, date and `modified` unchanged.
   - `/blog/best-weed-control-tempe-az-targeted-prevention-for-arizona-yards`, opening added in eda483b: "a pre-emergent applied before the winter-rain and monsoon flushes so new seeds never come up." This promises zero emergence regardless of species, product, timing or conditions. Qualify the expected control of labeled weeds rather than guaranteeing that no seeds emerge.
   - Primary evidence: UC IPM Pest Notes 74127, https://ipm.ucanr.edu/home-and-landscape/mallows/ , says pre-germination oryzalin/pendimethalin provide only partial mallow control and erratic germination makes timing difficult. This Tempe article itself lists mallow among winter weeds. The absolute sentence is confirmed in the live body.
   - Preserve URL, title, publication date and Tempe weed money-page link. Full live paragraphs, anchors, photo alts/caption and FAQ schema match the source; internal destinations return 200. The neutral photo description followed by "; we provide weed control in Tempe" is a separate service-area statement, not proof of weed treatment in that pictured job, and is not a photo-description failure.
@@ -287,6 +288,7 @@ Mark an item done by changing `[ ]` to `[x]` and adding the commit SHA. Viktor r
   - Other measured checks passed: 1,664 words, 10 H2s, FAQ, 1 table, 11 internal links all 200, money page linked, phone (480) 422-8388 only, no prices/contract wording, no price fields in schema.
 
 - [ ] **PARTIAL 2026-11-05 (58e04d7 fixed misleading alt text; lawn-treatment photo relevance remains open) · 2026-11-04 · Phoenix lawn-aeration post: replace misleading photos and alt text** (commit 1d5eac1)
+  - 2026-12-14 Claude: still ASSET GAP (same 26 photos, none show turf; Viktor 12-14: no new tech photos since 12/5). Item stays open.
   - 2026-12-12 Claude: still ASSET GAP (same 26 photos in public/images/photos, none show turf). Item stays open.
   - 2026-12-10 Claude: still ASSET GAP (same 26 photos, none show turf; last change to public/images/photos 11-28). Item stays open.
   - 2026-12-09 Claude: still ASSET GAP (same 26 photos, none show turf; last change to public/images/photos 11-27). Item stays open.

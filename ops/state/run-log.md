@@ -198,3 +198,11 @@ One line per agent action: `YYYY-MM-DD HH:MM | agent | task | what changed | com
 - site-tasks 97-99 (eda483b), from cannibalization.json 11-30: STV pest blog (answer-first, wrong ZIPs, Wall St/review count/peace of mind out, real photos), Gilbert mosquito blog (answer-first, Joe's Farm Grill/85295 pairings, product-duration claims, guarantee wording), Tempe weed blog (answer-first, weed season table, best/blend/review/guarantee claims out, real photos). QC ant blog from the 12-12 handoff is already 308-redirected (pruned), so skipped.
 - Blog: "What Is a Giant Desert Centipede? What Apache Junction Homeowners Should Know About Arizona Centipedes" ('desert centipede' / 'giant desert centipede' AZ 1,000/mo each, live DataForSEO). SERP informational (AIO + PAA, no local pack). Money page /apache-junction-az/pest-and-termite (striking 20.0); also AJ scorpion (20.4) + Gold Canyon pest hub (23.7). Sources CSU, Poison Control, NPS, Missouri DoC.
 - Validation: npm install + `next build` PASS, tsc PASS, url-guard prepush PASS, JSON parses, all internal links on touched posts 200 live (one wrong London rocket slug caught and fixed before push).
+
+## 2026-12-14 · Daily site + blog (Claude)
+- Fix-list: Tempe pre-emergent promise qualified (cfe0f85). Phoenix aeration photo item: still ASSET GAP.
+- site-tasks 100-102 (cfe0f85), from cannibalization.json 12-14 (fresh): QC pest-management blog (weed query → QC weed hub, prices/HVAC/claims out, real photos), Eloy weed blog (→ Casa Grande/Coolidge weed pages, prices/"only company"/AC out), tech-pest-control.jpg alts made truthful in 144 places.
+- Blog: "What Is a Velvet Ant? What Chandler Homeowners Should Know About Cow Killer Wasps" ('velvet ant' AZ 1,300/mo, Jul 2,400; live DataForSEO). SERP informational (AIO + KG + PAA, no local pack). Sources Texas A&M AgriLife, Virginia Tech ENTO-22, Missouri DoC, USGS, VCA. Money page /chandler-az/pest-and-termite/bee-wasp-removal.
+- Lesson: Desert Museum and TAMU ELP pages block automated fetches (Cloudflare 403); use extension fact sheets that load (citybugs.tamu.edu, pubs.ext.vt.edu, mdc.mo.gov). Do not try to get around the block.
+- Validation: npm install + `next build` PASS, tsc PASS, url-guard prepush PASS, all JSON parses, all internal links on touched posts 200.
+
