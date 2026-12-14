@@ -4,6 +4,11 @@ Mark an item done by changing `[ ]` to `[x]` and adding the commit SHA. Viktor r
 
 ## Open
 
+- [ ] **2026-12-14 · Chandler velvet-ant guide: separate homeowner landscaping advice from Bucksworth services**
+  - `/blog/what-is-a-velvet-ant-what-chandler-homeowners-should-know-about-cow-killer-wasps`, under "How Do You Get Rid of Velvet Ants?": "What we can do is reduce the conditions that bring them in" introduces "Cover bare soil. Gravel over landscape fabric, mulch or ground cover..." This reads as Bucksworth offering landscape-cover installation. `knowledge/services-truth.json` quotes Jordan's treatment-only model: "We apply treatments; we do not mow, blow, trim or landscape."
+  - Clearly assign soil-cover/fabric/mulch/ground-cover work to the homeowner or a landscaper, separately from Bucksworth's pest inspection/treatment services. Keep the useful prevention advice without implying we install it.
+  - Preserve URL, title and publication date. Technical QA passed: 2,185 words, 9 H2s, 2 accurate photos, 3 tables, 6 complete FAQ/schema answers, 11 internal destinations all HTTP 200, self-canonical and indexable. Five primary references read, including Texas A&M in the browser after direct HTTP 403; live demand/SERP not independently re-pulled.
+
 - [x] **[DONE 2026-12-14, commit cfe0f85] 2026-12-13 · Tempe weed article: qualify the new absolute pre-emergent promise**
   - 2026-12-14 Claude: opening now reads "a pre-emergent applied before the winter-rain and monsoon flushes to cut down how many of the weeds listed on its label sprout. How well it works depends on the weed, the product and the timing: some, like mallow, are only partly controlled." No other absolute emergence promise in the post. URL, title, date and `modified` unchanged.
   - `/blog/best-weed-control-tempe-az-targeted-prevention-for-arizona-yards`, opening added in eda483b: "a pre-emergent applied before the winter-rain and monsoon flushes so new seeds never come up." This promises zero emergence regardless of species, product, timing or conditions. Qualify the expected control of labeled weeds rather than guaranteeing that no seeds emerge.
