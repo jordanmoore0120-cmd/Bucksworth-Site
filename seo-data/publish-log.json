@@ -1138,5 +1138,37 @@
   ],
   "h2": 9,
   "faq": 6
+ },
+ {
+   "date": "2026-12-15",
+   "slug": "what-is-a-crane-fly-what-mesa-homeowners-should-know-about-the-giant-mosquitoes-of-late-winter",
+   "city": "mesa-az",
+   "vertical": "pest-and-termite",
+   "sub_service": "mosquito-control",
+   "target_question": "what is a crane fly (crane fly / crane flies / mosquito hawk / do crane flies bite)",
+   "az_volume": 2900,
+   "queue_rank": null,
+   "source": "Live DataForSEO Google Ads search volume, location Arizona, pulled 2026-12-15: 'crane fly' 2,900/mo (Mar 2026 12,100, Feb 8,100, Dec 2025 720), 'crane flies' 2,900, 'mosquito hawk' 1,300 (Mar 5,400). blog-queue.json (11-08) exhausted. Rejected today: 'purslane' 1,600 (summer weed, mostly edible/recipe intent), 'spurge' 320 and 'sow thistle' 140 (lower demand; keep for spring), 'poa annua' 90, 'henbit' 70.",
+   "money_page_linked": "/mesa-az/pest-and-termite/mosquito-control",
+   "striking_distance_linked": [
+     "/mesa-az/pest-and-termite (striking-distance.json 11-08: 255,419 imp, pos 8.4)",
+     "/mesa-az/pest-and-termite/mosquito-control (1,099 imp, pos 20.9; cannibalization.json 12-14 'mosquito control mesa' money page 17.3)"
+   ],
+   "serp_type": "informational (live DataForSEO SERP 2026-12-15, 'crane fly', Phoenix: AI overview + People Also Ask + perspectives + short videos; no local pack; a pest control company's pest library ranks #1). Post supports the Mesa mosquito money page.",
+   "gate": "topic-check exit 0 for 'crane fly' and 'mosquito hawk'; 0 index.json titles/slugs and 0 publish-log target_questions contain 'crane'; nothing in gsc-ranking-map.json or cannibalization.json (12-14). Mesa mosquito posts answer different questions (how to stop mosquitoes, repellents, fruit mosquitoes).",
+   "information_gain": "Crane fly vs mosquito ID table; Arizona month-by-month search table labeled as searches only; UA biologist's rain-driven emergence explanation (Tucson 2020, dry 2018); honest 'don't spray, wait it out' guidance with porch-light and watering tips; Mesa neighborhood moisture reasoning stated as inference, not a count.",
+   "sources": [
+     "https://news.arizona.edu/news/whats-all-crane-flies",
+     "https://blogs.ifas.ufl.edu/escambiaco/2024/03/13/weekly-what-is-it-crane-flies/",
+     "https://mdc.mo.gov/discover-nature/field-guide/crane-flies"
+   ],
+   "word_count": 1967,
+   "internal_links": 11,
+   "images": [
+     "/images/photos/truck-superstitions.jpg",
+     "/images/photos/tech-outdoor-service.jpg"
+   ],
+   "h2": 10,
+   "faq": 6
  }
 ]
