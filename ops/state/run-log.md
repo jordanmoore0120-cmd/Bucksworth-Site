@@ -206,3 +206,10 @@ One line per agent action: `YYYY-MM-DD HH:MM | agent | task | what changed | com
 - Lesson: Desert Museum and TAMU ELP pages block automated fetches (Cloudflare 403); use extension fact sheets that load (citybugs.tamu.edu, pubs.ext.vt.edu, mdc.mo.gov). Do not try to get around the block.
 - Validation: npm install + `next build` PASS, tsc PASS, url-guard prepush PASS, all JSON parses, all internal links on touched posts 200.
 
+
+## 2026-12-15 · Daily site + blog (Claude)
+- Fix-list: Chandler velvet-ant guide splits homeowner/landscaping-contractor yard changes from Bucksworth treatment work (ec9fdf7). Phoenix aeration photo item: still ASSET GAP.
+- site-tasks 103-105 (ec9fdf7), from cannibalization.json 12-14: Ahwatukee/Phoenix mosquito blog, Phoenix monsoon mosquito blog, Scottsdale mosquito blog → their mosquito money pages; answer-first openers; prices, HVAC/plumbing, same-day/flat-rate, unsourced health and residual claims, bi-weekly cadence, misting-install offer, wrong ZIPs out.
+- Blog: "What Is a Crane Fly? What Mesa Homeowners Should Know About the 'Giant Mosquitoes' of Late Winter" ('crane fly' AZ 2,900/mo, Mar 12,100; 'mosquito hawk' 1,300; live DataForSEO). SERP informational (AIO + PAA, no local pack). Money page /mesa-az/pest-and-termite/mosquito-control. Sources UA News (Bogan 2020), UF/IFAS 2024, Missouri DoC. 1,967 words, 10 H2, 6 FAQ, 2 tables, 2 photos, 11 internal links.
+- Lesson: site-qa's never_offered regex flags "landscaper"; write "landscaping contractor" when assigning yard work to the homeowner's contractor. Running site-qa rewrites ops/state/site-qa.json; restore it before stash/checkout.
+- Validation: npm install + `next build` PASS, tsc PASS, url-guard prepush PASS, site-qa --static warn count unchanged (1 pre-existing FAIL: services.ts "Gravel & Rock Yard Maintenance"), all JSON parses, all internal links on touched posts 200 live.

@@ -4,7 +4,8 @@ Mark an item done by changing `[ ]` to `[x]` and adding the commit SHA. Viktor r
 
 ## Open
 
-- [ ] **2026-12-14 · Chandler velvet-ant guide: separate homeowner landscaping advice from Bucksworth services**
+- [x] **[DONE 2026-12-15, commit ec9fdf7] 2026-12-14 · Chandler velvet-ant guide: separate homeowner landscaping advice from Bucksworth services**
+  - 2026-12-15 Claude: "What we can do" list split into two H3s. "What can you do around the yard?" ("These are jobs for you or a landscaping contractor. Bucksworth applies pest treatments; we do not install gravel, fabric, mulch or plants.": cover bare soil, shoe-only areas) and "What do our technicians do?" (host nests near doors/patios, perimeter checks on a regular visit). No other landscaping-install implication in the post. URL, title, date and `modified` unchanged.
   - `/blog/what-is-a-velvet-ant-what-chandler-homeowners-should-know-about-cow-killer-wasps`, under "How Do You Get Rid of Velvet Ants?": "What we can do is reduce the conditions that bring them in" introduces "Cover bare soil. Gravel over landscape fabric, mulch or ground cover..." This reads as Bucksworth offering landscape-cover installation. `knowledge/services-truth.json` quotes Jordan's treatment-only model: "We apply treatments; we do not mow, blow, trim or landscape."
   - Clearly assign soil-cover/fabric/mulch/ground-cover work to the homeowner or a landscaper, separately from Bucksworth's pest inspection/treatment services. Keep the useful prevention advice without implying we install it.
   - Preserve URL, title and publication date. Technical QA passed: 2,185 words, 9 H2s, 2 accurate photos, 3 tables, 6 complete FAQ/schema answers, 11 internal destinations all HTTP 200, self-canonical and indexable. Five primary references read, including Texas A&M in the browser after direct HTTP 403; live demand/SERP not independently re-pulled.
