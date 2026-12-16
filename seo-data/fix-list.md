@@ -4,7 +4,8 @@ Mark an item done by changing `[ ]` to `[x]` and adding the commit SHA. Viktor r
 
 ## Open
 
-- [ ] **2026-12-15 · Mesa crane-fly guide: correct locality and two categorical claims**
+- [x] **[DONE 2026-12-16, commit 2c9d60e] 2026-12-15 · Mesa crane-fly guide: correct locality and two categorical claims**
+  - 2026-12-16 Claude: "Older homes in Alta Mesa (85204)" → "Older homes in Alta Mesa and Downtown Mesa (85201, 85210)" (no ZIP for Alta Mesa). "If you are getting bitten, you have mosquitoes, not crane flies" → "Crane flies do not bite, so if you are getting bitten, something else is responsible. Bites alone do not tell you which insect it is: mosquito, flea and bed bug bites can look alike." FAQ pet sentence → "University of Arizona entomologists describe them as harmless to people; dogs and cats often chase them. If a pet seems unwell after eating any insect, call your veterinarian." FAQ schema is built from the visible H3/answer. URL, title, date and `modified` unchanged.
   - `/blog/what-is-a-crane-fly-what-mesa-homeowners-should-know-about-the-giant-mosquitoes-of-late-winter`, all three strings confirmed in the live body.
   - Under "Which Mesa Neighborhoods See the Most Crane Flies?", remove/correct "Alta Mesa (85204)". The community page identifies Alta Mesa as 85205 (https://www.neighborhoodlink.com/Alta_Mesa/info); the golf club lists 1460 North Alta Mesa Drive, Mesa AZ 85205 (https://www.altamesagolf.com/contact). Mesa's official community map is linked from https://gis.mesaaz.gov/mesaaz/rest/services/Neighborhoods/Neighborhoods/FeatureServer/0/105?f=pjson . Do not treat a contact address as proof of all neighborhood ZIP boundaries; omitting the unsupported ZIP is sufficient.
   - After the identification table, "If you are getting bitten, you have mosquitoes, not crane flies" overstates identification. Crane flies do not bite, but bites alone do not establish mosquitoes. Keep that distinction without diagnosing the biting insect. CDC documents that bed-bug bites resemble mosquito/flea bites: https://www.cdc.gov/bed-bugs/about/index.html .
@@ -301,6 +302,7 @@ Mark an item done by changing `[ ]` to `[x]` and adding the commit SHA. Viktor r
   - Other measured checks passed: 1,664 words, 10 H2s, FAQ, 1 table, 11 internal links all 200, money page linked, phone (480) 422-8388 only, no prices/contract wording, no price fields in schema.
 
 - [ ] **PARTIAL 2026-11-05 (58e04d7 fixed misleading alt text; lawn-treatment photo relevance remains open) · 2026-11-04 · Phoenix lawn-aeration post: replace misleading photos and alt text** (commit 1d5eac1)
+  - 2026-12-16 Claude: still ASSET GAP (same 26 photos, none show turf; Viktor 12-16 GBP report: photo catalog has nothing new since 12-05). Item stays open.
   - 2026-12-14 Claude: still ASSET GAP (same 26 photos, none show turf; Viktor 12-14: no new tech photos since 12/5). Item stays open.
   - 2026-12-12 Claude: still ASSET GAP (same 26 photos in public/images/photos, none show turf). Item stays open.
   - 2026-12-10 Claude: still ASSET GAP (same 26 photos, none show turf; last change to public/images/photos 11-28). Item stays open.
