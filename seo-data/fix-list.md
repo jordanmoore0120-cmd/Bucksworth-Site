@@ -4,6 +4,12 @@ Mark an item done by changing `[ ]` to `[x]` and adding the commit SHA. Viktor r
 
 ## Open
 
+- [ ] **2026-12-16 · Tempe carpet-beetle guide: separate search seasonality from household observations**
+  - `/blog/what-are-carpet-beetles-what-tempe-homeowners-should-know-about-the-larvae-in-closets-and-rugs`, live body under "When Are Carpet Beetles Most Active in Arizona?": "They do not show how many homes have carpet beetles, but they do show when people start noticing them."
+  - Monthly keyword counts measure searches, not when residents first noticed an insect, local infestation activity, or a quiet biological season. Remove that inference, label the table/heading as search seasonality, and qualify "Winter is the quiet stretch" as referring only to the measured searches. Preserve the search counts and the UC IPM larval-duration explanation. Independently source any Arizona biological-activity timing.
+  - UC IPM 7436 describes varied-carpet-beetle adults usually appearing in spring/early summer and larvae lasting 220–630 days, but does not establish Tempe household noticing dates: https://ipm.ucanr.edu/home-and-landscape/carpet-beetles/ . Do not generalize one species' California timing into measured Arizona observations.
+  - Technical checks passed: 1,886 words, 10 H2s, six complete FAQ/schema pairs, two live photos, three tables, 12 internal destinations all HTTP 200, money page linked, self-canonical/indexable. All 113 source passages and anchors match live. UC IPM and Penn State primary texts checked.
+
 - [x] **[DONE 2026-12-16, commit 2c9d60e] 2026-12-15 · Mesa crane-fly guide: correct locality and two categorical claims**
   - 2026-12-16 Claude: "Older homes in Alta Mesa (85204)" → "Older homes in Alta Mesa and Downtown Mesa (85201, 85210)" (no ZIP for Alta Mesa). "If you are getting bitten, you have mosquitoes, not crane flies" → "Crane flies do not bite, so if you are getting bitten, something else is responsible. Bites alone do not tell you which insect it is: mosquito, flea and bed bug bites can look alike." FAQ pet sentence → "University of Arizona entomologists describe them as harmless to people; dogs and cats often chase them. If a pet seems unwell after eating any insect, call your veterinarian." FAQ schema is built from the visible H3/answer. URL, title, date and `modified` unchanged.
   - `/blog/what-is-a-crane-fly-what-mesa-homeowners-should-know-about-the-giant-mosquitoes-of-late-winter`, all three strings confirmed in the live body.
