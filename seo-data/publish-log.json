@@ -1170,5 +1170,35 @@
    ],
    "h2": 10,
    "faq": 6
+ },
+ {
+   "date": "2026-12-16",
+   "slug": "what-are-carpet-beetles-what-tempe-homeowners-should-know-about-the-larvae-in-closets-and-rugs",
+   "city": "tempe-az",
+   "vertical": "pest-and-termite",
+   "sub_service": "general-pest",
+   "target_question": "what are carpet beetles (carpet beetles / how to get rid of carpet beetles / what do carpet beetles look like / do carpet beetles bite)",
+   "az_volume": 6600,
+   "queue_rank": null,
+   "source": "Live DataForSEO Google Ads search volume, location Arizona, pulled 2026-12-16: 'carpet beetles' 6,600/mo (Jun 2026 12,100, Dec 2025 2,400, Nov 2026 2,900), 'how to get rid of carpet beetles' 880, 'what do carpet beetles look like' 140. blog-queue.json (11-08) exhausted: unused items failed the gate ('how to get rid of ants in the house' topic-check exit 1; 'how long does a scorpion sting last' near-variant of the Avondale + Tempe scorpion-sting posts; 'what are pack rats' existing posts). Also rejected today: 'yellow jackets' 12,100 (sports-team intent), 'german cockroach' 2,400 (topic-check exit 1, Mesa post), 'house centipede' 1,600 (overlaps 12-13 centipede post), 'fungus gnats' 1,600 (houseplant intent; kept for later), 'silverleaf nightshade' 480 (summer weed).",
+   "money_page_linked": "/tempe-az/pest-and-termite",
+   "striking_distance_linked": [
+     "/tempe-az/pest-and-termite/bed-bug-treatment (striking-distance.json 11-08: 1,106 imp, pos 10.0)"
+   ],
+   "serp_type": "informational (live DataForSEO SERP 2026-12-16, 'carpet beetles', Phoenix mobile: knowledge graph + People Also Ask + perspectives; organic = pest-control company libraries/blogs; no local pack). Pest-company content ranks, so a post linking the Tempe pest hub fits.",
+   "gate": "topic-check exit 0 for 'carpet beetles'; 0 index.json titles/slugs and 0 publish-log target_questions contain 'carpet'; no 'carpet' query in gsc-ranking-map.json or cannibalization.json (12-14). Only prior mention is one row of the Phoenix bed-bug guide's look-alike table (linked).",
+   "information_gain": "Carpet beetle larva vs bed bug comparison table for a rental-heavy city; three-species ID table; Arizona month-by-month search table labeled as searches only; carpet beetle dermatitis explained (Penn State) instead of the 'they bite' myth; nests-as-source tie to rodent exclusion.",
+   "sources": [
+     "https://ipm.ucanr.edu/home-and-landscape/carpet-beetles/",
+     "https://extension.psu.edu/carpet-beetle-dermatitis"
+   ],
+   "word_count": 1886,
+   "internal_links": 12,
+   "images": [
+     "/images/photos/tech-residential-service.jpg",
+     "/images/photos/tech-treating-home.jpg"
+   ],
+   "h2": 10,
+   "faq": 6
  }
 ]
