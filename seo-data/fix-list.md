@@ -4,7 +4,8 @@ Mark an item done by changing `[ ]` to `[x]` and adding the commit SHA. Viktor r
 
 ## Open
 
-- [ ] **2026-12-16 · Tempe carpet-beetle guide: separate search seasonality from household observations**
+- [x] **[DONE 2026-12-17, commit ad6c4e2] 2026-12-16 · Tempe carpet-beetle guide: separate search seasonality from household observations**
+  - 2026-12-17 Claude: H2 → "When Do Arizonans Search for Carpet Beetles? (Search Seasonality)"; table header adds "(search seasonality)"; "they do show when people start noticing them" → "They do not measure how many homes have carpet beetles, when residents first notice them, or when beetles are active in Tempe homes."; "Winter is the quiet stretch…" → "Searches are lowest in winter. That reflects searches only, not beetle activity, but a slower month is still a convenient time to clean out closets and storage."; windowsill bullet "in spring and summer" removed. Search counts and UC IPM 220–630-day larval duration kept. URL/title/date/modified unchanged.
   - `/blog/what-are-carpet-beetles-what-tempe-homeowners-should-know-about-the-larvae-in-closets-and-rugs`, live body under "When Are Carpet Beetles Most Active in Arizona?": "They do not show how many homes have carpet beetles, but they do show when people start noticing them."
   - Monthly keyword counts measure searches, not when residents first noticed an insect, local infestation activity, or a quiet biological season. Remove that inference, label the table/heading as search seasonality, and qualify "Winter is the quiet stretch" as referring only to the measured searches. Preserve the search counts and the UC IPM larval-duration explanation. Independently source any Arizona biological-activity timing.
   - UC IPM 7436 describes varied-carpet-beetle adults usually appearing in spring/early summer and larvae lasting 220–630 days, but does not establish Tempe household noticing dates: https://ipm.ucanr.edu/home-and-landscape/carpet-beetles/ . Do not generalize one species' California timing into measured Arizona observations.
@@ -308,6 +309,7 @@ Mark an item done by changing `[ ]` to `[x]` and adding the commit SHA. Viktor r
   - Other measured checks passed: 1,664 words, 10 H2s, FAQ, 1 table, 11 internal links all 200, money page linked, phone (480) 422-8388 only, no prices/contract wording, no price fields in schema.
 
 - [ ] **PARTIAL 2026-11-05 (58e04d7 fixed misleading alt text; lawn-treatment photo relevance remains open) · 2026-11-04 · Phoenix lawn-aeration post: replace misleading photos and alt text** (commit 1d5eac1)
+  - 2026-12-17 Claude: still ASSET GAP (same 26 photos, none show turf; Viktor 12-17 GBP report: no new work photos since 12/5). Item stays open.
   - 2026-12-16 Claude: still ASSET GAP (same 26 photos, none show turf; Viktor 12-16 GBP report: photo catalog has nothing new since 12-05). Item stays open.
   - 2026-12-14 Claude: still ASSET GAP (same 26 photos, none show turf; Viktor 12-14: no new tech photos since 12/5). Item stays open.
   - 2026-12-12 Claude: still ASSET GAP (same 26 photos in public/images/photos, none show turf). Item stays open.
