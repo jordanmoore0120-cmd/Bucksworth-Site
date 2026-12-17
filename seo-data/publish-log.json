@@ -1200,5 +1200,36 @@
    ],
    "h2": 10,
    "faq": 6
+ },
+ {
+   "date": "2026-12-17",
+   "slug": "/blog/what-do-termite-droppings-look-like-what-maricopa-homeowners-should-know-about-frass-pellets-and-sawdust",
+   "city": "maricopa-az",
+   "vertical": "pest-and-termite",
+   "sub_service": "termite-treatment",
+   "target_question": "what do termite droppings look like (termite droppings / termite frass / termite poop)",
+   "az_volume": "'termite droppings' 210/mo (CPC $20.67), 'termite frass' 170, 'termite poop' 170, 'what do termite droppings look like' 70, 'drywood termite droppings' 50 (~670/mo cluster, flat year-round); related 'drywood termites' 320 (CPC $53.59). Live DataForSEO Google Ads volume, Arizona, 2026-12-17.",
+   "queue_rank": "none (blog-queue.json from 11-08 is used up; every unused item fails the gate)",
+   "source": "live DataForSEO via Zapier 2026-12-17",
+   "money_page_linked": "/maricopa-az/pest-and-termite/termite-treatment",
+   "striking_distance_linked": [
+     "/maricopa-az/pest-and-termite (striking-distance.json 11-08: 2,815 imp, pos 20.2)"
+   ],
+   "serp_type": "informational with commercial pull (live DataForSEO SERP 2026-12-17, 'termite droppings', Phoenix mobile: AI Overview + People Also Ask + images + short videos + local pack; organic = pest-company guides (Orkin, Terminix, Western Exterminator) + Reddit). Pest-company content ranks and a local pack shows, so a post feeding the Maricopa termite page fits.",
+   "gate": "topic-check exit 0 for 'termite droppings', 'termite frass', 'termite pellets'; 0 index.json titles and 0 publish-log target_questions contain dropping/frass/pellet/poop; no such query in gsc-ranking-map.json or cannibalization.json (12-14). Existing Maricopa termite post targets swarming season (different SERP); STV post targets mud tubes (linked).",
+   "information_gain": "Arizona drywood species named and placed by elevation (UA AZ1369: light western drywood Phoenix-to-Tucson below 4,000 ft); look-alike table (sawdust, beetle powder, carpet beetle skins, rodent droppings, haboob grit); drywood vs subterranean sign table; UC IPM clean-and-recheck activity test; why a soil treatment doesn't reach drywood termites.",
+   "sources": [
+     "https://extension.arizona.edu/pubs/az1369.pdf",
+     "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7440.html",
+     "https://extension.msstate.edu/newsletters/bugs-eye-view/2020/drywood-termite-fecal-pellets-vol-6-no-21"
+   ],
+   "word_count": 1930,
+   "internal_links": 12,
+   "images": [
+     "/images/photos/tech-pretreat-framing.jpg",
+     "/images/photos/tech-residential-service.jpg"
+   ],
+   "h2": 10,
+   "faq": 6
  }
 ]
