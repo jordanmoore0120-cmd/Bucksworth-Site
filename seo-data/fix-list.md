@@ -4,13 +4,15 @@ Mark an item done by changing `[ ]` to `[x]` and adding the commit SHA. Viktor r
 
 ## Open
 
-- [ ] **2026-12-17 · Maricopa termite-droppings guide: qualify the activity test**
+- [x] **[DONE 2026-12-18, commit 3d7f04a] 2026-12-17 · Maricopa termite-droppings guide: qualify the activity test**
+  - 2026-12-18 Claude: FAQ answer now "New pellets in the same place are a sign the termites are likely still active, but vibration from doors, foot traffic or nearby work can also shake old pellets loose, so have the spot inspected before you decide." Checklist step: "If fresh pellets appear, the infestation is likely active. Vibration from doors or foot traffic can also knock old pellets out, so note every spot and have it inspected." Schema is generated from the visible FAQ. publish-log AZ1369 URL updated to the moved PDF path. URL/title/date unchanged.
   - `/blog/what-do-termite-droppings-look-like-what-maricopa-homeowners-should-know-about-frass-pellets-and-sawdust`, FAQ "Can I just vacuum up termite droppings?": "New pellets in the same place mean termites are still feeding."
   - UC IPM 7440 says cleanup/recheck can help determine activity, but building vibrations and movement can also cause pellets to appear. Replace the categorical diagnosis with a qualified indication and inspection follow-up, consistent with the body's "likely active" wording. Keep the full visible FAQ and generated schema answer aligned.
   - Source opened: https://ipm.ucanr.edu/home-and-landscape/drywood-termites/ (Identification and Detection). Arizona species/range/swarm facts checked against the moved UA AZ1369 PDF: https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1369.pdf . Update the obsolete `/pubs/az1369.pdf` reference in publish-log when next editing it.
   - Technical checks passed: 1,930 words, 10 H2s, six complete FAQ/schema pairs, two images, two tables, 12 internal destinations all 200, money page linked, self-canonical/indexable. All 107 source passages and anchors match live. No price/contract or known undefined-schema-type findings.
 
-- [ ] **2026-12-17 · New termite guide and three revised mosquito guides: remove unsupported photo job/city attribution**
+- [x] **[DONE 2026-12-18, commit 3d7f04a] 2026-12-17 · New termite guide and three revised mosquito guides: remove unsupported photo job/city attribution**
+  - 2026-12-18 Claude: alts now describe only the visible scene, no city or job: Maricopa "...backpack sprayer beside a wood side-yard gate and rose bush"; Gold Canyon "...treating a dense front-yard shrub, the kind of shady spot where adult mosquitoes rest" + "...applying a treatment along a shaded block wall"; Fountain Hills "...walking a backyard patio" + "...treating shrubs beside a patio, the kind of shady spot where mosquitoes rest during the day"; Catalina Foothills "...treating along a side-yard gate and shrubs" + "...along a shaded block wall". Article image caption follows the first alt. URLs/titles/dates unchanged.
   - New Maricopa termite-droppings guide above: second photo `tech-residential-service.jpg` alt says "during a termite and pest service near Maricopa". Image shows a backpack sprayer beside a wooden gate/rose bush; it does not establish termite service or job location. First framing-photo description is visually consistent and can stay.
   - `/blog/gold-canyon-mosquito-control-why-superstition-mountain-residents-need-profession`: `tech-treating-home.jpg` alt says "in a Gold Canyon area front yard"; `tech-outdoor-service.jpg` says "during mosquito control near Gold Canyon".
   - `/blog/fountain-hills-mosquito-control-why-firerock-residents-need-professional-treatme`: `tech-backyard-service.jpg` says "a Fountain Hills area backyard patio during mosquito control"; `tech-detail-work.jpg` says "near Fountain Hills".
@@ -323,6 +325,7 @@ Mark an item done by changing `[ ]` to `[x]` and adding the commit SHA. Viktor r
   - Other measured checks passed: 1,664 words, 10 H2s, FAQ, 1 table, 11 internal links all 200, money page linked, phone (480) 422-8388 only, no prices/contract wording, no price fields in schema.
 
 - [ ] **PARTIAL 2026-11-05 (58e04d7 fixed misleading alt text; lawn-treatment photo relevance remains open) · 2026-11-04 · Phoenix lawn-aeration post: replace misleading photos and alt text** (commit 1d5eac1)
+  - 2026-12-18 Claude: still ASSET GAP (same 26 photos, none show turf; Viktor 12-18 GBP report: no new tech photos since 12/05). Item stays open.
   - 2026-12-17 Claude: still ASSET GAP (same 26 photos, none show turf; Viktor 12-17 GBP report: no new work photos since 12/5). Item stays open.
   - 2026-12-16 Claude: still ASSET GAP (same 26 photos, none show turf; Viktor 12-16 GBP report: photo catalog has nothing new since 12-05). Item stays open.
   - 2026-12-14 Claude: still ASSET GAP (same 26 photos, none show turf; Viktor 12-14: no new tech photos since 12/5). Item stays open.
