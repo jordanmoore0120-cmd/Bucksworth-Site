@@ -1219,7 +1219,7 @@
    "gate": "topic-check exit 0 for 'termite droppings', 'termite frass', 'termite pellets'; 0 index.json titles and 0 publish-log target_questions contain dropping/frass/pellet/poop; no such query in gsc-ranking-map.json or cannibalization.json (12-14). Existing Maricopa termite post targets swarming season (different SERP); STV post targets mud tubes (linked).",
    "information_gain": "Arizona drywood species named and placed by elevation (UA AZ1369: light western drywood Phoenix-to-Tucson below 4,000 ft); look-alike table (sawdust, beetle powder, carpet beetle skins, rodent droppings, haboob grit); drywood vs subterranean sign table; UC IPM clean-and-recheck activity test; why a soil treatment doesn't reach drywood termites.",
    "sources": [
-     "https://extension.arizona.edu/pubs/az1369.pdf",
+     "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1369.pdf",
      "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7440.html",
      "https://extension.msstate.edu/newsletters/bugs-eye-view/2020/drywood-termite-fecal-pellets-vol-6-no-21"
    ],
@@ -1228,6 +1228,36 @@
    "images": [
      "/images/photos/tech-pretreat-framing.jpg",
      "/images/photos/tech-residential-service.jpg"
+   ],
+   "h2": 10,
+   "faq": 6
+ },
+  {
+   "date": "2026-12-18",
+   "slug": "/blog/what-are-pantry-moths-what-gilbert-homeowners-should-know-about-indian-meal-moths-in-the-kitchen",
+   "city": "gilbert-az",
+   "vertical": "pest-and-termite",
+   "sub_service": "general pest (rodent-exclusion / roach-elimination for co-occurring pests)",
+   "target_question": "what are pantry moths (pantry moths / indian meal moth / moths in pantry)",
+   "az_volume": "'pantry moths' 480/mo (Aug 880, Sep 720), 'moths in pantry' 480, 'grain moths' 480, 'indian meal moth' 210 (CPC $2.01), 'how to get rid of pantry moths' 50. Live DataForSEO Google Ads volume, Arizona, 2026-12-18. Rejected: fungus gnats 1,600 (houseplant intent, no service fit), box elder bugs 1,300.",
+   "queue_rank": "none (blog-queue.json from 11-08 is used up)",
+   "source": "live DataForSEO via Zapier 2026-12-18",
+   "money_page_linked": "/gilbert-az/pest-and-termite",
+   "striking_distance_linked": [
+     "/gilbert-az/pest-and-termite/rodent-exclusion (striking-distance.json 11-08: 603 imp, pos 20.6)"
+   ],
+   "serp_type": "informational (live DataForSEO SERP 2026-12-18, 'pantry moths', Phoenix: AI Overview + PAA + knowledge graph + products; organic = pest-company city guides (Florida Pest Control, San Mateo, Greensboro) + how-to guides; no local pack).",
+   "gate": "topic-check exit 0 for 'pantry moths', 'indian meal moth', 'what are pantry moths'; 0 index.json titles/slugs and 0 publish-log target_questions contain moth/pantry/weevil; no such query in gsc-ranking-map.json or cannibalization.json (12-14). Carpet beetles (Tempe, fabric pests) is a different SERP and is linked.",
+   "information_gain": "Honest scope: UC IPM says insecticides are not recommended for pantry pests, so the post is a cleanup protocol, with pest service positioned only for misidentification and co-occurring rodents/roaches/ants. Look-alike table (pantry moth vs flour/grain/drugstore beetles vs clothes moths vs rodents), UKY freeze/heat numbers, pheromone traps catch males only.",
+   "sources": [
+     "https://ipm.ucanr.edu/home-and-landscape/pantry-pests/",
+     "https://entomology.mgcafe.uky.edu/ef612"
+   ],
+   "word_count": 1940,
+   "internal_links": 11,
+   "images": [
+     "/images/photos/crew-on-site.jpg",
+     "/images/photos/tech-spraying-early.jpg"
    ],
    "h2": 10,
    "faq": 6
