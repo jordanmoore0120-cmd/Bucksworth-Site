@@ -1261,5 +1261,36 @@
    ],
    "h2": 10,
    "faq": 6
+ },
+ {
+   "date": "2026-12-19",
+   "slug": "/blog/what-are-springtails-what-casa-grande-homeowners-should-know-about-the-tiny-jumping-bugs-in-sinks-and-pools",
+   "city": "casa-grande-az",
+   "vertical": "pest-and-termite",
+   "sub_service": "general pest (moisture pests; roach-elimination / termite-treatment linked for look-alikes)",
+   "target_question": "what are springtails (springtails / springtail bugs / springtails in house)",
+   "az_volume": "'springtails' 2,400/mo (Mar 3,600, Jun/Sep 2,900, Nov 1,600; CPC /bin/bash.86), 'what are springtails' 90. Live DataForSEO Google Ads volume, Arizona, 2026-12-19. Rejected: silverfish 6,600 (gate FAIL: /silverfish-pest-control owns it), stink bugs 2,400 (Maricopa post exists), drain flies 1,600 (Tucson fruit/drain fly post owns it), house centipede 1,600 (too close to the AJ desert centipede post), ground squirrels 1,300 (no service).",
+   "queue_rank": "none (blog-queue.json from 11-08 is used up)",
+   "source": "live DataForSEO via Zapier 2026-12-19",
+   "money_page_linked": "/casa-grande-az/pest-and-termite",
+   "striking_distance_linked": [
+     "/casa-grande-az (striking-distance.json 11-08: pos 19.5)",
+     "/casa-grande-az/pest-and-termite/termite-treatment (striking-distance.json 11-08: pos 22.5)"
+   ],
+   "serp_type": "informational (live DataForSEO SERP 2026-12-19, 'springtails', Phoenix: AI Overview + PAA + perspectives + knowledge graph + images; organic = extension/ID guides + pest-company city guides (Schendel, Katy, Nevada, Plano); no local pack).",
+   "gate": "topic-check exit 0 for 'springtails'; 0 index.json titles/slugs and 0 publish-log target_questions contain springtail; no such query in gsc-ranking-map.json or cannibalization.json (12-14). Look-alike posts (carpet beetles Tempe, fruit/drain flies Tucson, pill bugs Gilbert, termite tubes STV) are different SERPs and are linked.",
+   "information_gain": "Honest scope: UC IPM says insecticide sprays are generally not recommended for springtails; post is a moisture-fix protocol with professional foundation treatment positioned as a supplement. Look-alike table (springtails vs fleas vs carpet beetle larvae vs drain flies vs termite swarmers), AZ search-seasonality table labeled as searches only, Penn State new-construction wall moisture note, pool guidance.",
+   "sources": [
+     "https://ipm.ucanr.edu/home-and-landscape/springtails/",
+     "https://extension.psu.edu/springtails"
+   ],
+   "word_count": 1903,
+   "internal_links": 11,
+   "images": [
+     "/images/photos/tech-residential-service.jpg",
+     "/images/photos/tech-backyard-service.jpg"
+   ],
+   "h2": 10,
+   "faq": 6
  }
 ]
