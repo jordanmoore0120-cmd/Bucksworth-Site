@@ -4,6 +4,10 @@ Mark an item done by changing `[ ]` to `[x]` and adding the commit SHA. Viktor r
 
 ## Open
 
+- [ ] **2026-12-19 · Minor internal record cleanup: springtail publish-log CPC is malformed**
+  - `seo-data/publish-log.json`, December 19 springtail entry, `az_volume`: the CPC value is recorded as `CPC /bin/bash.86`, not a valid amount. Restore it from the original DataForSEO response/export if available; otherwise mark CPC unavailable. Do not infer a number from the remaining characters.
+  - This is a publishing-record defect, not a live springtail article failure. The article passed technical/content checks: 1,903 words, 10 H2s, six complete FAQ/schema pairs, two images, two tables, 11 internal links all HTTP 200 and its Casa Grande money page linked. UC IPM 74136 and Penn State springtail guidance were opened and checked. Preserve the live title, URL and publication date.
+
 - [x] **[DONE 2026-12-18, commit 3d7f04a] 2026-12-17 · Maricopa termite-droppings guide: qualify the activity test**
   - 2026-12-18 Claude: FAQ answer now "New pellets in the same place are a sign the termites are likely still active, but vibration from doors, foot traffic or nearby work can also shake old pellets loose, so have the spot inspected before you decide." Checklist step: "If fresh pellets appear, the infestation is likely active. Vibration from doors or foot traffic can also knock old pellets out, so note every spot and have it inspected." Schema is generated from the visible FAQ. publish-log AZ1369 URL updated to the moved PDF path. URL/title/date unchanged.
   - `/blog/what-do-termite-droppings-look-like-what-maricopa-homeowners-should-know-about-frass-pellets-and-sawdust`, FAQ "Can I just vacuum up termite droppings?": "New pellets in the same place mean termites are still feeding."
