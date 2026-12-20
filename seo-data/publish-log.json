@@ -1269,7 +1269,7 @@
    "vertical": "pest-and-termite",
    "sub_service": "general pest (moisture pests; roach-elimination / termite-treatment linked for look-alikes)",
    "target_question": "what are springtails (springtails / springtail bugs / springtails in house)",
-   "az_volume": "'springtails' 2,400/mo (Mar 3,600, Jun/Sep 2,900, Nov 1,600; CPC /bin/bash.86), 'what are springtails' 90. Live DataForSEO Google Ads volume, Arizona, 2026-12-19. Rejected: silverfish 6,600 (gate FAIL: /silverfish-pest-control owns it), stink bugs 2,400 (Maricopa post exists), drain flies 1,600 (Tucson fruit/drain fly post owns it), house centipede 1,600 (too close to the AJ desert centipede post), ground squirrels 1,300 (no service).",
+   "az_volume": "'springtails' 2,400/mo (Mar 3,600, Jun/Sep 2,900, Nov 1,600; CPC $0.86, confirmed by live DataForSEO re-pull 2026-12-20), 'what are springtails' 90. Live DataForSEO Google Ads volume, Arizona, 2026-12-19. Rejected: silverfish 6,600 (gate FAIL: /silverfish-pest-control owns it), stink bugs 2,400 (Maricopa post exists), drain flies 1,600 (Tucson fruit/drain fly post owns it), house centipede 1,600 (too close to the AJ desert centipede post), ground squirrels 1,300 (no service).",
    "queue_rank": "none (blog-queue.json from 11-08 is used up)",
    "source": "live DataForSEO via Zapier 2026-12-19",
    "money_page_linked": "/casa-grande-az/pest-and-termite",
@@ -1289,6 +1289,37 @@
    "images": [
      "/images/photos/tech-residential-service.jpg",
      "/images/photos/tech-backyard-service.jpg"
+   ],
+   "h2": 10,
+   "faq": 6
+ },
+ {
+   "date": "2026-12-20",
+   "slug": "/blog/what-are-clover-mites-what-san-tan-valley-homeowners-should-know-about-the-tiny-red-bugs-on-windowsills",
+   "city": "san-tan-valley-az",
+   "vertical": "pest-and-termite",
+   "sub_service": "general pest (cool-season nuisance mites; post-emergent weed treatment linked for the foundation strip)",
+   "target_question": "what are clover mites (clover mites / tiny red bugs on windowsill / clover mites in house)",
+   "az_volume": "'clover mites' 720/mo (Mar 1,900, Apr 1,000, Feb 880, May 720; CPC $4.07, competition LOW). Live DataForSEO Google Ads volume, Arizona, 2026-12-20. Rejected: german cockroach 2,400 (topic-check FAIL: Mesa German cockroach post owns it), termite inspection 2,900 (topic-check FAIL: already split across / + money pages), carpenter ants 1,600 / flying ants 1,300 (not a fit for a cool-season run; existing ant coverage), pseudoscorpion 720 (no CPC, curiosity), fungus gnats 1,600 (rejected 12-18, houseplant problem).",
+   "queue_rank": "none (blog-queue.json from 11-08 is used up)",
+   "source": "live DataForSEO via Zapier 2026-12-20",
+   "money_page_linked": "/san-tan-valley-az/pest-and-termite",
+   "striking_distance_linked": [
+     "/san-tan-valley-az (striking-distance.json 11-08: pos 17.0)",
+     "/san-tan-valley-az/pest-and-termite/scorpion-control (striking-distance.json 11-08: pos 21.6)"
+   ],
+   "serp_type": "informational (live DataForSEO SERP 2026-12-20, 'clover mites', Phoenix: AI Overview + PAA + perspectives + knowledge graph + video + images; organic = extension guides (UKY, Clemson, Ohioline, Penn State-type) + pest-company guides; no local pack).",
+   "gate": "topic-check exit 0 for 'clover mites'; 0 index.json titles/slugs and 0 publish-log target_questions contain 'clover mite'; no clover-mite query in gsc-ranking-map.json or cannibalization.json (12-14). Queen Creek 'clover in a lawn' post is a weed SERP (bur clover), different search; linked, not competing.",
+   "information_gain": "Arizona timing derived from Texas A&M's 50-80F activity / >85F dormancy range (cool-season pest in the Valley, fades by June); AZ monthly search-seasonality table labeled searches only; red-bug look-alike table (clover vs spider mite vs giant red velvet mite vs chigger vs carpet beetle larva); both extension strip widths (6-24 in Penn State, 3-5 ft Texas A&M); honest scope: vacuum + strip first, no indoor sprays (Penn State), foundation treatment only for persistent numbers.",
+   "sources": [
+     "https://extension.psu.edu/clover-mites",
+     "https://citybugs.tamu.edu/2024/03/27/clover-mites-tiny-creatures-big-impact/"
+   ],
+   "word_count": 2000,
+   "internal_links": 12,
+   "images": [
+     "/images/photos/tech-treating-home.jpg",
+     "/images/photos/tech-outdoor-service.jpg"
    ],
    "h2": 10,
    "faq": 6
