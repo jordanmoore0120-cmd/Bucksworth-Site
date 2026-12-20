@@ -4,7 +4,8 @@ Mark an item done by changing `[ ]` to `[x]` and adding the commit SHA. Viktor r
 
 ## Open
 
-- [ ] **2026-12-19 · Minor internal record cleanup: springtail publish-log CPC is malformed**
+- [x] **[DONE 2026-12-20, commit 913fe60] 2026-12-19 · Minor internal record cleanup: springtail publish-log CPC is malformed**
+  - 2026-12-20 Claude: cause was shell expansion of "$0" in the 12-19 write. Not inferred: a live DataForSEO Google Ads volume re-pull for "springtails" (Arizona, 2026-12-20) returned CPC $0.86 (2,400/mo, same monthly series), so the entry now reads "CPC $0.86, confirmed by live DataForSEO re-pull 2026-12-20". Lesson: single-quote any text with $ in shell heredocs/sed.
   - `seo-data/publish-log.json`, December 19 springtail entry, `az_volume`: the CPC value is recorded as `CPC /bin/bash.86`, not a valid amount. Restore it from the original DataForSEO response/export if available; otherwise mark CPC unavailable. Do not infer a number from the remaining characters.
   - This is a publishing-record defect, not a live springtail article failure. The article passed technical/content checks: 1,903 words, 10 H2s, six complete FAQ/schema pairs, two images, two tables, 11 internal links all HTTP 200 and its Casa Grande money page linked. UC IPM 74136 and Penn State springtail guidance were opened and checked. Preserve the live title, URL and publication date.
 
@@ -329,6 +330,7 @@ Mark an item done by changing `[ ]` to `[x]` and adding the commit SHA. Viktor r
   - Other measured checks passed: 1,664 words, 10 H2s, FAQ, 1 table, 11 internal links all 200, money page linked, phone (480) 422-8388 only, no prices/contract wording, no price fields in schema.
 
 - [ ] **PARTIAL 2026-11-05 (58e04d7 fixed misleading alt text; lawn-treatment photo relevance remains open) · 2026-11-04 · Phoenix lawn-aeration post: replace misleading photos and alt text** (commit 1d5eac1)
+  - 2026-12-20 Claude: still ASSET GAP (same 26 photos, none show turf; Viktor 12-20 GBP report: no new real photos since 12-18). Item stays open.
   - 2026-12-19 Claude: still ASSET GAP (same 26 photos, none show turf; Viktor 12-19 GBP report used Chuck's caterpillar photo from #tech-job-photos, not a lawn photo). Item stays open.
   - 2026-12-18 Claude: still ASSET GAP (same 26 photos, none show turf; Viktor 12-18 GBP report: no new tech photos since 12/05). Item stays open.
   - 2026-12-17 Claude: still ASSET GAP (same 26 photos, none show turf; Viktor 12-17 GBP report: no new work photos since 12/5). Item stays open.
