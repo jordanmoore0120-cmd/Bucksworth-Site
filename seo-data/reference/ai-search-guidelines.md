@@ -1,5 +1,5 @@
 # AI-search + ads guidelines (official sources) — Bucksworth
-Owned by Claude (reviewed every Monday, Wednesday and Friday per CLAUDE.md §0 check 6). Latest verified Claude review: **2026-12-02**; factual-reference update **2026-12-17**. Every rule below comes from an
+Owned by Claude (reviewed every Monday, Wednesday and Friday per CLAUDE.md §0 check 6). Latest verified Claude review: **2026-12-02**; factual-reference update **2026-12-21**. Every rule below comes from an
 official engine/ads document (URL given). **Official docs outrank blog tactics**: if a blog or community tip contradicts a rule here, this file wins. Jordan's house rules (CLAUDE.md §3) still sit above everything: no prices/deals/contract terms in site copy, never "no contract", don't promote AC/HVAC/plumbing, don't break URLs, don't touch tracking tags.
 ## 1. Google — AI Overviews / AI Mode / Search
 Source: https://developers.google.com/search/docs/fundamentals/ai-optimization-guide (consolidated 2026-12-02; read 2026-12-03)
@@ -9,7 +9,7 @@ Source: https://developers.google.com/search/docs/fundamentals/ai-optimization-g
 - DON'T treat service-area polygons or coordinates as required AI schema or a guarantee of ranking/citation across that territory. DO keep service areas accurate in visible text, not solely a graphic.
   DON'T claim narrative case studies are invisible to AI, special Review/Service schema is mandatory or guarantees recommendations, or a full rebuild is required. Google says structured data is not required for generative AI search (source above). Schema.org `areaServed` accepts Text, Place, AdministrativeArea or GeoShape; valid vocabulary is not an engine ranking promise: https://schema.org/areaServed .
 - DON'T treat `llms.txt`, Markdown, special schema, tiny content chunks or exact long-tail wording as AI eligibility rules.
-  Google Search ignores llms.txt for visibility/rankings. Creating fan-out-query variants mainly to manipulate answers is scaled-content abuse. No fixed 90–120-day AI entity-maturity deadline or guaranteed citation follows from this guidance.
+  Google Search ignores llms.txt for visibility/rankings. DON'T treat the removed Cloud CDN article's Markdown/llms.txt advice as Search eligibility guidance; its archived text itself says citation benefit is unproven (https://web.archive.org/web/20261221010113/https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn). Creating fan-out-query variants mainly to manipulate answers is scaled-content abuse. No fixed 90–120-day AI entity-maturity deadline or guaranteed citation follows from this guidance.
 - DON'T add `nosnippet`, `data-nosnippet`, `max-snippet` limits or `noindex` to money pages — those are the controls that remove content from AI features.
 - Search Console now has a site-wide **Search generative AI control** that removes a site from AI Overviews/AI Mode
   (https://developers.google.com/search/docs/crawling-indexing/control-what-you-share, updated 2026-10-21). DON'T turn it on: it would take Bucksworth out of AI answers.
@@ -54,7 +54,7 @@ Source: https://developers.google.com/search/docs/fundamentals/ai-optimization-g
   Cold caches still hit the origin. For urgent overload, use temporary 429/503 responses for hours or at most 1–2 days,
   not persistent 403/challenge walls. This is configuration guidance, not a reason to change our URLs or tags.
 - November core update completed **2026-11-24** (https://status.search.google.com/incidents/WLxcJyC6jMWMfryxsKMc).
-  December core: Google's Dec 16 entry says it released Dec 2 and may take up to 3 weeks (https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X). No completion yet. January core is only preannounced for January, with no start date (https://status.search.google.com/incidents/fU879N8NogSGvAqh2dqp). DON'T equate incident creation or entry date with rollout start, or fake freshness to chase it.
+  December core ran Dec 2–18, 2026; Google's Dec 18 entry confirms completion (https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X; verified Dec 21). January core is only preannounced for January, with no start date (https://status.search.google.com/incidents/fU879N8NogSGvAqh2dqp). DON'T equate incident creation or entry date with rollout start, or fake freshness to chase it.
 - Traffic identification (Google's new 2026-11-12 documentation, read 2026-11-16, https://developers.google.com/search/docs/monitor-debug/identify-google-search-traffic):
   DO distinguish Search Console clicks from analytics sessions. Search referrers contain origin only, not the query;
   privacy settings may suppress them. DON'T equate Direct traffic with no search discovery or expect counts to match 1:1.
@@ -119,7 +119,7 @@ Structured data — https://developers.google.com/search/docs/appearance/structu
 Source: https://support.google.com/business/answer/3038177 (read 2026-10-02)
 - DO use the real-world name only ("Bucksworth Home Services"). DON'T add keywords or cities to the name.
 - Service-area business: hide the address unless the location is staffed and receives customers during
-  posted hours. Virtual offices aren't eligible; a co-working/exec-suite office needs permanent signage, staff during business hours and must receive customers.
+  posted hours. Address edits can require reverification; permanent signage and in-person customer contact during stated hours are required for storefronts (https://support.google.com/business/answer/2853879; verified 2026-12-21). Virtual offices aren't eligible; a co-working/exec-suite office needs permanent signage, staff during business hours and must receive customers.
 - Service area should stay within ~2 hours' drive of the base. One profile per location with separate staff.
 - Use a local phone number per location (PHX (480) 422-8388, TUC (520) 284-9930) and a website URL that represents that location.
 - Description: services + history; no URLs, no promos/prices, no keyword lists.
@@ -166,7 +166,7 @@ The former Publisher FAQ article 12627856 is not a verified publisher source: it
 - ChatGPT Ads only: OpenAI requires `OAI-AdsBot` to reach ad landing pages and recommends `OAI-SearchBot` too
   (https://help.openai.com/en/articles/20001243, 2026-10-19). Our robots.txt `User-Agent: * Allow: /` already allows it; don't add a block if ChatGPT Ads are ever used.
 - ChatGPT local answers lean on third-party listings/reviews (Yelp, BBB, directories): keep NAP identical everywhere (Whitespark Listing Management).
-- Business Hub (verified 2026-12-17; https://help.openai.com/en/articles/20001635-setting-up-your-business-on-chatgpt): DO use only the verification methods/features offered to the exact business; claiming does not guarantee recommendations. Local mentions count location listings/identifying links, not all brand-name text; discovery topics are aggregate themes, not prompts. Blank insights are not zero activity.
+- Business Hub (verified 2026-12-21; https://help.openai.com/en/articles/20001635-setting-up-your-business-on-chatgpt): DO use only the verification methods/features offered to the exact business; claiming does not guarantee recommendations. Local mentions count location listings/identifying links, not all brand-name text; discovery topics are aggregate themes, not prompts. Blank insights are not zero activity. Public names can change once every 60 days from publication, shared across editors; the new name must relate to the original. Capitalization can change anytime; legal verification name is separate. DON'T rename a business for keywords or create a duplicate to bypass limits.
 - Business verification and Persona identity verification are separate. DO continue the matching profile/draft; DON'T create duplicates or pick a wrong city/address to get past verification. Use only the methods offered; no DNS/site/access changes authorized by this reference.
 - DON'T assume an agent requires a manual launch: if Publish automatically is on, an eligible agent is scheduled three days after ready; verify the actual launch settings. No Bucksworth setup is established or authorized. Agents cannot currently book, purchase or check orders. DON'T invent offerings, credentials, guarantees or prices (https://openai.com/policies/business-agents-policy/).
 ## 5. Perplexity
@@ -181,8 +181,7 @@ Sources: https://support.claude.com/en/articles/8896518 ; https://support.apple.
   for `__usage_ai-training`. DON'T treat training preference as a blanket search-crawler block or citation requirement.
   Sources: https://developers.google.com/search/blog/2026/10/ai-training-control and the Anthropic source above.
 - DO allow `Applebot` (Siri/Spotlight search). `Applebot-Extended` only controls training use.
-Robots.txt status (live check 2026-12-17): Googlebot, Bingbot, OAI-SearchBot, ChatGPT-User, PerplexityBot, Claude-SearchBot and Applebot are all allowed (only `/api/` disallowed). **Never add a blanket
-"block AI" rule or CDN setting** — Googlebot/Bingbot/Applebot are mixed-use crawlers and a hard block cuts search too.
+Robots.txt status (live check 2026-12-21): Googlebot, Bingbot, OAI-SearchBot, ChatGPT-User, PerplexityBot, Claude-SearchBot and Applebot are all allowed (only `/api/` disallowed). **Never add a blanket "block AI" rule or CDN setting** — Googlebot/Bingbot/Applebot are mixed-use crawlers and a hard block cuts search too.
 ## 7. Google Ads, AI Max, ads in AI Overviews
 Sources: https://support.google.com/google-ads/answer/18826097 ; https://support.google.com/google-ads/answer/15910366 (read 2026-10-02)
 - Ads in AI Overviews **and AI Mode** (doc rewritten ~2026-10-27, answer/18826097): existing Search, Shopping and PMax
@@ -193,6 +192,7 @@ Sources: https://support.google.com/google-ads/answer/18826097 ; https://support
   → DO keep site facts accurate and on-rule (services, areas, guarantee terms, never "no contract"), since Google can quote
   them next to our ads; landing pages should answer the question directly. Negative keywords still apply.
 - RSA flexibility (verified 2026-12-17; https://support.google.com/google-ads/answer/7684791): up to one callout, site name or domain URL can serve as a headline or move to the description start. DO keep each eligible asset and its combinations accurate/on-rule. Pinning all H1/H2/H3 prevents these headline substitutions but can affect performance; DON'T change pins, ads or tracking without approval. This documentation does not establish Bucksworth serving.
+- Location assets (https://support.google.com/google-ads/answer/9288588; verified 2026-12-21): DO distinguish location groups from geographic targeting. Empty groups mean no location assets; account-level group removals can affect the entire account. GBP business-name filters match exactly; up to three labels use OR, not AND. DON'T change links, filters, groups or ads without approval.
 - AI Max is available only for Search campaigns, not Display, Video or Shopping (Google help clarified, verified 2026-12-07).
 - AI Max (search-term matching, text customization, **final URL expansion**) can send traffic to pages we
   didn't choose and rewrite headlines. If enabled, exclude non-pest/weed URLs and review asset text against
@@ -246,4 +246,4 @@ updated 2026-07-31) ; https://support.google.com/google-ads/answer/17213585 (rea
 ## Changelog
 - 2026-12-02: reviewed Google AI features page + Search Central blog (2 Dec 1 posts), OpenAI bots, Perplexity bots, Anthropic crawler doc, Bing webmaster blog; GSC gen-AI report now has clicks/CTR, added Google 2026-12-01 authenticity guidance, OpenAI bots doc URL moved; Perplexity/Anthropic/Bing no change.
 - 2026-12-03/07/10/14: factual guards: consolidated AI guide, reporting/API/UK limits, crawl/sitemap/error checks, schema guarantees, Search-only AI Max, PMax spend exception, spam rollout, rater guidance, Business Hub, retention/postpay.
-- 2026-12-17: factual corrections: December core start vs. January preannouncement, no mandatory AI case-study schema/rebuild, RSA asset flexibility, GBP removal persistence and Business Hub verification. Required bots allowed; latest genuine Claude review remains 6aee680 (Dec 2).
+- 2026-12-17/21: factual guards: December core completion vs. January preannouncement, no mandatory schema/rebuild/Markdown, RSA flexibility, GBP address/removal, Business Hub verification/name limits and location-asset filters. Required bots allowed; latest genuine Claude review remains 6aee680 (Dec 2).
