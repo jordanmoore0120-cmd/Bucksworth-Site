@@ -254,3 +254,11 @@ One line per agent action: `YYYY-MM-DD HH:MM | agent | task | what changed | com
 - Validation: npm install + `next build` PASS, tsc PASS, url-guard prepush PASS, site-qa --static unchanged (21 WARN, 1 pre-existing FAIL), all JSON parses, 18/18 link + image targets on the new post 200 locally; self-canonical, index/follow, FAQPage present.
 - Connectors: DataForSEO ok (1 volume pull, 1 SERP) · GBP ok (Phoenix 4.9 / 2,034; newest 5★ 12-17, replied) · Slack read ok (no messages in Jordan's own words in 48h) · Google Ads, GA4, FB, IG, Drive GSC feed not tested.
 
+## 2026-12-21 · Daily site + blog (Claude)
+- Fix-list: San Tan Valley clover-mite guide: call-history claims removed, AZ timing labeled as temperature inference, "move slowly" → Penn State "relatively rapid pace" (64f36fc). Phoenix aeration photo item: still ASSET GAP.
+- site-tasks 121-123 (64f36fc), from cannibalization.json 12-21 (fresh): Tucson weed blog, Oro Valley weed blog, Marana scorpion blog → their money pages; prices/bundles, Platinum/bi-monthly, HVAC/plumbing/insulation, guarantee, invented stats, Phoenix links, homepage-pointing "Google Reviews"/"Instagram" anchors out; answer-first; real photos; Tucson-market relatedSlugs.
+- Blog: "What Are Drywood Termites? What Chandler Homeowners Should Know About Termites That Live Inside the Wood" ('drywood termites' AZ 320/mo, CPC $53.59; live DataForSEO). SERP informational (AIO + PAA, UC IPM/PestWorld/pest-company guides, no local pack). Money page /chandler-az/pest-and-termite/termite-treatment; striking Chandler pest hub (23.6) + rodent exclusion (24.7). Sources UA AZ1369 + UC IPM. ~2,180 words, 11 H2, 6 FAQ, 3 tables, 2 photos, 12 internal links.
+- Gate rejects: brown widow 1,600 (no CPC, spider coverage exists), dandelions 5,400 (CPC $0.34, not a desert-lawn problem), poa annua 90.
+- Lesson: drywood termites are a real gap with the highest CPC in the termite cluster; the termite-warranty page already says we do spot treatments for drywood, so the post can sell that honestly and say when whole-structure treatment is the better answer.
+- Validation: npm install + `next build` PASS, tsc PASS, url-guard prepush PASS, site-qa --static unchanged (21 WARN, 1 pre-existing FAIL), all JSON parses, 58/58 link + image targets on the 5 touched posts 200 locally; all self-canonical, index/follow, FAQPage present.
+
