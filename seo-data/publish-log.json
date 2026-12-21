@@ -1323,5 +1323,36 @@
    ],
    "h2": 10,
    "faq": 6
- }
+ },
+  {
+    "date": "2026-12-21",
+    "slug": "/blog/what-are-drywood-termites-what-chandler-homeowners-should-know-about-termites-that-live-inside-the-wood",
+    "city": "chandler-az",
+    "vertical": "pest-and-termite",
+    "sub_service": "termite-treatment (drywood termites; localized/spot treatment)",
+    "target_question": "what are drywood termites (drywood termites / drywood termite / signs of drywood termites / drywood termite treatment)",
+    "az_volume": "'drywood termites' 320/mo and 'drywood termite' 320/mo (Oct 480, Sep 480, Jul 480, Aug 390; CPC $53.59, competition LOW); 'drywood termite treatment' 40/mo, CPC $4.28. Live DataForSEO Google Ads volume, Arizona, 2026-12-21. Rejected: brown widow spider 1,600 (no CPC; existing city black widow/spider coverage), dandelions 5,400 (CPC $0.34; not an Arizona desert-lawn problem), poa annua / annual bluegrass 90 (no CPC, low volume).",
+    "queue_rank": "none (blog-queue.json from 11-08 is used up)",
+    "source": "live DataForSEO via Zapier 2026-12-21",
+    "money_page_linked": "/chandler-az/pest-and-termite/termite-treatment",
+    "striking_distance_linked": [
+      "/chandler-az/pest-and-termite (striking-distance.json 11-08: pos 23.6)",
+      "/chandler-az/pest-and-termite/rodent-exclusion (striking-distance.json 11-08: pos 24.7)"
+    ],
+    "serp_type": "informational (live DataForSEO SERP 2026-12-21, 'drywood termites', Phoenix: AI Overview + PAA + images + related searches; organic = UC IPM, PestWorld, pest-company identification/treatment guides; no local pack).",
+    "gate": "topic-check exit 0 for 'drywood termites' and 'what are drywood termites'; 0 index.json titles/slugs and 0 publish-log target_questions contain 'drywood'; no drywood query in gsc-ranking-map.json or cannibalization.json (12-21). Maricopa termite-droppings post (frass/pellets) is a different search; linked, not competing.",
+    "information_gain": "The two Arizona drywood species from UA AZ1369 (light western Marginitermes hubbardi in the low desert Phoenix-Tucson, below 4,000 ft; dark western Incisitermes minor at higher elevations), their swarm timing not tied to monsoon rain, drywood vs subterranean table, UC IPM whole-structure vs localized treatment table with trade-offs, honest scope (spot treatment when activity is confined; say so when it is not), orange-oil efficacy caveat.",
+    "sources": [
+      "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1369.pdf",
+      "https://ipm.ucanr.edu/home-and-landscape/drywood-termites/"
+    ],
+    "word_count": 2180,
+    "internal_links": 12,
+    "images": [
+      "/images/photos/tech-pretreat-framing.jpg",
+      "/images/photos/tech-detail-work.jpg"
+    ],
+    "h2": 11,
+    "faq": 6
+  }
 ]
