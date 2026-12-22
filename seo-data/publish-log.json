@@ -1354,5 +1354,41 @@
     ],
     "h2": 11,
     "faq": 6
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "/blog/what-does-mouse-poop-look-like-what-gilbert-homeowners-should-know-about-mouse-rat-and-roach-droppings",
+    "city": "gilbert-az",
+    "vertical": "pest-and-termite",
+    "sub_service": "rodent-exclusion (mouse / rat / roach dropping identification)",
+    "target_question": "what does mouse poop look like (mouse poop / mouse droppings / what do mouse droppings look like / rat poop vs mouse poop)",
+    "az_volume": "'mouse poop' 590/mo (Oct 880, May 880; CPC $23.04), 'mouse droppings' 320 (CPC $4.58), 'what do mouse droppings look like' 260, 'rat poop vs mouse poop' 260, 'rat droppings' 260. Live DataForSEO Google Ads volume, Arizona, 2026-12-22. Rejected: jumping spider 8,100 (CPC $0.31, no service intent), mud dauber / paper wasp 1,300 (CPC under $1, summer), roach eggs 1,000 (CPC $0.51), termite larvae 210 and termite wings 390 (close to existing swarmer posts).",
+    "queue_rank": "none (blog-queue.json from 11-08 is used up)",
+    "source": "live DataForSEO via Zapier 2026-12-22",
+    "money_page_linked": "/gilbert-az/pest-and-termite/rodent-exclusion",
+    "striking_distance_linked": [
+      "/gilbert-az/pest-and-termite/rodent-exclusion (striking-distance.json 11-08: pos 20.6)",
+      "/chandler-az/pest-and-termite/rodent-exclusion (striking-distance.json 11-08: pos 24.7)"
+    ],
+    "serp_type": "informational (live DataForSEO SERP 2026-12-22, 'mouse poop', Phoenix, top 10 items: organic = CDC-style cleanup page, Nebraska Extension, pest-company identification guides, Reddit; only organic items were extracted, so AI Overview / PAA / local pack presence was not recorded).",
+    "gate": "topic-check exit 0 for 'mouse poop', 'mouse droppings', 'what do mouse droppings look like', 'rat poop vs mouse poop'. Mesa 'how to get rid of mice' post (removal) has a one-line dropping mention; now links here. No matching GSC/cannibalization query.",
+    "information_gain": "Side-by-side ruler test for mouse vs rat vs roach (UA sizes + Cornell ridges); CDC 5-minute vs UA 15-minute soak times shown together; Arizona hantavirus counts by year with the house mouse vs deer mouse distinction (UA AZ2158); clean-and-recheck activity test.",
+    "sources": [
+      "https://extension.arizona.edu/sites/extension.arizona.edu/files/attachment/commensalrodents.pdf",
+      "https://extension.arizona.edu/publication/hantavirus-and-disease-prevention",
+      "https://www.cdc.gov/healthy-pets/rodent-control/clean-up.html",
+      "https://www.cdc.gov/hantavirus/about/index.html",
+      "https://ipm.ucanr.edu/home-and-landscape/house-mouse/",
+      "https://ipm.ucanr.edu/home-and-landscape/rats/",
+      "https://blogs.cornell.edu/nysipm/?p=470"
+    ],
+    "word_count": 1870,
+    "internal_links": 11,
+    "images": [
+      "/images/photos/tech-service-action.jpg",
+      "/images/photos/tech-outdoor-service.jpg"
+    ],
+    "h2": 10,
+    "faq": 6
   }
 ]
