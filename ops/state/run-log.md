@@ -262,3 +262,12 @@ One line per agent action: `YYYY-MM-DD HH:MM | agent | task | what changed | com
 - Lesson: drywood termites are a real gap with the highest CPC in the termite cluster; the termite-warranty page already says we do spot treatments for drywood, so the post can sell that honestly and say when whole-structure treatment is the better answer.
 - Validation: npm install + `next build` PASS, tsc PASS, url-guard prepush PASS, site-qa --static unchanged (21 WARN, 1 pre-existing FAIL), all JSON parses, 58/58 link + image targets on the 5 touched posts 200 locally; all self-canonical, index/follow, FAQPage present.
 
+
+## 2026-12-22 · Daily site + blog (Claude)
+- Fix-list: no new items. Phoenix aeration photo item: still ASSET GAP.
+- site-tasks 124-126 (2ef40c3), from cannibalization.json 12-21: Phoenix termite blog (4,286 imp), Surprise pest blog, Scottsdale termite blog → their money pages; prices, plan names, guarantee, "largest provider", review-count claims, HVAC links and stock images out; answer-first; real photos.
+- Blog: "What Does Mouse Poop Look Like? What Gilbert Homeowners Should Know About Mouse, Rat and Roach Droppings" ('mouse poop' AZ 590/mo, CPC $23.04; 'mouse droppings' 320; live DataForSEO). Money page + striking /gilbert-az/pest-and-termite/rodent-exclusion (20.6); Chandler rodent (24.7). Sources UA, CDC, UC IPM, Cornell. ~1,870 words, 10 H2, 6 FAQ, 2 tables, 2 photos, 11 internal links.
+- Gate rejects: jumping spider 8,100 (CPC $0.31), mud dauber/paper wasp 1,300, roach eggs 1,000 (CPC $0.51), termite wings/larvae (close to swarmer posts).
+- Lesson: measure retained words (difflib on stripped text) before publishing a cleanup. The first drafts kept only ~40% of the Phoenix and Scottsdale posts, over the page-identity limit, and were cut back to required removals plus a few additions.
+- Validation: `next build` PASS, tsc PASS, url-guard prepush PASS, site-qa --static unchanged (21 WARN, 1 pre-existing FAIL), JSON parses, 63/63 link + image targets on the 5 touched posts 200 locally; all self-canonical, index/follow, FAQPage present. Lighthouse not run (content-only change).
+- Connectors: DataForSEO ok (1 volume pull, 1 SERP) · GBP ok (Phoenix 4.9 / 2,034; newest 5★ 12-17, replied) · Slack read ok (no messages in Jordan's own words in 48h) · Google Ads, GA4, FB, IG, Drive GSC feed not tested.
