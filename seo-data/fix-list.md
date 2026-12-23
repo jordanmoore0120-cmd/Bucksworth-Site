@@ -4,7 +4,8 @@ Mark an item done by changing `[ ]` to `[x]` and adding the commit SHA. Viktor r
 
 ## Open
 
-- [ ] **2026-12-22 · Chandler drywood-termite guide: minor heading-count cleanup**
+- [x] **[DONE 2026-12-23, commit 54f655f] 2026-12-22 · Chandler drywood-termite guide: minor heading-count cleanup**
+  - 2026-12-23 Claude: 11 → 10 H2s. The closing call-to-action heading "Found Pellets Under a Window or Door Frame?" is now a bold lead-in line with the same words, so it does not get read as a 7th FAQ question. FAQ still 6 pairs; URL, title, date and modified unchanged.
   - `/blog/what-are-drywood-termites-what-chandler-homeowners-should-know-about-termites-that-live-inside-the-wood` has 11 H2 headings; the new-post requirement is 6–10. Reduce to 10 or fewer without deleting useful content, for example by changing the final CTA heading "Found Pellets Under a Window or Door Frame?" to a lower heading level. Preserve the FAQ section, URL, title and publication date.
   - All other measured new-post checks pass: 2,179 words, 2 photos, 3 tables, 6 complete FAQ/schema pairs, 12 internal destinations HTTP 200, self-canonical and indexable. UA AZ1369 and UC IPM 7440 primary texts checked; no factual correction identified.
 
@@ -341,6 +342,7 @@ Mark an item done by changing `[ ]` to `[x]` and adding the commit SHA. Viktor r
   - Other measured checks passed: 1,664 words, 10 H2s, FAQ, 1 table, 11 internal links all 200, money page linked, phone (480) 422-8388 only, no prices/contract wording, no price fields in schema.
 
 - [ ] **PARTIAL 2026-11-05 (58e04d7 fixed misleading alt text; lawn-treatment photo relevance remains open) · 2026-11-04 · Phoenix lawn-aeration post: replace misleading photos and alt text** (commit 1d5eac1)
+  - 2026-12-23 Claude: still ASSET GAP (same 26 photos, none show turf; Viktor 12-23 GBP report: nothing new in #tech-job-photos since 12-18). Item stays open.
   - 2026-12-22 Claude: still ASSET GAP (same 26 photos, none show turf; Viktor 12-22 GBP report: no new work photos since 12/18). Item stays open.
   - 2026-12-21 Claude: still ASSET GAP (same 26 photos, none show turf; Viktor 12-21 GBP report: no work photo both new and unused). Item stays open.
   - 2026-12-20 Claude: still ASSET GAP (same 26 photos, none show turf; Viktor 12-20 GBP report: no new real photos since 12-18). Item stays open.
