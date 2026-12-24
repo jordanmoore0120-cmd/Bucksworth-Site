@@ -1422,5 +1422,40 @@
     ],
     "h2": 9,
     "faq": 6
+  },
+  {
+    "date": "2026-12-24",
+    "slug": "/blog/are-there-ticks-in-arizona-what-mesa-homeowners-should-know-about-brown-dog-ticks-in-homes-and-yards",
+    "city": "mesa-az",
+    "vertical": "pest-and-termite",
+    "sub_service": "general pest (brown dog ticks; no tick sub-service page)",
+    "target_question": "are there ticks in arizona (ticks in arizona / does arizona have ticks / brown dog tick)",
+    "az_volume": "'ticks in arizona' 1,000/mo (May 2,400, Jan 390, CPC $2.21), 'are there ticks in arizona' 720, 'brown dog tick' 480, 'does arizona have ticks' 170, 'how to get rid of ticks in house' 140; related 'tick exterminator' 70 (CPC $51.15). Live DataForSEO Google Ads volume, Arizona, 2026-12-24. Rejected: palo verde beetle 8,100 (no CPC), fleas 5,400 (CPC $1.03), gophers 2,900 (CPC $1.78), orb weaver 2,400 (AZ-specific term only 210), rat poop 720 (Gilbert droppings post covers it).",
+    "queue_rank": "none (blog-queue.json from 11-08 is used up)",
+    "source": "live DataForSEO via Zapier 2026-12-24",
+    "money_page_linked": "/mesa-az/pest-and-termite",
+    "striking_distance_linked": [
+      "/mesa-az/pest-and-termite (striking-distance.json 11-08: 8.4)",
+      "/chandler-az/pest-and-termite (23.6)",
+      "/mesa-az (12.4)"
+    ],
+    "serp_type": "informational (live DataForSEO SERP 2026-12-24, 'ticks in arizona', Phoenix: AI Overview, images, organic, People Also Ask, short videos; county, UA Extension, ADHS and guide pages; one pest-company page; no local pack). AI Overview citations were not returned by the pull.",
+    "gate": "topic-check exit 0 for 'ticks in arizona', 'tick bite', 'ticks on dogs'. 'tick control' (service intent) is already split in Sahuarita/Tucson, so this post does not target it. No existing tick post.",
+    "information_gain": "Species-by-likelihood table for a Mesa home; brown dog ticks have not been seen questing in Arizona, so kennels and loose dogs matter more than trails; who-does-what plan for dog, house and yard; monthly Arizona search curve.",
+    "sources": [
+      "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1769-2024.pdf",
+      "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1871-2021.pdf",
+      "https://extension.arizona.edu/sites/default/files/attachment/ticks.pdf",
+      "https://www.cdc.gov/ticks/about/where-ticks-live.html",
+      "https://www.cdc.gov/rocky-mountain-spotted-fever/about/index.html"
+    ],
+    "word_count": 2018,
+    "internal_links": 10,
+    "images": [
+      "/images/photos/tech-residential-service.jpg",
+      "/images/photos/tech-backyard-service.jpg"
+    ],
+    "h2": 9,
+    "faq": 6
   }
 ]
