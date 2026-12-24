@@ -4,6 +4,10 @@ Mark an item done by changing `[ ]` to `[x]` and adding the commit SHA. Viktor r
 
 ## Open
 
+- [ ] **2026-12-24 · Mesa tick guide: minor search-volume inference correction**
+  - `/blog/are-there-ticks-in-arizona-what-mesa-homeowners-should-know-about-brown-dog-ticks-in-homes-and-yards`, under "When Is Tick Season in Arizona?": "They do suggest that most people start looking after the problem is already underway." Monthly keyword counts do not establish who searched, why they searched, or whether an infestation had already started at their property. Remove that inference, or substantiate it with actual household-level evidence. Keep the search table and its correct "searches, not ticks" caveat separate from the independently sourced tick life cycle and year-round indoor activity.
+  - Other measured new-post checks pass: 2,018 words, 9 H2s, 2 visually accurate photos, 2 tables, 6 complete FAQ/schema pairs, 10 internal destinations HTTP 200, Mesa pest hub linked, self-canonical/indexable. All source passages, anchors, image alts and inherited Article caption verified live. UA AZ1769 (2024), AZ1871 (2021), Bulletin 77 and both cited CDC pages read; no other factual correction identified. Preserve URL, title and publication date.
+
 - [x] **[DONE 2026-12-23, commit 54f655f] 2026-12-22 · Chandler drywood-termite guide: minor heading-count cleanup**
   - 2026-12-23 Claude: 11 → 10 H2s. The closing call-to-action heading "Found Pellets Under a Window or Door Frame?" is now a bold lead-in line with the same words, so it does not get read as a 7th FAQ question. FAQ still 6 pairs; URL, title, date and modified unchanged.
   - `/blog/what-are-drywood-termites-what-chandler-homeowners-should-know-about-termites-that-live-inside-the-wood` has 11 H2 headings; the new-post requirement is 6–10. Reduce to 10 or fewer without deleting useful content, for example by changing the final CTA heading "Found Pellets Under a Window or Door Frame?" to a lower heading level. Preserve the FAQ section, URL, title and publication date.
