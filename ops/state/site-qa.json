@@ -1,9 +1,9 @@
 {
-  "ran_at": "2026-11-23T16:18:11.714Z",
+  "ran_at": "2026-12-25T16:19:15.818Z",
   "base": "https://www.getyourbucksworth.com",
   "static_only": true,
   "fails": 1,
-  "warns": 18,
+  "warns": 21,
   "findings": [
     {
       "sev": "FAIL",
@@ -16,7 +16,7 @@
     {
       "sev": "WARN",
       "check": "service-truth(src)",
-      "where": "src/app/[city]/[service]/page.tsx:120",
+      "where": "src/app/[city]/[service]/page.tsx:130",
       "detail": "\"…rding follows knowledge/services-truth.json (treatment, not mowing or yard maintenance). */…\" (We don't mow.)",
       "fix": "Labels/menus/options: reword to the real service (weed control / treatment). Body copy: OK only as homeowner advice, never as something we do. NEVER change the URL slug (page-identity Rule #1); change the visible label only.",
       "count": 1
@@ -34,6 +34,22 @@
       "check": "service-truth(src)",
       "where": "src/lib/content-overrides.ts:1145",
       "detail": "\"…f your home, reducing rock and debris near foundations, and trimming vegetation away from exterior walls. Our desert-edg…\" (We don't trim.)",
+      "fix": "Labels/menus/options: reword to the real service (weed control / treatment). Body copy: OK only as homeowner advice, never as something we do. NEVER change the URL slug (page-identity Rule #1); change the visible label only.",
+      "count": 1
+    },
+    {
+      "sev": "WARN",
+      "check": "service-truth(src)",
+      "where": "src/lib/local-notes.ts:169",
+      "detail": "\"…inter ryegrass. Before we feed a lawn, we look at watering, mowing height and any weeds, because fertilizer on a weedy o…\" (We don't mow.)",
+      "fix": "Labels/menus/options: reword to the real service (weed control / treatment). Body copy: OK only as homeowner advice, never as something we do. NEVER change the URL slug (page-identity Rule #1); change the visible label only.",
+      "count": 1
+    },
+    {
+      "sev": "WARN",
+      "check": "service-truth(src)",
+      "where": "src/lib/local-notes.ts:192",
+      "detail": "\"…s mean more open ground, more irrigation and more weed seed blowing in from fields and the Queen Creek Wash. Most of the…\" (We don't do leaf blowing / yard cleanup.)",
       "fix": "Labels/menus/options: reword to the real service (weed control / treatment). Body copy: OK only as homeowner advice, never as something we do. NEVER change the URL slug (page-identity Rule #1); change the visible label only.",
       "count": 1
     },
@@ -138,6 +154,14 @@
       "check": "service-truth(src)",
       "where": "content/blog/data-2026-11.json:1",
       "detail": "\"…ul>\\n\\n<h3>What doesn't work well</h3>\\n\\n<ul>\\n<li><strong>Mowing:</strong> the plant grows too flat for a mower to rea…\" (We don't mow.)",
+      "fix": "Labels/menus/options: reword to the real service (weed control / treatment). Body copy: OK only as homeowner advice, never as something we do. NEVER change the URL slug (page-identity Rule #1); change the visible label only.",
+      "count": 1
+    },
+    {
+      "sev": "WARN",
+      "check": "service-truth(src)",
+      "where": "content/blog/data-2026-12.json:1",
+      "detail": "\"…ual removal works best at the basal rosette stage, repeated mowing helps before plants go to seed, and herbicides work b…\" (We don't mow.)",
       "fix": "Labels/menus/options: reword to the real service (weed control / treatment). Body copy: OK only as homeowner advice, never as something we do. NEVER change the URL slug (page-identity Rule #1); change the visible label only.",
       "count": 1
     },

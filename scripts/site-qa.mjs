@@ -44,6 +44,25 @@ const isTucsonPath = (p) => TUCSON_CITIES.some((c) => p.split("/")[1]?.startsWit
 const findings = [];
 const add = (sev, check, where, detail, fix) => findings.push({ sev, check, where, detail, fix });
 
+/* ---------- D (static): draft notes and invented testimonials in blog bodies (found 2026-12-25) ---------- */
+function staticBlogLeaks() {
+  const dir = path.join(ROOT, "content/blog");
+  const live = new Set(JSON.parse(fs.readFileSync(path.join(dir, "index.json"), "utf8")).map((p) => p.slug));
+  const RULES = [
+    { re: /Social Media Post Ideas|Video Content Ideas|SEO Title:|Image Suggestion|Suggested Image:|<strong>CTA:|\[Link to |Local SEO Data|\[IMAGE\]/i, why: "Internal draft note is visible to customers." },
+    { re: /(?:”|&#8221;)(?:\s|<[^>]+>)*[:,–—-]?(?:\s|<[^>]+>)*(?:[A-Z][a-z]+ [A-Z]\.,|(?:Verified|Satisfied|Happy) (?:Customer|Homeowner))|testimonial \(real-world/, why: "Testimonial with no source in the repo. Only use real, traceable reviews." },
+  ];
+  for (const f of fs.readdirSync(dir).filter((n) => /^data-.*\.json$/.test(n))) {
+    for (const [slug, post] of Object.entries(JSON.parse(fs.readFileSync(path.join(dir, f), "utf8")))) {
+      if (!live.has(slug)) continue;
+      for (const r of RULES) {
+        const m = (post.content || "").match(r.re);
+        if (m) add("FAIL", "blog-leak(src)", `/blog/${slug}`, `"…${post.content.slice(Math.max(0, m.index - 40), m.index + 60)}…" (${r.why})`, "Remove it from the post body. Keep URL, title and dates.");
+      }
+    }
+  }
+}
+
 /* ---------- B (static): grep source for service-truth violations ---------- */
 function staticServiceTruth() {
   const dirs = ["src", "content"].map((d) => path.join(ROOT, d)).filter(fs.existsSync);
@@ -198,6 +217,7 @@ async function checkPage(browser, p) {
 
 async function main() {
   staticServiceTruth();
+staticBlogLeaks();
   if (!STATIC_ONLY) {
     let chromium;
     try { ({ chromium } = await import("playwright")); }

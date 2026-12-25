@@ -1457,5 +1457,37 @@
     ],
     "h2": 9,
     "faq": 6
+  },
+  {
+    "date": "2026-12-25",
+    "slug": "what-does-a-termite-queen-look-like-what-casa-grande-homeowners-should-know-about-queens-eggs-and-larvae",
+    "city": "casa-grande-az",
+    "vertical": "pest-and-termite",
+    "sub_service": "termite-treatment (termite queen, eggs and larvae identification)",
+    "target_question": "what does a termite queen look like (termite queen / queen termite / termite larvae / termite eggs)",
+    "az_volume": "'termite queen' / 'queen termite' 480/mo (Dec 2025 1,000, Oct 2026 720, CPC $11.98), 'termite larvae' 210 (CPC $33.91), 'termite nest' 210, 'termite eggs' 110, 'termite king' 90. Live DataForSEO Google Ads volume, Arizona, 2026-12-25. Rejected: pack rat 2,900 (topic-check FAIL: the Tucson rodent post covers it, so that post was improved instead), bed bug heat treatment 1,300 (Phoenix bed bug page owns it), yellow jackets 12,100 (/yellow-jackets-pest-control exists; term is ambiguous), subterranean termites 720 (owned), sewer roaches 1,000 (Tucson post), assassin bug 1,900 (kissing bug post is close).",
+    "queue_rank": "none (blog-queue.json from 11-08 is used up)",
+    "source": "live DataForSEO via Zapier 2026-12-25",
+    "money_page_linked": "/casa-grande-az/pest-and-termite/termite-treatment",
+    "striking_distance_linked": [
+      "/casa-grande-az/pest-and-termite/termite-treatment (striking-distance.json 11-08: 22.5)"
+    ],
+    "serp_type": "informational (live DataForSEO SERP 2026-12-25, 'termite queen', Phoenix: AI Overview, organic, People Also Ask, videos; Orkin, Terminix, Cascade Pest guides and Wikipedia; no local pack). AI Overview citations were not returned by the pull.",
+    "gate": "topic-check exit 0 for 'what does a termite queen look like' and 'termite larvae'. 'termite queen' alone exits 1 only because the word 'queen' matches Queen Creek URLs; no post body used the phrase 'termite queen' more than once.",
+    "information_gain": "Who-you-are-looking-at table (queen, king, swarmer, worker, soldier) with the odds of seeing each in a house; why killing the queen fails with Arizona subterranean termites (several hundred backup egg layers per UA AZ1369); larva vs beetle grub check; colony timeline table.",
+    "sources": [
+      "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1369.pdf",
+      "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7415.html",
+      "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7418.html",
+      "https://extension.msstate.edu/insects/termites/termite-biology-eastern-subterranean-termites-and-formosan-termites"
+    ],
+    "word_count": 1879,
+    "internal_links": 11,
+    "images": [
+      "/images/photos/tech-pretreat-framing.jpg",
+      "/images/photos/tech-detail-work.jpg"
+    ],
+    "h2": 8,
+    "faq": 6
   }
 ]
