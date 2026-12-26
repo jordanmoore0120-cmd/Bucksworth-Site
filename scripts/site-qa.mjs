@@ -51,11 +51,14 @@ function staticBlogLeaks() {
   const RULES = [
     { re: /Social Media Post Ideas|Video Content Ideas|SEO Title:|Image Suggestion|Suggested Image:|<strong>CTA:|\[Link to |Local SEO Data|\[IMAGE\]/i, why: "Internal draft note is visible to customers." },
     { re: /(?:”|&#8221;)(?:\s|<[^>]+>)*[:,–—-]?(?:\s|<[^>]+>)*(?:[A-Z][a-z]+ [A-Z]\.,|(?:Verified|Satisfied|Happy) (?:Customer|Homeowner))|testimonial \(real-world/, why: "Testimonial with no source in the repo. Only use real, traceable reviews." },
+    { re: /(?:pest pressure|barriers? (?:early|from day one|from move-in day)|HVAC(?: critical from day one| and plumbing work)?|common (?:visitors|neighbors)|regular visitors|snake territory|desert pest environments|part of daily life|persistent challenges|desert edges?|year-round|both environments|attract diverse pests|new construction|mountain proximity|neighborhoods|agricultural land [^.<]{0,40}scorpions) (?:That (?:warm|heat|climate|combination|environment|mix|extreme)|Beneath those|Bucksworth has treated|Our (?:hard water|technicians consistently)|Those conditions|These factors)/, why: "Raw city note runs into the next sentence (template leak, found 2026-12-26)." },
+    { re: /\b(?:homeowner|couple|family|property manager)\b(?:(?!<\/p>|\. )[\s\S]){0,120}\bcalled us (?:after|in a panic|in frustration|last)/i, only: /pest|weed/, why: "Customer story with no source in the repo (template story, found 2026-12-26)." },
   ];
   for (const f of fs.readdirSync(dir).filter((n) => /^data-.*\.json$/.test(n))) {
     for (const [slug, post] of Object.entries(JSON.parse(fs.readFileSync(path.join(dir, f), "utf8")))) {
       if (!live.has(slug)) continue;
       for (const r of RULES) {
+        if (r.only && !r.only.test((post.categorySlugs || []).join(" "))) continue;
         const m = (post.content || "").match(r.re);
         if (m) add("FAIL", "blog-leak(src)", `/blog/${slug}`, `"…${post.content.slice(Math.max(0, m.index - 40), m.index + 60)}…" (${r.why})`, "Remove it from the post body. Keep URL, title and dates.");
       }

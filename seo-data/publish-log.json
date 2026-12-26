@@ -1489,5 +1489,37 @@
     ],
     "h2": 8,
     "faq": 6
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "what-is-spurge-weed-what-mesa-homeowners-should-know-about-the-flat-milky-sap-weed-in-gravel",
+    "city": "mesa-az",
+    "vertical": "weed-and-lawn-care",
+    "sub_service": "pre-emergent-weed-control (spurge; post-emergent linked)",
+    "target_question": "what is spurge weed (spurge weed / spotted spurge / prostrate spurge / what does spurge look like)",
+    "az_volume": "'spurge weed' 320/mo (Aug and Sep 2026 720, Oct 590, Jan and Feb 140; CPC $0.96), 'spurge' 320, 'spotted spurge' / 'prostrate spurge' 170, 'spurge weed killer' 70, 'spurge vs purslane' 50. Live DataForSEO Google Ads volume, Arizona, 2026-12-26. Rejected: hantavirus arizona 2,900 (health topic, no CPC, no service), crabgrass 880 (Maricopa post owns it), bed bug eggs 720 (Phoenix bed bug guide), rat vs mouse 590 (CPC $0.03, close to the 12-22 droppings post), oriental cockroach 480 (CPC $0.14), fire ants arizona 390 (many city pages own it), rats in attic 30 (Tucson posts own it).",
+    "queue_rank": "none (blog-queue.json from 11-08 is used up)",
+    "source": "live DataForSEO via Zapier 2026-12-26",
+    "money_page_linked": "/mesa-az/weed-and-lawn-care/pre-emergent-weed-control",
+    "striking_distance_linked": [
+      "/mesa-az/weed-and-lawn-care (striking-distance.json 11-08: 16.0)"
+    ],
+    "serp_type": "informational (live DataForSEO SERP 2026-12-26, 'spurge weed', Phoenix, depth 20: organic results are identification and control guides plus forum threads; no local pack in the items returned). The pull did not return AI Overview or People Also Ask details.",
+    "gate": "topic-check exit 0 for 'spurge weed'; no title contains spurge; no spurge query in gsc-ranking-map.json; existing posts mention it at most 6 times.",
+    "information_gain": "Mesa treatment calendar that joins UC soil-temperature timing, UA's two-application advice and the NWS Phoenix January normal high; sap-test comparison of spurge, purslane and goatheads; Arizona search demand by season.",
+    "sources": [
+      "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1572.pdf",
+      "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7445.html",
+      "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7461.html",
+      "https://www.weather.gov/media/psr/Climate/January2024Climate.pdf"
+    ],
+    "word_count": 1797,
+    "internal_links": 11,
+    "images": [
+      "/images/photos/tech-spraying-early.jpg",
+      "/images/photos/tech-wide-shot.jpg"
+    ],
+    "h2": 8,
+    "faq": 6
   }
 ]
