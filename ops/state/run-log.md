@@ -299,3 +299,13 @@ One line per agent action: `YYYY-MM-DD HH:MM | agent | task | what changed | com
 - Lesson: when a fix-list item names one post, search every post for the same pattern. One Coolidge schema note led to 22 posts with leaked drafts and 99 with invented-looking testimonials. site-qa --static now checks both.
 - Validation: `next build` PASS, tsc PASS, url-guard prepush PASS, site-qa --static 1 pre-existing FAIL + 21 WARN, JSON parses, 139/139 touched posts 200 locally, 62/62 internal links on 5 key posts 200. 56 touched posts are noindex with a money-page canonical: pre-existing and documented, not changed. Lighthouse not run (content-only change).
 - Connectors: DataForSEO ok (4 volume pulls, 2 SERPs) · GBP ok (Phoenix 4.9 / 2,037, Tucson 4.9 / 401; newest reviews replied) · Slack read ok (no messages in Jordan's own words in 48h) · Google Ads, GA4, FB, IG, Drive GSC feed not tested.
+
+## 2026-12-26 · Daily site + blog (Claude)
+- Fix-list: no new items. Phoenix aeration photo item: still ASSET GAP.
+- site-tasks 138-140 + 137 batch 1 (918aa63): invented customer stories out of 167 posts (the commit message says 163; 167 is the correct count), raw city notes fixed on 1,147 posts, duplicate FAQPage schema out of 148 pest/weed posts. 141-143 opened.
+- Blog: "What Is Spurge Weed? What Mesa Homeowners Should Know About the Flat, Milky-Sap Weed in Gravel" ('spurge weed' AZ 320/mo, Aug-Sep 720, CPC $0.96; live DataForSEO). SERP informational. Money page /mesa-az/weed-and-lawn-care/pre-emergent-weed-control + striking /mesa-az/weed-and-lawn-care (16.0). Sources UA AZ1572, UC IPM 7445/7461, NWS Phoenix. ~1,800 words, 8 H2, 6 FAQ, 2 tables, 2 photos, 11 internal links.
+- Gate rejects: hantavirus 2,900 (health topic, no service), crabgrass 880, bed bug eggs 720, rat vs mouse 590 (CPC $0.03), oriental cockroach 480, fire ants arizona 390, rats in attic 30.
+- Lesson: read a whole template post as a customer would. The raw city notes were on 1,147 posts and earlier cleanups of single posts never flagged them.
+- Validation: `next build` PASS, tsc PASS, url-guard prepush PASS, site-qa --static 1 pre-existing FAIL + 21 WARN, JSON parses, 1,243/1,243 changed posts 200 locally. Lighthouse not run (content-only change).
+- Connectors: DataForSEO ok (2 volume pulls, 1 SERP) · GBP ok (Phoenix 4.9 / 2,037, Tucson 4.9 / 401; the 10 reviews read on each listing are all replied to) · Slack read ok (no messages in Jordan's own words in 48h) · Google Ads, GA4, FB, IG, Drive GSC feed not tested.
+- Live: 1,243/1,243 changed or new pages return HTTP 200 on www with the new content; 13/13 link and image targets on the new post 200. 761 of the 1,242 edited posts are indexable; the rest were already noindex with a money-page canonical.
