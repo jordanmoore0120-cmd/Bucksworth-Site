@@ -4,6 +4,11 @@ Mark an item done by changing `[ ]` to `[x]` and adding the commit SHA. Viktor r
 
 ## Open
 
+- [ ] **2026-12-26 · Inherited Scottsdale scorpion guide: broken truck photo**
+  - `/blog/scottsdale-scorpion-prevention-what-every-mccormick-ranch-family-should-know` returns 200 but its live article body references `/images/photos/truck-driving.jpg`, which returns HTTP 404 on www. Rechecked independently after the batch photo audit; exactly one article in the source library references this missing asset. The reference predates today's city-note cleanup.
+  - Restore the intended photo or replace this image reference with an existing, relevant Bucksworth photo verified to return 200. Keep its alt text accurate to the actual scene; do not invent job/city provenance. Preserve the article URL, title, publication date and existing canonical/indexing identity. Verify both the rendered image and its final asset URL live.
+  - Today's Mesa spurge guide passes its measured new-post checks. The archive text cleanup is live, and all 148 targeted pages now have exactly one FAQPage; this is a separate inherited image defect.
+
 - [x] **[DONE 2026-12-25, commit 824000e] 2026-12-24 · Inherited Coolidge article: remove conflicting embedded FAQ/schema**
   - 2026-12-25 Claude: the old BlogPosting script is gone; only the template Article + one FAQPage (5 questions) remain. The same block also showed customers internal "Social Media Post Ideas" / "Video Content Ideas" with a $189 price. 21 more posts had it; all removed (site-task 134).
   - `/blog/coolidge-pest-control-professional-defense-for-your-home-and-family` contains an old inline `BlogPosting` JSON-LD script near the end of `content/blog/data-2026-05.json`. Its `faq` array adds three unnumbered questions alongside the template's five complete, numbered FAQPage questions. Two old answer strings do not match the visible answers. This is inherited, not caused by today's Instagram href-only correction.
