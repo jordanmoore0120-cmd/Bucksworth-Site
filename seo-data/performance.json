@@ -1,9 +1,7 @@
 {
- "generated": "2026-11-08T17:46:50.994136+00:00",
+ "generated": "2026-12-27T16:25:12.642419+00:00",
  "sources": {
-  "demand": "DataForSEO google_ads search_volume, Arizona,United States",
-  "questions": "DataForSEO Labs keyword_suggestions (US) re-measured with google_ads search_volume, Arizona,United States",
-  "gsc": "Search Console query+page 2026-08-08..2026-11-06"
+  "gsc": "Search Console 2026-09-26..2026-12-25"
  },
  "note": "GSC 90d results for posts in publish-log.json",
  "posts": [
@@ -31,9 +29,9 @@
    "az_volume": 2400,
    "queue_rank": 2,
    "money_page_linked": "/mesa-az/pest-and-termite/mosquito-control",
-   "impressions": 0,
+   "impressions": 6,
    "clicks": 0,
-   "position": null
+   "position": 6.2
   },
   {
    "date": "2026-10-02",
@@ -45,9 +43,9 @@
    "az_volume": 390,
    "queue_rank": 5,
    "money_page_linked": "/tucson-az/pest-and-termite/mosquito-control",
-   "impressions": 0,
+   "impressions": 39,
    "clicks": 0,
-   "position": null
+   "position": 5.5
   },
   {
    "date": "2026-10-06",
@@ -59,9 +57,9 @@
    "az_volume": 1600,
    "queue_rank": 1,
    "money_page_linked": "/mesa-az/pest-and-termite/termite-treatment",
-   "impressions": 21,
-   "clicks": 0,
-   "position": 46.6
+   "impressions": 1046,
+   "clicks": 5,
+   "position": 35.0
   },
   {
    "date": "2026-10-07",
@@ -73,9 +71,9 @@
    "az_volume": 590,
    "queue_rank": 2,
    "money_page_linked": "/tempe-az/pest-and-termite/bee-wasp-removal",
-   "impressions": 1,
-   "clicks": 0,
-   "position": 10
+   "impressions": 13,
+   "clicks": 1,
+   "position": 12.4
   },
   {
    "date": "2026-10-09",
@@ -88,9 +86,9 @@
    "queue_rank": 4,
    "money_page_linked": "/chandler-az/pest-and-termite/mosquito-control",
    "serp_type": "how-to/blog informational (queue data; live SERP not re-pulled, no Zapier DataForSEO in this run)",
-   "impressions": 0,
-   "clicks": 0,
-   "position": null
+   "impressions": 351,
+   "clicks": 1,
+   "position": 12.8
   },
   {
    "date": "2026-10-10",
@@ -104,9 +102,9 @@
    "money_page_linked": "/chandler-az/pest-and-termite/bee-wasp-removal",
    "serp_type": "informational how-to/ID (queue data; live SERP not pulled, no DataForSEO via Zapier this run)",
    "gate": "topic-check pass; queue rank 2 fails topic-check, rank 3 overlaps the 2026-09-30 Mesa bed bug inspection post",
-   "impressions": 245,
-   "clicks": 1,
-   "position": 18.1
+   "impressions": 1188,
+   "clicks": 2,
+   "position": 23.3
   },
   {
    "date": "2026-10-11",
@@ -120,9 +118,9 @@
    "money_page_linked": "/mesa-az/weed-and-lawn-care/post-emergent-weed-treatment",
    "serp_type": "informational product/how-to (queue data; live SERP not pulled, no DataForSEO via Zapier this run)",
    "gate": "topic-check pass; rank 1 fails (Mesa termite post exists), rank 2/5 published, rank 3/4 bed bug cluster overlaps the 2026-09-30 Mesa bed bug post, rank 6 overlaps bumble bee post cluster; striking-distance pages linked: /mesa-az/weed-and-lawn-care, /mesa-az/weed-and-lawn-care/overseeding",
-   "impressions": 0,
-   "clicks": 0,
-   "position": null
+   "impressions": 475,
+   "clicks": 6,
+   "position": 8.1
   },
   {
    "date": "2026-10-12",
@@ -136,9 +134,9 @@
    "money_page_linked": "/mesa-az/pest-and-termite/roach-elimination",
    "serp_type": "informational how-to/ID (queue data; live SERP not pulled, DataForSEO via Zapier unavailable this run)",
    "gate": "topic-check pass; queue ranks 1-2 fail topic-check (existing bed bug pages); rank 3 passes; existing Mesa roach post targets general 'getting rid of cockroaches', not German-specific; striking-distance pages linked: /mesa-az/pest-and-termite, /mesa-az",
-   "impressions": 57,
-   "clicks": 0,
-   "position": 58.1
+   "impressions": 2988,
+   "clicks": 1,
+   "position": 33.3
   },
   {
    "date": "2026-10-13",
@@ -152,9 +150,9 @@
    "money_page_linked": "/phoenix-az/pest-and-termite/bed-bug-treatment",
    "serp_type": "informational how-to (queue data; live SERP not pulled, DataForSEO via Zapier not checked this run)",
    "gate": "topic-check on queue rank 1 flags only generic bed-bug service pages (city+service money pages, bed bug treatment posts); no existing post targets 'how to get rid of bed bugs'; Mesa post targets 'what do bed bugs look like' (different intent); striking-distance pages linked: /phoenix-az, /phoenix-az/pest-and-termite/spider-prevention",
-   "impressions": 152,
+   "impressions": 3841,
    "clicks": 0,
-   "position": 47.2
+   "position": 46.3
   },
   {
    "date": "2026-10-14",
@@ -168,9 +166,9 @@
    "money_page_linked": "/phoenix-az/weed-and-lawn-care/bermuda-grass-control",
    "serp_type": "informational how-to (queue data; live SERP/DataForSEO not pulled this run)",
    "gate": "queue ranks 1-3 skipped (1-2 bed bug pages exist, 3 published 10-12); topic-check on rank 4 passes; no post targets seeding bermuda (existing Phoenix overseeding posts target winter rye overseeding, post explains the difference and links them); linked overseeding + pre-emergent + Tempe bermuda pages",
-   "impressions": 13,
-   "clicks": 0,
-   "position": 7.2
+   "impressions": 638,
+   "clicks": 2,
+   "position": 17.0
   },
   {
    "date": "2026-10-15",
@@ -184,9 +182,9 @@
    "money_page_linked": "/mesa-az/pest-and-termite/scorpion-control",
    "serp_type": "informational how-to/ID (queue data; live SERP/DataForSEO not pulled this run)",
    "gate": "topic-check pass for \"what can/do scorpions eat\"; queue ranks 1-4 skipped (1,3,4 published 10-12..10-14; 2 fails topic-check); no existing scorpion post targets diet; striking-distance pages linked: /mesa-az/pest-and-termite, /mesa-az",
-   "impressions": 205,
-   "clicks": 1,
-   "position": 8.8
+   "impressions": 3340,
+   "clicks": 10,
+   "position": 9.5
   },
   {
    "date": "2026-10-16",
@@ -216,9 +214,9 @@
    "money_page_linked": "/queen-creek-az/pest-and-termite/mosquito-control",
    "serp_type": "informational how-to/ID (queue data generated 10-11; live SERP/DataForSEO not pulled this run)",
    "gate": "topic-check pass for \"bed bugs vs mosquitoes bites\" and \"bed bug bites vs mosquito bites\"; queue ranks 1-7 used or blocked; no existing post/title targets this comparison (roach-bite post has a small bite table but targets cockroach bites); striking-distance pages linked: /queen-creek-az/pest-and-termite/scorpion-control, /queen-creek-az/pest-and-termite/ant-control, /queen-creek-az",
-   "impressions": 258,
+   "impressions": 675,
    "clicks": 0,
-   "position": 14.3
+   "position": 24.6
   },
   {
    "date": "2026-10-18",
@@ -232,9 +230,9 @@
    "money_page_linked": "/mesa-az/pest-and-termite/spider-prevention",
    "serp_type": "informational medical/ID (queue data generated 10-11; live SERP/DataForSEO not pulled this run)",
    "gate": "topic-check pass for \"can black widow spiders kill you\" and \"black widow spider mesa\"; queue ranks 1-8 used or blocked; existing Mesa spider post targets control not bite danger; striking-distance pages linked: /mesa-az/pest-and-termite, /mesa-az/pest-and-termite/scorpion-control, /mesa-az",
-   "impressions": 109,
+   "impressions": 664,
    "clicks": 0,
-   "position": 12.9
+   "position": 20.8
   },
   {
    "date": "2026-10-19",
@@ -248,9 +246,9 @@
    "money_page_linked": "/tempe-az/pest-and-termite/mosquito-control",
    "serp_type": "informational how-to/list (queue data generated 10-18; live SERP/DataForSEO not pulled this run)",
    "gate": "topic-check pass for \"plants to prevent mosquitoes\"; rank 1 (termites) fails topic-check; only other Tempe mosquito post is monsoon season, different question; striking-distance pages linked: /mesa-az/pest-and-termite, /chandler-az/pest-and-termite, /tempe-az/pest-and-termite",
-   "impressions": 183,
+   "impressions": 384,
    "clicks": 1,
-   "position": 5.2
+   "position": 6.0
   },
   {
    "date": "2026-10-20",
@@ -264,9 +262,9 @@
    "money_page_linked": "/mesa-az/pest-and-termite/mosquito-control",
    "serp_type": "informational list/product roundup (queue data generated 10-18; live SERP/DataForSEO not pulled this run)",
    "gate": "topic-check pass for \"best mosquitoes repellents\"; rank 1 fails topic-check, rank 2 already published 10-19; no existing repellent title in index.json; Mesa mosquito posts cover 85208 control and fruit flies, different questions; striking-distance pages linked: /mesa-az/pest-and-termite",
-   "impressions": 95,
+   "impressions": 198,
    "clicks": 0,
-   "position": 6.9
+   "position": 7.9
   },
   {
    "date": "2026-10-22",
@@ -280,9 +278,9 @@
    "money_page_linked": "/maricopa-az/pest-and-termite/roach-elimination",
    "serp_type": "informational explainer (queue data generated 10-18; live SERP/DataForSEO not pulled this run)",
    "gate": "topic-check pass for \"cockroaches that can fly\"; rank 1 fails topic-check (termite posts exist), ranks 2-3 already published; no flying-roach title in index.json; Maricopa roach post covers sewer roaches (different question); striking-distance page linked: /maricopa-az/weed-and-lawn-care",
-   "impressions": 94,
-   "clicks": 0,
-   "position": 6.1
+   "impressions": 162,
+   "clicks": 1,
+   "position": 6.3
   },
   {
    "date": "2026-10-23",
@@ -296,9 +294,9 @@
    "money_page_linked": "/avondale-az/pest-and-termite/scorpion-control",
    "serp_type": "informational explainer / medical-symptom answer (queue data generated 10-18; live SERP/DataForSEO not pulled this run)",
    "gate": "topic-check pass for \"what does scorpion sting look like\"; rank 1 (termites, Phoenix) fails topic-check (termite posts exist), ranks 2-4 already published; no scorpion-sting title in index.json or publish-log; Avondale has 0 scorpion posts (only ant/spider/rodent/AC); striking-distance page linked: /mesa-az/pest-and-termite",
-   "impressions": 245,
+   "impressions": 260,
    "clicks": 0,
-   "position": 8.8
+   "position": 8.7
   },
   {
    "date": "2026-10-24",
@@ -312,9 +310,9 @@
    "money_page_linked": "/mesa-az/pest-and-termite/rodent-exclusion",
    "serp_type": "informational how-to (queue data generated 10-18; live SERP/DataForSEO not pulled this run)",
    "gate": "topic-check pass for \"how to get rid of mice in the house\"; ranks 1-5 fail topic-check or already published; existing Mesa rodent posts target rodent-proofing/exclusion, not the mice-removal question; no mice-removal title in index.json or publish-log; striking-distance page linked: /mesa-az/pest-and-termite",
-   "impressions": 3,
+   "impressions": 8,
    "clicks": 0,
-   "position": 4.3
+   "position": 5
   },
   {
    "date": "2026-10-25",
@@ -328,9 +326,9 @@
    "money_page_linked": "/phoenix-az/pest-and-termite/spider-prevention",
    "serp_type": "informational medical-symptom explainer (queue data generated 10-18; live SERP/DataForSEO not pulled this run)",
    "gate": "topic-check pass for \"what do black widow spider bites look like\"; ranks 1-6 fail topic-check (termite posts exist) or already published; Mesa black widow post targets 'can black widow spiders kill you' (different question, 2 cities max 3); no Phoenix bite-look post in index.json or gsc-ranking-map; striking-distance page linked: /chandler-az/pest-and-termite",
-   "impressions": 62,
-   "clicks": 1,
-   "position": 11.5
+   "impressions": 154,
+   "clicks": 2,
+   "position": 10.5
   },
   {
    "date": "2026-10-26",
@@ -344,9 +342,9 @@
    "money_page_linked": "/queen-creek-az/pest-and-termite/scorpion-control",
    "serp_type": "informational definition/how-to (queue data generated 10-18; live SERP/DataForSEO not pulled this run)",
    "gate": "topic-check pass for \"are scorpions arachnids\"; ranks 1,3,8 fail topic-check, rank 2 skipped (generic how-to-get-rid-of-ants + Mesa ant posts overlap), rank 4 low volume (50), rank 5 Mesa already has 2 scorpion posts; no arachnid title in index.json or publish-log; striking-distance page linked: /mesa-az/pest-and-termite",
-   "impressions": 20,
+   "impressions": 45,
    "clicks": 0,
-   "position": 25.1
+   "position": 15.6
   },
   {
    "date": "2026-10-27",
@@ -360,9 +358,9 @@
    "money_page_linked": "/mesa-az/pest-and-termite/scorpion-control",
    "serp_type": "informational how-it-works (queue data generated 10-25; live SERP/DataForSEO not pulled this run, no Zapier)",
    "gate": "topic-check pass for \"how do scorpions breed\"; no breed/mating/reproduce title in index.json or publish-log; rank1 and rank3 fail topic-check, rank2 skipped (prior overlap with Mesa ant posts), rank4 low volume (50); striking-distance page linked: /mesa-az/pest-and-termite",
-   "impressions": 65,
-   "clicks": 0,
-   "position": 7.5
+   "impressions": 1144,
+   "clicks": 2,
+   "position": 10.5
   },
   {
    "date": "2026-10-30",
@@ -376,9 +374,9 @@
    "money_page_linked": "/tempe-az/pest-and-termite/scorpion-control",
    "serp_type": "informational health/safety question (queue data generated 10-25; live SERP/DataForSEO not pulled this run, Zapier not used)",
    "gate": "topic-check pass for 'can you die from a scorpion sting'; rank1 fails topic-check (existing termite posts), rank2 skipped (ant overlap), rank3 fails (roof rat posts), rank4 low volume (50), rank5 and rank6 already published, rank7 'how many legs do scorpions have' skipped as near-variant of the QC arachnid post, rank8 fails (pack rat post); Avondale 'what does a scorpion sting look like' is different intent (appearance) and is linked; striking-distance pages linked: /mesa-az/pest-and-termite, /chandler-az/pest-and-termite/scorpion-control, /tempe-az/pest-and-termite",
-   "impressions": 81,
-   "clicks": 0,
-   "position": 9.7
+   "impressions": 1432,
+   "clicks": 3,
+   "position": 18.1
   },
   {
    "date": "2026-10-31",
@@ -392,9 +390,9 @@
    "money_page_linked": "/scottsdale-az/pest-and-termite/ant-control",
    "serp_type": "informational how-to question (queue data generated 10-25; live SERP/DataForSEO/Zapier not pulled this run)",
    "gate": "topic-check pass for 'how to repel sugar ants' (no owning URL); ranks 1-4, 7-9 fail/skip per 10-30 gate or published; rank 10 lawn fertilizer lower volume (50). Existing Scottsdale ant post (Troon North, colony control service) and Glendale 'sugar ants keep coming back after spray' are different intents and are linked. Striking-distance pages linked: /mesa-az/pest-and-termite, /phoenix-az/pest-and-termite",
-   "impressions": 0,
+   "impressions": 11,
    "clicks": 0,
-   "position": null
+   "position": 8.2
   },
   {
    "date": "2026-11-01",
@@ -408,9 +406,9 @@
    "money_page_linked": "/scottsdale-az/weed-and-lawn-care/lawn-fertilization",
    "serp_type": "informational best-product question (queue data generated 10-25; live SERP/DataForSEO/Zapier not pulled this run)",
    "gate": "topic-check pass for 'best grass lawn fertilizer'. Queue ranks 1-9, 11 published/skipped earlier; rank 12 'signs of white ants in house' skipped (termite-signs posts in ~10 cities, white ants = termites); rank 13 wood boring bees skipped (near-variant of Chandler carpenter bee post, 50 vol); rank 14 crabgrass vs bermuda fails topic-check. Overlap note: existing Scottsdale fertilization post (McDowell Sonoran) is service-angle; this post targets product/timing question and links to it. Striking-distance pages linked: /tempe-az/weed-and-lawn-care, /phoenix-az/weed-and-lawn-care/overseeding. Information gain: season-by-season Bermuda vs winter-rye table + pre-emergent/overseed conflict",
-   "impressions": 53,
-   "clicks": 0,
-   "position": 11.5
+   "impressions": 964,
+   "clicks": 4,
+   "position": 14.5
   },
   {
    "date": "2026-11-02",
@@ -424,9 +422,9 @@
    "money_page_linked": "/tempe-az/pest-and-termite/bee-wasp-removal",
    "serp_type": "informational how-to question (queue data generated 11-01; live SERP/DataForSEO/Zapier not pulled this run)",
    "gate": "topic-check pass (no owning URL). Rank 1 termites and rank 3 roof rats owned by existing posts; rank 2 near-variant of the 2023 'how-to-get-rid-of-ants' post; rank 5 near-variant of the Queen Creek 'are scorpions arachnids / eight legs' post. Chandler 'do bumble bees sting' is a different intent and is linked. Striking-distance pages linked: /mesa-az/pest-and-termite, /phoenix-az/pest-and-termite",
-   "impressions": 12,
+   "impressions": 440,
    "clicks": 0,
-   "position": 70.8
+   "position": 39.5
   },
   {
    "date": "2026-11-03",
@@ -440,9 +438,9 @@
    "money_page_linked": "/phoenix-az/weed-and-lawn-care/pre-emergent-weed-control",
    "serp_type": "informational definition question (queue data generated 11-01; live SERP/DataForSEO/Zapier not pulled this run)",
    "gate": "topic-check pass for 'what is a pre emergent herbicide'. Queue rank 6 pack rats fails topic-check (Tucson rodent post), rank 7 white ants skipped earlier, rank 8 crabgrass vs bermuda fails earlier, rank 9 passes: no definitional pre-emergent post exists (existing pre-emergent posts are city timing/service angle; Mesa 'window most homeowners miss' is timing). Striking-distance page linked: /phoenix-az/pest-and-termite. Information gain: pre vs post vs weed-type tables plus fall/winter/late-winter action calendar including what to do if weeds are already up in early November",
-   "impressions": 4,
-   "clicks": 0,
-   "position": 9.2
+   "impressions": 157,
+   "clicks": 2,
+   "position": 19.9
   },
   {
    "date": "2026-11-04",
@@ -456,9 +454,9 @@
    "money_page_linked": "/phoenix-az/weed-and-lawn-care/weed-and-feed-program",
    "serp_type": "informational how-to question; live DataForSEO SERP pulled 2026-11-04 (Phoenix, desktop): AI Overview + extension/lawn-brand articles + People Also Ask + videos, no local pack, no service pages",
    "gate": "topic-check pass for 'lawn care when to aerate' (no owning URL; no aeration posts in index.json, no aerat queries in gsc-ranking-map). Rank 10 overseeding and rank 11 weed-and-feed fail topic-check (dozens of existing posts/pages); rank 13 owned by /phoenix-az/weed-and-lawn-care (split query). Striking-distance pages linked: /phoenix-az/pest-and-termite. Information gain: aerate-vs-pre-emergent sequencing table (aeration breaks the barrier) + Phoenix Bermuda month-by-month aeration calendar; honest note that core aeration is not a Bucksworth service",
-   "impressions": 10,
-   "clicks": 0,
-   "position": 15
+   "impressions": 566,
+   "clicks": 22,
+   "position": 10.4
   },
   {
    "date": "2026-11-06",
@@ -472,6 +470,1330 @@
    "money_page_linked": "/phoenix-az/pest-and-termite/termite-treatment",
    "serp_type": "informational question (queue data generated 11-01; live SERP/DataForSEO/Zapier not pulled this run)",
    "gate": "topic-check pass (no owning URL). Rank 1 termites and rank 3 roof rats owned by existing posts; rank 2 near-variant of 2023 ants post; rank 4 published 11-02; rank 5 pack rats and ranks 7-10 owned. Striking-distance pages linked: /phoenix-az/pest-and-termite, /mesa-az/pest-and-termite",
+   "impressions": 229,
+   "clicks": 0,
+   "position": 21.6
+  },
+  {
+   "date": "2026-11-09",
+   "slug": "can-wood-borer-bees-sting-what-mesa-homeowners-should-know-about-carpenter-bee-stings",
+   "city": "mesa-az",
+   "vertical": "pest-and-termite",
+   "sub_service": "bee-wasp-removal",
+   "target_question": "can wood borer bees sting",
+   "az_volume": 480,
+   "queue_rank": 1,
+   "money_page_linked": "/mesa-az/pest-and-termite/bee-wasp-removal",
+   "serp_type": "informational question (queue data generated 11-08; live SERP/DataForSEO/Zapier not pulled this run)",
+   "gate": "topic-check pass for 'can wood borer bees sting' (no owning URL; no gsc-ranking-map hit). Near neighbors checked: Tempe 'how to get rid of wood-boring bees' (removal intent) and Chandler 'do bumble bees sting' (bumble/carpenter/honey comparison); this post is sting-risk specific with a different outline. Ranks 2-4,6,9-12 fail topic-check; 5 near-duplicates the Queen Creek 'are scorpions arachnids' eight-legs post; 7-8 overlap Avondale sting-look post, deferred. Striking-distance pages linked: /mesa-az/pest-and-termite. Information gain: who-can-sting table (male/female carpenter, honey bee, paper wasp, bumble) + what-you-see-to-sting-risk identification table + DIY vs pro by situation",
+   "impressions": 72,
+   "clicks": 0,
+   "position": 29.3
+  },
+  {
+   "date": "2026-11-10",
+   "slug": "how-can-you-get-rid-of-termites-what-avondale-homeowners-should-know-about-treating-subterranean-termites",
+   "city": "avondale-az",
+   "vertical": "pest-and-termite",
+   "sub_service": "termite-treatment",
+   "target_question": "how can you get rid of termites",
+   "az_volume": 480,
+   "queue_rank": 2,
+   "money_page_linked": "/avondale-az/pest-and-termite/termite-treatment",
+   "serp_type": "informational how-to (live DataForSEO SERP pulled 2026-11-11, Phoenix mobile: AI Overview + national how-to guides EPA, Home Depot, Orkin, UK Entomology). Goodyear termite guide's query 'termite treatment goodyear az' returns local-provider/commercial results with zero URL overlap, so intents are distinct (verified 2026-11-11).",
+   "gate": "topic-check flags generic termite city posts only; no existing URL targets this question. Queue #1 already published 11-09.",
+   "impressions": 7,
+   "clicks": 0,
+   "position": 26
+  },
+  {
+   "date": "2026-11-11",
+   "slug": "crabgrass-vs-bermuda-grass-how-maricopa-homeowners-can-tell-them-apart-and-treat-each-one",
+   "city": "maricopa-az",
+   "vertical": "weed-and-lawn-care",
+   "sub_service": "bermuda-grass-control",
+   "target_question": "crabgrass vs bermuda grass",
+   "az_volume": 40,
+   "queue_rank": 9,
+   "money_page_linked": "/maricopa-az/weed-and-lawn-care/bermuda-grass-control",
+   "serp_type": "identification / comparison (live DataForSEO SERP 2026-11-11, Phoenix mobile: AI Overview, images, PAA, video; ID guides from greengroupcompanies, UC IPM, lawn forums). getyourbucksworth.com not in top 20.",
+   "gate": "topic-check pass except core-word 'bermuda grass' match to the Phoenix when-to-seed post (different question: seeding timing, now linked). No title/target with 'crabgrass' in index or publish-log. Ranks 3 (2023 ants post owns it), 4/6 (owned per 11-06 gate), 5 (near-variant of QC 'are scorpions arachnids' eight-legs post), 7 (live SERP = sting first-aid, already served by Avondale + Tempe sting posts), 8 (H3 already in both sting posts) skipped. Striking-distance pages linked: /maricopa-az/pest-and-termite (pos 20.2), /san-tan-valley-az (pos 17.0).",
+   "impressions": 0,
+   "clicks": 0,
+   "position": null
+  },
+  {
+   "date": "2026-11-12",
+   "slug": "water-bugs-vs-cockroaches-how-gilbert-homeowners-can-tell-them-apart-and-what-to-do",
+   "city": "gilbert-az",
+   "vertical": "pest-and-termite",
+   "sub_service": "roach-elimination",
+   "target_question": "water bugs vs cockroaches",
+   "az_volume": 260,
+   "queue_rank": null,
+   "source": "seo-data/question-keywords.json (roach-elimination, AZ 260, US cluster incl. 'cockroaches vs water bugs'); blog-queue.json ranks 1-12 exhausted or failed the gate",
+   "money_page_linked": "/gilbert-az/pest-and-termite/roach-elimination",
+   "serp_type": "identification / comparison (live DataForSEO SERP 2026-11-12, Phoenix mobile: AI Overview, images, PAA, video, short videos; national pest-company guides westernexterminator, orkin, prevention.com, prestox, reddit). getyourbucksworth.com not in top 20.",
+   "gate": "topic-check pass (exit 0). Zero titles/target_questions/GSC queries containing 'water bug'; no blog body mentions it twice. Queue: #1/#2/#9 published, #3-#8 failed 11-11 gate, #10 Mesa overseeding owned by /blog/the-mesa-homeowners-guide-to-overseeding-perfect-timing-for-superstition-springs, #11/#12 owned by city weed-and-feed pages (11-07 gate). Gilbert chosen: East Valley, 1 prior Gilbert roach post (Morrison Ranch, general elimination, linked). Striking-distance pages linked: /mesa-az/pest-and-termite (pos 8.4), /chandler-az/pest-and-termite (pos 23.6).",
+   "impressions": 0,
+   "clicks": 0,
+   "position": null
+  },
+  {
+   "date": "2026-11-13",
+   "slug": "is-weed-killer-safe-for-pets-what-queen-creek-homeowners-should-know-before-spraying",
+   "city": "queen-creek-az",
+   "vertical": "weed-and-lawn-care",
+   "sub_service": "post-emergent-weed-treatment",
+   "target_question": "weed killer safe for pets",
+   "az_volume": 720,
+   "queue_rank": null,
+   "source": "seo-data/question-keywords.json (post-emergent-weed-treatment, AZ 720; cluster 'weed killer that is safe for pets/animals', 'pet safe weed killer'); blog-queue.json #1-12 exhausted or owned (see 11-11/11-12 gates)",
+   "money_page_linked": "/queen-creek-az/weed-and-lawn-care/post-emergent-weed-treatment",
+   "serp_type": "informational + product mix (live DataForSEO SERP 2026-11-13, Phoenix mobile: AI Overview, PAA, popular products, perspectives; guides from bhg, lanaturo, plantwise, lawnphix, reddit/forums, retailer product pages). getyourbucksworth.com not in top 20. Blog matches the dominant guide intent.",
+   "gate": "topic-check exit 0. No title/target_question/GSC query with 'pet safe'/'safe for pets'. Closest: /blog/best-weed-killer-for-mesa-yards-... (target 'best weed killer', one H2 on spraying around pets) - different SERP, now linked from this post as the product guide. Rejected: german vs american cockroaches (topic-check exit 1, Mesa german roach post), termites vs ants (Phoenix white-ants post), how to eradicate bermuda grass (owned), where black widows live (Mesa black widow post). Striking-distance pages linked: /queen-creek-az/weed-and-lawn-care/weed-and-feed-program (pos 15.9), /san-tan-valley-az (pos 17.0).",
+   "information_gain": "EPA label rules ban 'safe/non-toxic' claims, so 'pet safe' is marketing; local dog hazards are the weeds themselves (foxtail barley awns, puncturevine burrs) and pre-emergent cuts spray days for pet owners.",
+   "impressions": 212,
+   "clicks": 0,
+   "position": 10.8
+  },
+  {
+   "date": "2026-11-14",
+   "slug": "diy-weed-killer-recipes-what-apache-junction-homeowners-should-know-before-mixing-vinegar-and-salt",
+   "city": "apache-junction-az",
+   "vertical": "weed-and-lawn-care",
+   "sub_service": "post-emergent-weed-treatment",
+   "target_question": "diy weed killer recipe",
+   "az_volume": 320,
+   "queue_rank": null,
+   "source": "seo-data/question-keywords.json (post-emergent-weed-treatment, AZ 320, US 9,900); blog-queue.json #1-12 exhausted/owned since 11-12",
+   "money_page_linked": "/apache-junction-az/weed-and-lawn-care/post-emergent-weed-treatment",
+   "serp_type": "informational how-to/recipe (live DataForSEO SERP 2026-11-14, Phoenix mobile/iOS: AI Overview, video, PAA, short videos, perspectives; recipe blogs prettyhandygirl, tipnut, hgtv, realsimple, marthastewart, thespruce + Colorado State Pueblo Extension + YouTube). getyourbucksworth.com not in top 20. Blog matches the dominant intent.",
+   "gate": "topic-check exit 0 for 'diy weed killer recipe'. No title/target_question/GSC query with diy/homemade/vinegar/recipe + weed. No post body with 4+ vinegar/homemade mentions besides the QC pets post (one vinegar FAQ, different question) and the Mesa best-weed-killer post (product choice). Rejected today (owned): do cockroaches bite (QC), can cockroaches fly (Maricopa), what do scorpions eat (Mesa), how long do mosquitoes live (Chandler), plants that repel mosquitoes (Tempe 'plants that prevent mosquitoes' - topic-check missed it), how to remove a wasp nest (Tempe), black widow (Mesa), how do scorpions mate (publish-log 'how do scorpions breed'), do termites fly (near-variant of Phoenix white-ants post), sugar ants (Scottsdale).",
+   "striking_distance_linked": [
+    "/apache-junction-az/weed-and-lawn-care (pos 12.8)",
+    "/mesa-az/weed-and-lawn-care (pos 16.0)"
+   ],
+   "information_gain": "Contact-only mechanism explained per ingredient (Epsom salt is a nutrient, soap only a surfactant); salt lingers in low-rainfall caliche soils; weed-by-weed table of how a vinegar recipe does on Apache Junction winter and monsoon weeds; cites University of Illinois Extension.",
+   "impressions": 443,
+   "clicks": 2,
+   "position": 10.8
+  },
+  {
+   "date": "2026-11-15",
+   "slug": "does-borax-and-sugar-kill-ants-what-san-tan-valley-homeowners-should-know-before-mixing-a-homemade-ant-bait",
+   "city": "san-tan-valley-az",
+   "vertical": "pest-and-termite",
+   "sub_service": "ant-control",
+   "target_question": "kill ants with borax and sugar",
+   "az_volume": 110,
+   "queue_rank": null,
+   "source": "seo-data/question-keywords.json (ant-control: 'kill ants with borax and sugar' AZ 110; related 'home remedy for ants in the house' AZ 140). blog-queue.json exhausted/owned since 11-12; higher-volume question keywords all owned (see gate)",
+   "money_page_linked": "/san-tan-valley-az/pest-and-termite/ant-control",
+   "serp_type": "informational how-to/recipe (live DataForSEO SERP 2026-11-15, Phoenix mobile/iOS: AI Overview, video, PAA, perspectives, images; Facebook recipe posts, On Demand Pest Control blog, selfsufficientprojects, Reddit, Pinterest, pestzero, theantvault). getyourbucksworth.com not in top 20. Blog matches the dominant intent.",
+   "gate": "topic-check exit 0 for 'kill ants with borax and sugar' and 'home remedy for ants in the house'. No post body mentions borax 2+ times; no title/target_question with borax/home remedy + ants. Closest: Scottsdale 'how to repel sugar ants' (repelling + clean-up, one home-remedy H2 about repellents) and Glendale 'sugar ants keep coming back after spray' - both linked, different primary question. Rejected today (owned / topic-check fail or synonym): how to check for bed bugs (Phoenix get-rid-of + Mesa inspection posts), signs of termites (city posts), what does a scorpion sting look like (Avondale), will a black widow kill you (Mesa), can scorpions kill you (Tempe 'can you die from a scorpion sting' - topic-check missed it), how many legs do scorpions have (QC arachnids post - missed by topic-check), carpenter bees sting (Chandler + Mesa), fire ants (city posts), pack rats / roof rats (existing posts), termite cost (price topic, banned).",
+   "striking_distance_linked": [
+    "/san-tan-valley-az (pos 17.0)",
+    "/florence-az/pest-and-termite (pos 9.2, 167,794 impressions)",
+    "/san-tan-valley-az/pest-and-termite/scorpion-control (pos 21.6)"
+   ],
+   "information_gain": "Explains why a homemade bait must be slow (UC IPM) and the 4 failure modes (too strong, dries out in desert air, colony switched to protein, multi-queen colonies); species table for STV ants with foods from UC IPM and whether a sugar bait helps; borax safety facts from NPIC (eye/skin, infants, pets within 2 hours) + Poison Control number; STV-specific causes (graded desert lots, irrigation, monsoon, slider/expansion-joint entries).",
+   "impressions": 1987,
+   "clicks": 3,
+   "position": 15.9
+  },
+  {
+   "date": "2026-11-16",
+   "slug": "what-do-cockroaches-look-like-a-chandler-homeowners-guide-to-identifying-arizona-roaches",
+   "city": "chandler-az",
+   "vertical": "pest-and-termite",
+   "sub_service": "roach-elimination",
+   "target_question": "what do cockroaches look like",
+   "az_volume": 170,
+   "queue_rank": null,
+   "source": "seo-data/question-keywords.json (roach-elimination: 'what do cockroaches look like' AZ 170). blog-queue.json exhausted/owned since 11-12 (re-checked 11-16: #1/#2/#9 published, #3-#8 rejected 11-11, #10-#12 owned).",
+   "money_page_linked": "/chandler-az/pest-and-termite/roach-elimination",
+   "serp_type": "informational identification guide (live DataForSEO SERP 2026-11-16, Phoenix mobile/iOS: AI Overview, images, PAA, perspectives; whatsthatbug identification guide, Shutterstock species images, a roach-types guide, a pest-company American-cockroach ID page). Blog post matches.",
+   "gate": "topic-check 'what do cockroaches look like' only matched the Mesa termite-ID post on the generic words 'look like' (different insect). No title/target_question/GSC query asks what roaches look like or how to identify them. Closest: Gilbert water-bugs-vs-cockroaches (comparison; linked) and Anthem german-vs-sewer roaches (two-species comparison). Rejected today (owned): bed bug vs mosquito bites (QC), do bumble bees sting (Chandler), mice in the house (Mesa), black widow bites (Phoenix), what is a pre emergent herbicide (Phoenix), spiders in house (existing why-so-many-spiders post), carpenter ant signs (white-ants post, and weak desert fit).",
+   "striking_distance_linked": [
+    "/chandler-az/pest-and-termite (pos 23.6)",
+    "/mesa-az/pest-and-termite (pos 8.4)"
+   ],
+   "information_gain": "Five-species East Valley ID table (size, markings, where found), nymph and egg-case identification, desert look-alikes (darkling/ground beetles, crickets, fig beetles, true water bugs), sighting-pattern diagnosis by Chandler ZIP; cites UC IPM cockroach pest note.",
+   "impressions": 115,
+   "clicks": 0,
+   "position": 11.0
+  },
+  {
+   "date": "2026-11-17",
+   "slug": "do-termites-fly-what-apache-junction-homeowners-should-know-about-termite-swarmers",
+   "city": "apache-junction-az",
+   "vertical": "pest-and-termite",
+   "sub_service": "termite-treatment",
+   "target_question": "do termites fly",
+   "az_volume": 320,
+   "queue_rank": null,
+   "source": "seo-data/question-keywords.json (termite-treatment: 'do termites fly' / 'termites can fly' AZ 320). blog-queue.json still exhausted (generated 2026-11-08).",
+   "money_page_linked": "/apache-junction-az/pest-and-termite/termite-treatment",
+   "serp_type": "informational explainer (live DataForSEO SERP 2026-11-17, Phoenix mobile/android: AI Overview, PAA, images, short videos; pest-company 'flying termites/swarmers' explainers, Reddit). Blog post matches.",
+   "gate": "topic-check exit 0 (no URL owns 'do termites fly'). No GSC query in gsc-ranking-map/cannibalization contains termite + fly/swarm/wing. Closest: Phoenix white-ants post (target 'signs of white ants in house', identification) - linked, ant-vs-termite section kept short and points to it; June template 'termite swarming season in Florence/Maricopa/Sahuarita/Peoria' posts are city-specific season posts, different city (AJ), linked none. Rejected today: bermuda grass when to seed (owned by when-to-seed-bermuda post), roof rats / pack rats (owned by rodent posts), termites vs flying ants (white-ants post), scorpion sting duration (Avondale/Tempe sting posts), ants in house (2023 how-to-get-rid-of-ants).",
+   "striking_distance_linked": [
+    "/apache-junction-az/pest-and-termite (pos 20.0)",
+    "/florence-az/pest-and-termite (pos 9.2)"
+   ],
+   "information_gain": "Caste explanation (only alates fly), AZ species swarm-season table (Heterotermes monsoon dusk swarms, Reticulitermes spring daytime, Gnathamitermes, drywood), indoor vs outdoor swarm diagnosis, first-hour checklist, AJ-specific risk factors (Superstition desert edge, monsoon runoff, manufactured + site-built housing mix); cites UC IPM termite pest note and UA Extension.",
+   "impressions": 886,
+   "clicks": 1,
+   "position": 21.2
+  },
+  {
+   "date": "2026-11-18",
+   "slug": "how-to-get-rid-of-crickets-what-florence-homeowners-should-know-before-they-draw-in-scorpions",
+   "city": "florence-az",
+   "vertical": "pest-and-termite",
+   "sub_service": "general-pest-control (crickets; supports scorpion-control)",
+   "target_question": "how to get rid of crickets",
+   "az_volume": 880,
+   "queue_rank": null,
+   "source": "Live DataForSEO Google Ads search volume, location Arizona, pulled 2026-11-18 (50 candidate questions, $0.09): 'how to get rid of crickets' AZ 880/mo avg (Jun 1,900, Dec 170); 'how to get rid of crickets in house' 480. blog-queue.json exhausted since 11-12 and question-keywords.json has no uncovered pest/weed question >=40 AZ that passes the gate.",
+   "money_page_linked": "/florence-az/pest-and-termite",
+   "serp_type": "informational how-to (live DataForSEO SERP 2026-11-18, Phoenix mobile/android: AI Overview, video, PAA, forums; pest-company how-to articles incl. a Phoenix pest company 'keep crickets out' guide). Blog post matches.",
+   "gate": "topic-check exit 0 (core word 'cricket', no owner). 0 blog titles/slugs contain 'cricket'; no GSC query in gsc-ranking-map contains 'cricket'; no publish-log target_question about crickets. Rejected today: how to check for bed bugs (Mesa 'what do bed bugs look like on a bed ... inspection guide' owns inspection intent), do scorpions hibernate (legacy /blog/safe-scorpion-prevention-during-winter-nights already answers it; improve that URL instead), what eats scorpions (topic-check exit 1 vs Mesa scorpion-diet post), scorpion sting first aid (Avondale + Tempe sting posts have 'what to do' sections), how to exterminate cockroaches (near-variant of 'kill german cockroaches'), black widow deadly (Mesa post).",
+   "striking_distance_linked": [
+    "/florence-az/pest-and-termite (pos 9.2, 168K imp)",
+    "/san-tan-valley-az/pest-and-termite"
+   ],
+   "information_gain": "Cricket -> bark scorpion food-chain angle with Florence-specific causes (field edges drying, Gila River corridor, new-build coach lights in Anthem at Merrill Ranch / Magic Ranch); real Arizona month-by-month search-demand table from DataForSEO; honest DIY-remedy table; cites UC IPM crickets page.",
+   "impressions": 268,
+   "clicks": 1,
+   "position": 9.0
+  },
+  {
+   "date": "2026-11-19",
+   "slug": "what-are-harvester-ants-what-queen-creek-homeowners-should-know-about-bare-dirt-circles-and-painful-stings",
+   "city": "queen-creek-az",
+   "vertical": "pest-and-termite",
+   "sub_service": "ant-control",
+   "target_question": "what are harvester ants (harvester ants)",
+   "az_volume": 880,
+   "queue_rank": null,
+   "source": "Live DataForSEO Google Ads search volume, location Arizona, pulled 2026-11-19 (50 candidate pest/weed keywords, $0.09): 'harvester ants' AZ 880/mo avg (Apr 1,600; Jun/Sep 1,300; Dec/Jan 260), CPC $2.77. blog-queue.json and question-keywords.json exhausted.",
+   "money_page_linked": "/queen-creek-az/pest-and-termite/ant-control",
+   "serp_type": "informational (live DataForSEO SERP 2026-11-19, Phoenix mobile/android: AI Overview, knowledge graph, short videos, PAA, forums, perspectives; pest-company ID/control articles + a Maricopa harvester ant explainer). Blog post matches.",
+   "gate": "topic-check exit 0 (core words harvester+ant, no owner). 0 blog titles/slugs contain 'harvester'; no GSC query in gsc-ranking-map contains 'harvester'; no publish-log target_question about harvester ants. Body mentions in 34 legacy posts, only one H2 ('Harvester Ants' inside an Avondale ant-control post, not its target). Rejected today: 'brown recluse arizona' (AZ 1,600, topic-check 0, but ~20 templated spider posts carry the H3 'How do I know if I have brown recluse spiders in my <city> home?' plus a Glendale H2 - city-swap duplicates of the same question; consolidate those first), 'termite mud tubes' (AZ 320, overlaps the 'signs of termites in <city>' series + Mesa termite ID H3 'What do termite mud tubes look like?').",
+   "striking_distance_linked": [
+    "/mesa-az/pest-and-termite (pos 8.4, 255K imp)",
+    "/apache-junction-az/pest-and-termite (pos 20.0)",
+    "/san-tan-valley-az/pest-and-termite"
+   ],
+   "information_gain": "UA Cooperative Extension BYG #16 facts (size, cleared disc, 3-ft nests, barbed stingers, horned lizards up to 90% of diet, treat only nests near people/pets, hydramethylnon baits); harvester vs fire vs sugar vs carpenter ant ID table; real AZ month-by-month search-demand table; Queen Creek desert-edge/acreage/new-build nest locations; why sugar/borax baits and sprays fail on seed-eating ants.",
+   "impressions": 26,
+   "clicks": 0,
+   "position": 6.7
+  },
+  {
+   "date": "2026-11-20",
+   "slug": "what-are-kissing-bugs-what-gold-canyon-homeowners-should-know-about-conenose-bugs-bites-and-pack-rat-nests",
+   "city": "gold-canyon-az",
+   "vertical": "pest-and-termite",
+   "sub_service": "rodent-exclusion",
+   "target_question": "what are kissing bugs (kissing bug / kissing bugs arizona)",
+   "az_volume": 4400,
+   "queue_rank": null,
+   "source": "Live DataForSEO Google Ads search volume, location Arizona, pulled 2026-11-20 (40 candidate pest/weed keywords, $0.09): 'kissing bug' AZ 4,400/mo avg (May 8,100; Jun 6,600; Jan 2,400), 'kissing bugs arizona' 1,000, 'kissing bug bite' 1,000. blog-queue.json and question-keywords.json exhausted.",
+   "money_page_linked": "/gold-canyon-az/pest-and-termite",
+   "serp_type": "informational (live DataForSEO SERP 2026-11-20, 'kissing bugs arizona', Phoenix mobile/android: AI Overview, PAA, images, forums; news (AP, Fox), Facebook/Reddit ID threads, one pest-company conenose explainer). Blog post matches.",
+   "gate": "topic-check 'kissing bugs' exit 0 (no owner). 0 blog titles/slugs contain kissing/conenose; 0 GSC queries in gsc-ranking-map contain 'kissing' or 'conenose'; no publish-log target_question. Body mentions only in 13 templated July rodent posts ('their nests attract kissing bugs and rattlesnakes'), none as a heading or target. Also considered: 'sun spiders' 9,900 (low service fit), 'earwigs' 4,400 (9 GSC queries already map to existing pages - check owner first), 'tarantula hawk' 8,100 (low service fit), 'palo verde beetle' 8,100 (seasonal, low service fit).",
+   "striking_distance_linked": [
+    "/apache-junction-az/pest-and-termite (pos 20.0)",
+    "/mesa-az/pest-and-termite (pos 8.4, 255K imp)"
+   ],
+   "information_gain": "UA Cooperative Extension AZ1992 (Sep 2025) facts: 7 AZ species, T. rubida in Phoenix/Tucson foothills, May-July dispersal, allergy as main risk, >40% Tucson bugs carry T. cruzi yet 28 US autochthonous cases 1955-2015, remove nests within 350 ft; look-alike ID table; real AZ month-by-month search-demand table; Gold Canyon pack rat/cholla/Superstition Wilderness angle; DIY vs pro table; hantavirus caution on nest removal.",
+   "impressions": 36,
+   "clicks": 1,
+   "position": 13.6
+  },
+  {
+   "date": "2026-11-21",
+   "slug": "what-are-earwigs-what-mesa-homeowners-should-know-about-pincher-bugs-in-bathrooms-patios-and-planters",
+   "city": "mesa-az",
+   "vertical": "pest-and-termite",
+   "sub_service": "general pest (occasional invaders)",
+   "target_question": "what are earwigs (earwigs / earwigs arizona)",
+   "az_volume": 4400,
+   "queue_rank": null,
+   "source": "Live DataForSEO Google Ads search volume, location Arizona, pulled 2026-11-21 (40 candidate pest/weed keywords, $0.09): 'earwigs' AZ 4,400/mo avg (Jun 8,100; Jul-Aug 6,600; Dec-Feb 2,400), 'earwigs arizona' 320, 'how to get rid of earwigs' 110. blog-queue.json and question-keywords.json exhausted.",
+   "money_page_linked": "/mesa-az/pest-and-termite",
+   "serp_type": "informational (live DataForSEO SERP 2026-11-21, 'earwigs', Phoenix desktop: AI Overview, knowledge graph, PAA, videos, images; Wikipedia, UC IPM, UMN/PSU/Ohio extension, WebMD, PestWorld, pest-company explainers, Orkin how-to). Blog post matches.",
+   "gate": "topic-check 'earwigs' and 'how to get rid of earwigs' exit 0. 0 blog titles/slugs contain earwig; no publish-log target_question. gsc-ranking-map: 11 commercial queries ('earwig extermination phoenix az', 'arizona earwig family pest service' etc., pos 16-57) map to /phoenix-az/pest-and-termite - different (transactional) intent; the post links that hub with 'Phoenix pest control' so it supports rather than competes. Rejected: silverfish (AZ 8,100; topic-check exit 1, legacy /silverfish-pest-control owns it - improve/redirect that URL), tumbleweeds and wolf spider arizona (topic-check exit 1), tarantula hawk / palo verde beetle (low service fit).",
+   "striking_distance_linked": [
+    "/mesa-az/pest-and-termite (pos 8.4, 255K imp)",
+    "/phoenix-az/pest-and-termite (pos 15.4, 804K imp; owns earwig extermination queries)",
+    "/gilbert-az/pest-and-termite"
+   ],
+   "information_gain": "UC IPM Pest Note 74102 facts (European earwig introduced early 1900s, 3/4 inch, male vs female cerci, not dangerous, enter homes when outdoors too dry/hot/cold, no indoor spraying, yellow/sodium bulbs, newspaper/cardboard traps, spinosad baits weak when other food present); real AZ month-by-month search-demand table showing June peak; earwig vs silverfish/cricket/roach/pill bug ID table; DIY vs pro table; Mesa angle (Downtown Mesa/Dobson Ranch irrigated yards vs Eastmark/Las Sendas gravel, AC condensate, potted plants); scorpion food-chain link.",
+   "impressions": 138,
+   "clicks": 0,
+   "position": 25.2
+  },
+  {
+   "date": "2026-11-22",
+   "slug": "what-are-goatheads-what-san-tan-valley-homeowners-should-know-about-puncture-vine-burrs-in-gravel-yards",
+   "city": "san-tan-valley-az",
+   "vertical": "weed-and-lawn-care",
+   "sub_service": "pre-emergent-weed-control / post-emergent-weed-treatment (puncturevine)",
+   "target_question": "what are goatheads (goatheads / goat heads / puncture vine)",
+   "az_volume": 720,
+   "queue_rank": null,
+   "source": "Live DataForSEO Google Ads search volume, location Arizona, pulled 2026-11-22 (15 keywords, $0.09): 'goatheads' / 'goathead' / 'puncture vine' / 'puncturevine' AZ 720/mo avg (Mar 880, Jun 480); 'goat heads' 1,000 (Mar 1,300); 'goathead weed' 320; 'how to get rid of goatheads' 10. blog-queue.json and question-keywords.json exhausted (dated 11-08).",
+   "money_page_linked": "/san-tan-valley-az/weed-and-lawn-care",
+   "serp_type": "mixed/informational (live DataForSEO SERP 2026-11-22, 'goat heads', Phoenix mobile: images, AI Overview, PAA, popular products, short videos, video; dictionary, stock images, forum and explainer results). Weed meaning is informational; blog post matches.",
+   "gate": "topic-check 'puncture vine', 'puncturevine', 'goatheads', 'goathead weed', 'how to get rid of goatheads' all exit 0. 0 blog titles/slugs contain goathead/puncture/tribulus; no publish-log target_question. gsc-ranking-map: 1 query 'goathead and tumbleweed removal marana' (29 imp) maps to /marana-az/weed-and-lawn-care - commercial, different city; no conflict.",
+   "striking_distance_linked": [
+    "/apache-junction-az/weed-and-lawn-care (pos 12.8, 396 imp)",
+    "/queen-creek-az/weed-and-lawn-care (QC weed & feed sub page pos 15.9, 721 imp)"
+   ],
+   "information_gain": "UC IPM Pest Notes: Puncturevine (Pub 74128) facts (summer annual, 2-5 ft mats, 4-8 leaflet pairs, 1/2-inch yellow 5-petal flowers, 5 burr sections up to 5 seeds each, 200-5,000 seeds/plant, flowers ~3 weeks after germination, seed viable up to 5 years, frost-killed, carpet-pat burr pickup, mowing/deep tilling ineffective, pre-emergent partial control late winter-midspring); real AZ month-by-month demand table; goathead vs spurge/sandbur/Bermuda ID table; San Tan Valley angle (DG yards, open desert edges at Johnson Ranch/Bella Via/Ironwood Drive, drip leaks, trailhead burrs).",
+   "impressions": 52,
+   "clicks": 0,
+   "position": 9.8
+  },
+  {
+   "date": "2026-11-23",
+   "slug": "what-is-a-camel-spider-what-casa-grande-homeowners-should-know-about-sun-spiders",
+   "city": "casa-grande-az",
+   "vertical": "pest-and-termite",
+   "sub_service": "spider-prevention",
+   "target_question": "what is a camel spider (camel spider / sun spider / solpugid)",
+   "az_volume": 9900,
+   "queue_rank": null,
+   "source": "Live DataForSEO Google Ads search volume, location Arizona, pulled 2026-11-23 (35 keywords, $0.09): 'camel spider' AZ 9,900/mo avg (Apr + Sep 14,800, Dec-Feb 4,400); 'sun spider' 2,900. Higher-volume 'pack rats' (2,900, CPC $10.60), 'roof rats', 'carpenter ants', 'subterranean termites' and 'centipede arizona' failed topic-check (existing URLs own them). blog-queue.json and question-keywords.json exhausted (dated 11-08).",
+   "money_page_linked": "/casa-grande-az/pest-and-termite",
+   "serp_type": "informational (live DataForSEO SERP 2026-11-23, 'camel spider', Phoenix mobile: knowledge graph, AI Overview, PAA, carousel, short videos, video, images; explainer/fact/forum results, no service pages). Blog post matches.",
+   "gate": "topic-check 'camel spider', 'sun spider' exit 0 (no owner). 0 blog titles/slugs contain camel spider/sun spider/solifug/solpugid/tarantula; 63 older templated spider posts mention camel spiders in passing body text only (0 H2/H3, 0 titles). No publish-log target_question. gsc-ranking-map: 0 camel/sun spider queries. cannibalization.json: no camel spider query.",
+   "striking_distance_linked": [
+    "/florence-az/pest-and-termite (pos 9.2, 168K imp)",
+    "/maricopa-az/pest-and-termite (pos 20.2, 2.8K imp)"
+   ],
+   "information_gain": "University of Arizona Cooperative Extension Backyard Gardener #8 'Solpugids or Sun Spiders' (Schalau, 2022) facts: 15-45 mm in western U.S., tan to brown, pedipalps with sticky tips, two pairs of vertical chelicerae, no venom, no stinger, mostly nocturnal, >50 SW U.S. / >120 N. American species, indoors = following prey or lost, firewood hitchhikers, pesticides not recommended, exclusion list; myth vs fact table; real AZ month-by-month demand table; camel spider vs bark scorpion vs wolf spider ID table; Casa Grande angle (85122/85194, Villago, Mission Royale, desert + farm edge). Honest service angle: we don't treat sun spiders, we treat the crickets/roaches/scorpions feeding them.",
+   "impressions": 588,
+   "clicks": 0,
+   "position": 10.1
+  },
+  {
+   "date": "2026-11-24",
+   "slug": "what-is-a-stink-bug-what-maricopa-homeowners-should-know-about-bagrada-bugs-and-garden-stink-bugs",
+   "city": "maricopa-az",
+   "vertical": "pest-and-termite",
+   "sub_service": "general pest (occasional invaders); supports weed-and-lawn-care pre/post-emergent (mustard-family weed hosts)",
+   "target_question": "what is a stink bug (stink bug / stink bugs)",
+   "az_volume": 2400,
+   "queue_rank": null,
+   "source": "Live DataForSEO Google Ads search volume, location Arizona, pulled 2026-11-24 (40 keywords, $0.09): 'stink bug' AZ 2,400/mo avg (Apr + Oct 2026 3,600; Dec-Feb 1,600-1,900). Higher-volume candidates failed topic-check: 'bed bug bites' 18,100 (Queen Creek bites post owns it), 'wolf spider' 12,100 and 'black widow spider' 5,400 (existing widow/wolf posts), 'silverfish' 8,100 (/silverfish-pest-control legacy page), 'german cockroach' 2,400 (Mesa post). 'brown recluse arizona' 1,600 passes topic-check but ~20 templated spider posts carry a brown-recluse H3 (rejected 11-19 for the same reason). 'flea bites' 2,900 skipped: fleas are not listed in knowledge/services-truth.json. blog-queue.json and question-keywords.json exhausted (dated 11-08).",
+   "money_page_linked": "/maricopa-az/pest-and-termite",
+   "serp_type": "informational (live DataForSEO SERP 2026-11-24, 'stink bug', Phoenix mobile: knowledge graph, AI Overview, PAA, short videos, video, perspectives; organic = pest-company and bug-ID explainers, mostly about the brown marmorated stink bug). Blog post matches.",
+   "gate": "topic-check 'stink bug' and 'stink bugs' exit 0 (no owner). 0 blog titles/slugs contain stink/bagrada; no publish-log target_question; gsc-ranking-map: 0 stink-bug queries; cannibalization.json: none.",
+   "striking_distance_linked": [
+    "/maricopa-az/pest-and-termite (pos 20.2, 2.8K imp)",
+    "/florence-az/pest-and-termite (pos 9.2, 168K imp)"
+   ],
+   "information_gain": "University of Arizona Cooperative Extension AZ1588 'Bagrada Bug: A New Pest for Arizona Gardeners' (Dec 2012): first CA June 2008, Yuma Sept 2009, confirmed La Paz/Maricopa/Pima/Pinal counties; 5-7 mm black with orange and white; eggs mostly in soil; 100 eggs in 2-3 weeks; fall (Sep-Oct) and spring (May-Jun) peaks; brassica hosts + alyssum; 'blind head'; non-chemical home-garden steps; soapy water short-term only. UC IPM stink bug page: shield shape, species size/color table, overwinter in leaf litter, fly in from weedy areas, remove weeds early spring, insecticides generally not recommended, beneficial predatory stink bugs. Real AZ month-by-month demand table; stink bug vs kissing bug ID list; Maricopa angle (85138/85139, Rancho El Dorado, Tortosa, Province, Alterra, UA Maricopa Agricultural Center, Ak-Chin). Honest service angle: we don't spray vegetable gardens; perimeter pest control keeps occasional invaders out and weed control removes mustard-family weed hosts.",
+   "impressions": 193,
+   "clicks": 1,
+   "position": 8.6
+  },
+  {
+   "date": "2026-11-25",
+   "slug": "what-is-a-tarantula-hawk-what-apache-junction-homeowners-should-know-about-the-orange-winged-wasp",
+   "city": "apache-junction-az",
+   "vertical": "pest-and-termite",
+   "sub_service": "bee-wasp-removal",
+   "target_question": "what is a tarantula hawk (tarantula hawk / tarantula hawk sting)",
+   "az_volume": 8100,
+   "queue_rank": null,
+   "source": "Live DataForSEO Google Ads search volume, location Arizona, pulled 2026-11-25 (60 keywords in 2 pulls, $0.18): 'tarantula hawk' AZ 8,100/mo avg (Apr-Jun 2026 18,100; Dec-Jan 2,900), CPC $2.83; 'tarantula hawk sting' 320. Other candidates: 'palo verde beetle' 8,100 and 'cicada' 8,100 (no service fit), 'tarantula' 6,600 (spider-ID intent, ~63 spider posts nearby), 'dandelion' 5,400 (generic; 'how to get rid of dandelions' 10/mo AZ), 'june bug' 2,900, 'assassin bug' 1,900 (overlaps the Gold Canyon kissing-bug post), 'purslane' 1,600 (edible-plant intent), 'velvet ant' 1,300. Earlier runs passed on tarantula hawk for low service fit; chosen today because it is a wasp (bee & wasp removal sub-service) and the queue is exhausted. blog-queue.json and question-keywords.json exhausted (dated 11-08).",
+   "money_page_linked": "/apache-junction-az/pest-and-termite/bee-wasp-removal",
+   "serp_type": "informational (live DataForSEO SERP 2026-11-25, 'tarantula hawk', Phoenix mobile: knowledge graph, AI Overview, short videos, carousel, PAA, video, discussions/forums, perspectives; organic includes a pest-control company's sting explainer). Blog post matches.",
+   "gate": "topic-check 'tarantula hawk' and 'tarantula hawk sting' exit 0 (no owner). 0 blog titles/slugs contain 'tarantula'; no publish-log target_question (only mentioned as a rejected candidate on 11-20/11-21); gsc-ranking-map and cannibalization.json: 0 tarantula queries.",
+   "striking_distance_linked": [
+    "/apache-junction-az/pest-and-termite/bee-wasp-removal (pos 15.3, 543 imp)",
+    "/san-tan-valley-az/pest-and-termite/bee-wasp-removal (pos 19.1, 393 imp)",
+    "/mesa-az/pest-and-termite (pos 8.4, 255K imp)"
+   ],
+   "information_gain": "Pepsis/Hemipepsis spider wasps (Pompilidae), 18 Pepsis + 3 Hemipepsis US species mostly in Southwest deserts; up to 2.5 in; adults nectar-feed on milkweed, western soapberry, mesquite; female life cycle (paralyze, drag to burrow, single egg, larva feeds on live spider); males hill-top on tall plants; docile; Schmidt pain scale near top (second to bullet ant), pain ~5 min, redness up to a week, not dangerous unless allergic. Real AZ month-by-month demand table; stinging-insect comparison table (tarantula hawk, velvet ant, paper wasp, yellowjacket, honey bee). Apache Junction angle: 85119/85120/85118, Superstition Foothills, Apache Trail, Lost Dutchman State Park, Goldfield Ghost Town, W Houston Ave office. Honest service angle: single tarantula hawks need no treatment; we remove nesting paper wasps, yellowjackets and bees.",
+   "impressions": 178,
+   "clicks": 2,
+   "position": 15.4
+  },
+  {
+   "date": "2026-11-26",
+   "slug": "what-is-a-vinegaroon-what-vail-homeowners-should-know-about-whip-scorpions",
+   "city": "vail-az",
+   "vertical": "pest-and-termite",
+   "sub_service": "scorpion-control",
+   "target_question": "what is a vinegaroon (vinegaroon / whip scorpion)",
+   "az_volume": 3600,
+   "queue_rank": null,
+   "source": "Live DataForSEO Google Ads search volume, location Arizona, pulled 2026-11-26 (40 keywords, $0.09): 'vinegaroon' AZ 3,600/mo avg (Sep 2026 8,100; Jul-Aug 4,400; Jan 1,900); 'whip scorpion' 1,000. Other candidates: 'yellow jacket' 9,900 (legacy /yellow-jackets-pest-control owns it, topic-check), 'palo verde beetle' 8,100 (no service fit), 'bark scorpion' 6,600 (owned; already split across 3 scorpion pages), 'grasshoppers' 5,400 (no service fit), 'millipedes' 2,900 (legacy /millipede-pest-control owns it), 'africanized bees' 1,900 (~40 city-swapped bee posts already carry 'Are Africanized bees dangerous in <city>?' headings - consolidation candidate), 'paper wasp'/'mud dauber' 1,300 (40+ posts already cover them). blog-queue.json exhausted (dated 11-08).",
+   "money_page_linked": "/vail-az/pest-and-termite",
+   "serp_type": "informational (live DataForSEO SERP 2026-11-26, 'vinegaroon', Phoenix desktop: AI Overview, knowledge graph, PAA, short videos, video, images, product considerations; organic = photo/explainer pages, no local service pages). Blog post matches.",
+   "gate": "topic-check 'vinegaroon' exit 0 (no owner). 0 blog posts mention vinegaroon or whip scorpion; no publish-log target_question; gsc-ranking-map and cannibalization.json: 0 vinegaroon/whip scorpion queries; no legacy URL.",
+   "striking_distance_linked": [
+    "/vail-az (pos 23.1, 3,409 imp)",
+    "/tucson-az/pest-and-termite (pos 24.7, 6,425 imp)",
+    "/green-valley-az/pest-and-termite (pos 18.5, 2,271 imp)"
+   ],
+   "information_gain": "Arizona species is Mastigoproctus tohono (Barrales-Alcal\u00e1, Francke & Prendini 2018, type locality Portal, Cochise County; World Arachnid Catalog), split from M. giganteus; 2.2-2.3 in excl. tail; walks on six legs, front pair sensory, poor vision; acetic-acid spray from tail base; no venom/stinger; 'classic first monsoon animals' (Justin Schmidt via HCN), burrow through dry season, hunt humid nights; eats crickets, roaches, bark scorpions. City chosen by range: Vail is the SE edge of the Tucson basin (Rincons, Cienega Creek), not East Valley where it would be inaccurate. Vinegaroon vs bark scorpion vs camel spider ID table; real AZ monthly demand table. Honest service angle: no treatment for vinegaroons; we fix entry points and the crickets/roaches/scorpions they hunt.",
+   "impressions": 353,
+   "clicks": 2,
+   "position": 9.4
+  },
+  {
+   "date": "2026-11-27",
+   "slug": "what-are-pill-bugs-what-gilbert-homeowners-should-know-about-roly-polies-in-yards-and-garages",
+   "city": "gilbert-az",
+   "vertical": "pest-and-termite",
+   "sub_service": "general pest (occasional invaders)",
+   "target_question": "what are pill bugs (pill bugs / roly poly / sow bug)",
+   "az_volume": 590,
+   "queue_rank": null,
+   "source": "Live DataForSEO Google Ads search volume, location Arizona, pulled 2026-11-27 (30 keywords, $0.09): 'pill bugs' AZ 590/mo avg (Mar 2026 880), 'roly poly' 1,000 (Mar-Apr 1,300), 'sow bug' 110. Rejected: 'silverfish' 8,100 (topic-check exit 1: legacy /silverfish-pest-control + /residential/silverfish-pest-control), 'fleas' 5,400 and 'ticks in arizona' 1,000 (fleas/ticks not in knowledge/ or services.ts as a service), 'grasshoppers' 5,400 and 'june bugs' 2,900 (no service fit), 'house centipede' 1,600 (legacy /centipede-pest-control 301s exist), 'fungus gnats' 1,600 (indoor plant intent). blog-queue.json exhausted (dated 11-08).",
+   "money_page_linked": "/gilbert-az/pest-and-termite",
+   "serp_type": "informational (live DataForSEO SERP 2026-11-27, 'pill bugs', Phoenix mobile: knowledge graph, AI Overview, PAA, perspectives, video; organic = Reddit, explainer/ID pages, one pest company ID page). Blog post matches.",
+   "gate": "topic-check 'pill bugs' and 'roly poly' exit 0. 0 blog titles contain pill bug/roly/sow bug; nothing in gsc-ranking-map or cannibalization.json; no legacy WP URL. Distinct from the Mesa earwig post (different species/question).",
+   "information_gain": "Arizona monthly demand table for 'roly poly' vs 'pill bugs' + 5-way ID table (pill bug, sow bug, millipede, earwig, cricket) + Gilbert neighborhood-by-neighborhood moisture sources; UC IPM cited.",
+   "words": 2160,
+   "internal_links": 11,
+   "striking_distance_linked": [
+    "/gilbert-az (pos 11.3)",
+    "/gilbert-az/pest-and-termite/scorpion-control (pos 17.4)",
+    "/gilbert-az/pest-and-termite/mosquito-control (pos 15.7)",
+    "/mesa-az/pest-and-termite (pos 8.4)"
+   ],
+   "impressions": 175,
+   "clicks": 0,
+   "position": 13.0
+  },
+  {
+   "date": "2026-11-28",
+   "slug": "what-is-stinknet-what-queen-creek-homeowners-should-know-about-globe-chamomile-before-it-blooms",
+   "city": "queen-creek-az",
+   "vertical": "weed-and-lawn-care",
+   "sub_service": "pre-emergent-weed-control",
+   "target_question": "what is stinknet (stinknet / globe chamomile / stinknet arizona)",
+   "az_volume": 1300,
+   "queue_rank": null,
+   "source": "Live DataForSEO Google Ads search volume, location Arizona, pulled 2026-11-28 (40 keywords, $0.09): 'stinknet' AZ 1,300/mo avg (Feb-Mar 2026 3,600, Nov 2025 590), 'stinknet arizona' 210, 'globe chamomile' 210. Weed vertical chosen (last weed post 11-22) and timing (Dec-Mar peak, germination Oct-Nov). Other strong candidates not taken today: 'palo verde beetle' 8,100 (no service fit), 'wolf spider' 12,100 (5 existing black widow/wolf spider posts), 'pack rats' 2,900, 'yellow jackets' 9,900, 'brown recluse arizona' 1,600, 'dandelions' 5,400, 'purslane' 1,600. blog-queue.json exhausted (dated 11-08).",
+   "money_page_linked": "/queen-creek-az/weed-and-lawn-care/pre-emergent-weed-control",
+   "serp_type": "informational (live DataForSEO SERP 2026-11-28, 'stinknet', Phoenix mobile: AI Overview, images, PAA, short videos, video; organic = weed-control company explainer (wekillweeds.com #1), House Digest, Facebook, Reddit, Pima County, UA CALS). Blog post matches.",
+   "gate": "topic-check 'stinknet' and 'globe chamomile' exit 0. 0 blog titles/slugs contain stinknet/globe chamomile; only passing mentions in two weed-hub overrides (service-hub-overrides.ts) and one June gravel post body; nothing in gsc-ranking-map or cannibalization.json.",
+   "information_gain": "Arizona month-by-month search table for 'stinknet' (DataForSEO) showing people search after flowering, paired with a Queen Creek month-by-month action calendar from UA AZ1827 lifecycle data; look-alike ID table (pineappleweed, Australian waterbuttons); Maricopa-Pinal county line local angle.",
+   "primary_source": "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1827-2023.pdf (opened and read in full 2026-11-28)",
+   "words": 2170,
+   "internal_links": 12,
+   "striking_distance_linked": [
+    "/queen-creek-az (pos 12.3)",
+    "/queen-creek-az/weed-and-lawn-care/weed-and-feed-program (pos 15.9)",
+    "/mesa-az/weed-and-lawn-care (pos 16.0)"
+   ],
+   "impressions": 142,
+   "clicks": 0,
+   "position": 8.4
+  },
+  {
+   "date": "2026-11-29",
+   "slug": "what-is-a-desert-hairy-scorpion-what-coolidge-homeowners-should-know-about-the-giant-hairy-scorpion",
+   "city": "coolidge-az",
+   "vertical": "pest-and-termite",
+   "sub_service": "scorpion-control",
+   "target_question": "what is a desert hairy scorpion (desert hairy scorpion / giant hairy scorpion)",
+   "az_volume": 1000,
+   "queue_rank": null,
+   "source": "Live DataForSEO Google Ads search volume, location Arizona, pulled 2026-11-29 (45 keywords, $0.09): 'desert hairy scorpion' AZ 1,000/mo avg (Jul/Sep/Oct 2026 1,600; Jan 2026 390). Other candidates: 'jumping spider' 8,100 and 'cellar spider' 1,900 (spider ID intent, many spider posts nearby), 'pigeon' 5,400 (no service fit), 'kangaroo rat' 2,900 (wild native rodent, no service fit), 'tumbleweed' 2,400 (topic-check exit 1: Tumbleweed Park posts), 'black widow bite' 2,400 / 'brown widow spider' 1,600 (existing widow posts), 'scorpion sting' 1,600 (3 existing sting posts), 'london rocket' 320 (Jan 880) and 'cheeseweed' 210 (Jan 590) kept for a winter weed post. blog-queue.json exhausted (dated 11-08).",
+   "money_page_linked": "/coolidge-az/pest-and-termite/scorpion-control",
+   "serp_type": "informational (live DataForSEO SERP 2026-11-29, 'desert hairy scorpion', Phoenix mobile: knowledge graph, AI Overview, PAA, video, perspectives; organic = Wikipedia, iNaturalist, exotic-pet care sites, LA Zoo, a pet seller). No pest company ranks; blog post matches the identification intent.",
+   "gate": "topic-check 'desert hairy scorpion' and 'giant desert centipede'-style checks exit 0. 0 blog titles/slugs contain hairy scorpion / Hadrurus; 0 H2/H3 in any data file mention 'hairy'; nothing in gsc-ranking-map or cannibalization.json. Coolidge has 2 older templated scorpion-control posts (04-17, 07-11) about prevention, not identification of this species; the historic-district one is linked.",
+   "information_gain": "Side-by-side ID table (hairy vs bark scorpion) built only from UA AZ1768 facts, the AZ1768 point that hairy scorpions eat bark scorpions, and a month-by-month Arizona search-volume table (DataForSEO) matched to the scorpion season; Coolidge/Pinal farmland-edge local angle.",
+   "primary_source": "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1768-2018.pdf (downloaded and read 2026-11-29)",
+   "words": 1910,
+   "internal_links": 12,
+   "striking_distance_linked": [
+    "/coolidge-az (pos 23.8)",
+    "/florence-az/pest-and-termite (pos 9.2)",
+    "/casa-grande-az (pos 19.5)"
+   ],
+   "impressions": 325,
+   "clicks": 0,
+   "position": 9.1
+  },
+  {
+   "date": "2026-11-30",
+   "slug": "what-is-cheeseweed-what-mesa-homeowners-should-know-about-mallow-weeds-in-winter-yards",
+   "city": "mesa-az",
+   "vertical": "weed-and-lawn-care",
+   "sub_service": "post-emergent-weed-treatment",
+   "target_question": "what is cheeseweed (cheeseweed / mallow weed / little mallow / cheeseweed mallow)",
+   "az_volume": 210,
+   "queue_rank": null,
+   "source": "Live DataForSEO Google Ads search volume, location Arizona, pulled 2026-11-30 (27 keywords, $0.09): 'cheeseweed' 210/mo (Dec 390, Jan 590), 'mallow weed' 170 (Dec 480, Jan 590), 'little mallow' 140, 'cheeseweed mallow' 140 = ~660/mo cluster peaking Dec-Jan. Other candidates: 'london rocket' 320 (Jan-Feb 880; next weed post), 'silverfish' 8,100 and 'earwigs' 4,400 (topic-check exit 1: existing URLs), 'house centipede' 1,600 (no Arizona primary source in hand; pest posts dominated the last 7 days), 'purslane' 1,600 (summer weed, off-season), 'spurge weed' 320 (summer). blog-queue.json exhausted (dated 11-08).",
+   "money_page_linked": "/mesa-az/weed-and-lawn-care/post-emergent-weed-treatment",
+   "serp_type": "informational (live DataForSEO SERP 2026-11-30, 'cheeseweed', Phoenix mobile: knowledge graph, AI Overview, PAA, short videos, perspectives; organic = UCI natural history, stock photo sites, foraging/plant-use sites, Reddit). No weed-control company ranks.",
+   "gate": "topic-check exit 0 for 'cheeseweed' and 'mallow weed'; 0 index.json titles/slugs contain cheeseweed/mallow/malva; 0 matches in gsc-ranking-map.json and cannibalization.json. Mesa's last posts (11-09 bee, 11-21 occasional invaders) are pest, not weed.",
+   "information_gain": "Honest what-works table from UC IPM 74127 (glyphosate, mowing, flaming and solarizing don't work; pre-emergent only partial) + growth-stage action table built on the 49-92 days-to-flower / 15 days-to-seed figures, and an Arizona month-by-month search table showing searches peak in January after plants are rooted. Cheeseweed vs native globemallow ID table (UA AZ Invasive Plants).",
+   "primary_source": "https://ipm.ucanr.edu/home-and-landscape/mallows/ (UC IPM Pest Notes: Mallows, Pub 74127, read in full 2026-11-30); https://azinvasiveplants.arizona.edu/invasive-plant/cheeseweed (read in full)",
+   "words": 2090,
+   "internal_links": 12,
+   "striking_distance_linked": [
+    "/mesa-az/weed-and-lawn-care (pos 16.0)",
+    "/tempe-az/weed-and-lawn-care (pos 15.1)",
+    "/apache-junction-az/weed-and-lawn-care (pos 12.8)"
+   ],
+   "impressions": 406,
+   "clicks": 5,
+   "position": 8.2
+  },
+  {
+   "date": "2026-12-01",
+   "slug": "what-is-london-rocket-what-chandler-homeowners-should-know-about-winter-mustard-weeds",
+   "city": "chandler-az",
+   "vertical": "weed-and-lawn-care",
+   "sub_service": "post-emergent-weed-treatment",
+   "target_question": "what is london rocket (london rocket / london rocket plant / sahara mustard / wild mustard / mustard weed)",
+   "az_volume": 320,
+   "queue_rank": null,
+   "source": "Live DataForSEO Google Ads search volume, location Arizona, pulled 2026-12-01 (14 keywords, $0.09): 'london rocket' 320/mo (Dec 480, Jan 880, Feb 880, Mar 590), 'london rocket plant' 320 (same series), 'sahara mustard' 170 (Feb 390), 'wild mustard' 110, 'mustard weed' 50, 'yellow flower weed' 70. Other candidates: 'house centipede' 1,600 / 'centipedes in arizona' 880 (summer peak, off-season), 'do scorpions hibernate' 140 (Dec 320). blog-queue.json exhausted (dated 11-08).",
+   "money_page_linked": "/chandler-az/weed-and-lawn-care/post-emergent-weed-treatment",
+   "serp_type": "informational (live DataForSEO SERP 2026-12-01, 'london rocket', Phoenix mobile: AI Overview, short videos, PAA, images; organic = Orion magazine, grocery listing, stock photo sites, Facebook, wryheat blog, Reddit, plant-care/seed sites). No weed-control company or extension page in the top 10.",
+   "gate": "topic-check exit 0 for 'london rocket', 'sahara mustard', 'wild mustard', 'mustard weed'; 0 index.json titles/slugs contain rocket/mustard/sisymbrium/brassica; 0 matches in gsc-ranking-map.json and cannibalization.json. Chandler's last weed post 2026-08-04 (generic post-emergent).",
+   "information_gain": "London rocket vs Sahara mustard vs flixweed ID table (UC IPM + UA), growth-stage action table, and an Arizona month-by-month search table (DataForSEO) showing searches peak Jan-Feb after plants flower while the easy control window is Nov-Dec. Top-10 SERP has no Arizona control guidance.",
+   "primary_source": "https://ipm.ucanr.edu/PMG/WEEDS/london_rocket.html (read in full 2026-12-01); https://azinvasiveplants.arizona.edu/invasive-plant/london-rocket (read in full); https://azinvasiveplants.arizona.edu/invasive-plant/sahara-mustard (read in full)",
+   "words": 2100,
+   "internal_links": 12,
+   "striking_distance_linked": [
+    "/tempe-az/weed-and-lawn-care (pos 15.1)",
+    "/chandler-az/pest-and-termite (pos 23.6)"
+   ],
+   "impressions": 0,
+   "clicks": 0,
+   "position": null
+  },
+  {
+   "date": "2026-12-02",
+   "slug": "what-is-chickweed-what-gilbert-homeowners-should-know-about-this-winter-lawn-weed",
+   "city": "gilbert-az",
+   "vertical": "weed-and-lawn-care",
+   "sub_service": "post-emergent-weed-treatment",
+   "target_question": "what is chickweed (chickweed / common chickweed / mouse ear chickweed)",
+   "az_volume": 260,
+   "queue_rank": null,
+   "source": "Live DataForSEO Google Ads search volume, location Arizona, pulled 2026-12-02: 'chickweed' 260/mo (Nov-25 210, Dec-25 260, Jan 320, Feb 260, Mar 320, Apr 260, Jun 170); 'common chickweed' 30; long-tail chickweed variants 10 each. Rejected: 'pack rats' 2,900 and 'roof rats' 1,600 / 'roof rats arizona' 720 (topic-check exit 1: existing Tucson roof/pack rat post, Gold Canyon kissing-bug post and 5 roof-rat posts own them); 'drywood termites' 320 + 'termite droppings' 210 + 'termite frass' 170 (no drywood service in knowledge/ or services.ts: Sentricon + Termidor only; flagged for Jordan); 'dandelion' 5,400 (flower/edible intent, 'how to get rid of dandelions' only 10). blog-queue.json exhausted (dated 11-08).",
+   "money_page_linked": "/gilbert-az/weed-and-lawn-care/post-emergent-weed-treatment",
+   "serp_type": "informational (live DataForSEO SERP 2026-12-02, 'chickweed', Phoenix mobile: knowledge graph, AI Overview, short videos, PAA, video; organic = plant photo/ID sites, envirde, UC IPM, plant-care app, edible/herbal blogs). No weed-control company in the top 10.",
+   "gate": "topic-check exit 0 for 'chickweed'; 0 index.json titles/slugs contain chickweed/stellaria; 0 matches in gsc-ranking-map.json and cannibalization.json. Gilbert's last weed post 2026-07-09 (Bermuda control, Power Ranch).",
+   "information_gain": "Common vs sticky/mouseear chickweed ID table, growth-stage action table (5-6 week cycle, ~800 seeds/plant, 7-8 yrs to deplete 95% of seed bank), the overseeding conflict (pre-emergent vs ryegrass seed; triclopyr injures Bermuda) and an Arizona month-by-month search table.",
+   "primary_source": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn74129.html (UC IPM Pest Notes: Chickweeds, pub 74129, read in full 2026-12-02)",
+   "words": 2150,
+   "internal_links": 12,
+   "striking_distance_linked": [
+    "/gilbert-az (pos 11.3)",
+    "/mesa-az/weed-and-lawn-care (pos 16.0)",
+    "/queen-creek-az/weed-and-lawn-care/weed-and-feed-program (pos 15.9)"
+   ],
+   "impressions": 14,
+   "clicks": 0,
+   "position": 14
+  },
+  {
+   "date": "2026-12-03",
+   "slug": "what-is-prickly-lettuce-what-san-tan-valley-homeowners-should-know-about-this-winter-weed-and-sowthistle",
+   "city": "san-tan-valley-az",
+   "vertical": "weed-and-lawn-care",
+   "sub_service": "post-emergent-weed-treatment",
+   "target_question": "what is prickly lettuce (prickly lettuce / sow thistle / sowthistle / prickly sow thistle / spiny sow thistle)",
+   "az_volume": 210,
+   "queue_rank": null,
+   "source": "Live DataForSEO Google Ads search volume, location Arizona, pulled 2026-12-03 (2 pulls, 38 keywords, $0.18): 'prickly lettuce' 210/mo (Jan-Feb 320, Mar-Apr 390), 'sow thistle' 140 (Jan 260), 'sowthistle' 140, 'prickly sow thistle' 40, 'spiny sow thistle' 40. Rejected: 'silverfish' 8,100 (topic-check exit 1: legacy /silverfish-pest-control owns it), 'roly poly' 1,000 / 'pillbugs' 480 (pill bug post 11-27), 'carpenter ants' 1,600 (summer peak; ant posts), 'wild lettuce' 390 (medicinal/herbal intent, CPC 1.38), 'nutsedge' 260 and 'spurge' 320 (summer weeds, off-season), 'poa annua' 90, 'henbit' 70, 'filaree' 70 (low volume). blog-queue.json exhausted (dated 11-08).",
+   "money_page_linked": "/san-tan-valley-az/weed-and-lawn-care/post-emergent-weed-treatment",
+   "serp_type": "informational (live DataForSEO SERP 2026-12-03, 'prickly lettuce', Phoenix mobile: AI Overview, images, PAA, short videos, video; organic = Facebook plant posts, iNaturalist, foraging/medicinal blogs, CDFA, plant-care app). No weed-control company in the top 10.",
+   "gate": "topic-check exit 0 for 'prickly lettuce', 'sow thistle' and 'wild lettuce'; 0 index.json titles/slugs contain prickly lettuce/sowthistle/sow thistle/lactuca/sonchus; 0 matches in gsc-ranking-map.json, cannibalization.json and publish-log target_questions. San Tan Valley's last weed post 2026-11-22 (goatheads, different topic and summer weed).",
+   "information_gain": "Prickly lettuce vs annual sowthistle ID table (midvein spines, leaf color, clasping lobes, hollow stem, flower shape), growth-stage action table, low-desert vs northern-Arizona flowering-time caveat, seed output (several hundred to tens of thousands per plant, viable up to 3 years), disturbed-soil link to STV's new neighborhoods beside open land, and an Arizona month-by-month search table for both names (labeled as searches only).",
+   "primary_source": "University of Arizona Cooperative Extension / NAZ Invasive Plants, 'A Northern Arizona Homeowner's Guide to Identifying and Managing Prickly Lettuce' (https://azinvasiveplants.arizona.edu/sites/azinvasiveplants.arizona.edu/files/2024-01/Prickly%2Blettuce.pdf, read in full); UC IPM weed gallery: prickly lettuce (https://ipm.ucanr.edu/PMG/WEEDS/prickly_lettuce.html) and annual sowthistle (https://ipm.ucanr.edu/PMG/WEEDS/annual_sowthistle.html), read 2026-12-03",
+   "words": 2070,
+   "internal_links": 11,
+   "striking_distance_linked": [
+    "/san-tan-valley-az (pos 17.0)",
+    "/queen-creek-az/weed-and-lawn-care/weed-and-feed-program (pos 15.9)"
+   ],
+   "impressions": 37,
+   "clicks": 0,
+   "position": 8.4
+  },
+  {
+   "date": "2026-12-04",
+   "slug": "what-is-filaree-what-casa-grande-homeowners-should-know-about-storksbill-in-winter-rock-yards",
+   "city": "casa-grande-az",
+   "vertical": "weed-and-lawn-care",
+   "sub_service": "post-emergent-weed-treatment",
+   "target_question": "what is filaree (filaree / erodium cicutarium / redstem filaree / storksbill / stork's bill)",
+   "az_volume": 210,
+   "queue_rank": null,
+   "source": "Live DataForSEO Google Ads search volume, location Arizona, pulled 2026-12-04 (2 pulls, 43 keywords): 'filaree' 70/mo (Jan-Mar 140), 'erodium cicutarium' 90 (Jan-Feb 210, Mar 260), 'redstem filaree' 20, 'filaree weed' 10, 'storksbill' 10, 'stork's bill' 10 = ~210/mo cluster. Rejected: 'do scorpions hibernate' 140 (Dec 320; already rejected 11-xx: legacy /blog/safe-scorpion-prevention-during-winter-nights answers it), 'mud tubes termites' 320 (overlaps signs-of-termites series), 'subterranean termites' 720 and 'what do termites look like' 1,900 (topic-check exit 1), 'henbit' 70 / 'purple deadnettle' 40 (lower, spring peak), 'poa annua' 90. blog-queue.json exhausted (dated 11-08).",
+   "money_page_linked": "/casa-grande-az/weed-and-lawn-care/post-emergent-weed-treatment",
+   "serp_type": "informational (live DataForSEO SERP 2026-12-04, 'filaree', Phoenix mobile: AI Overview, images, PAA, organic, short videos; organic = garlic farm/stock photo/flower-ID/plant posts). No weed-control company in the top 10.",
+   "gate": "topic-check exit 0 for 'filaree'; 0 index.json titles/slugs contain filaree/erodium/storksbill; 0 matches in gsc-ranking-map.json, cannibalization.json and publish-log target_questions; only passing list mentions in 5 legacy weed posts (no H2/target). Casa Grande's last weed post 2026-08-04 (weed & feed); last Casa Grande post 11-23 (camel spider, pest).",
+   "information_gain": "Three-species filaree ID table (redstem/whitestem/broadleaf: leaf division, stem color, seed leaves), the hygroscopic self-drilling seed mechanism and why it makes one untreated corner worse every year, growth-stage action table, where to check first in Casa Grande yards next to farm fields and open desert, pre-emergent vs already-emerged seedling limit, and an Arizona month-by-month search table for 'filaree' + 'erodium cicutarium' (labeled searches only).",
+   "primary_source": "UC IPM Weeds Identification Gallery: Filarees, Erodium spp. (https://ipm.ucanr.edu/PMG/WEEDS/filarees.html, updated 11/2025, read in full 2026-12-04); UC IPM Weed Management in Landscapes (https://ipm.ucanr.edu/home-and-landscape/weed-management-in-landscapes/, read 2026-12-04).",
+   "words": 2210,
+   "internal_links": 12,
+   "striking_distance_linked": [
+    "/casa-grande-az (pos 19.5)",
+    "/coolidge-az/weed-and-lawn-care (pos 13.6)",
+    "/maricopa-az/weed-and-lawn-care (pos 13.6)"
+   ],
+   "impressions": 76,
+   "clicks": 0,
+   "position": 9.1
+  },
+  {
+   "date": "2026-12-05",
+   "slug": "what-is-desert-broom-what-apache-junction-homeowners-should-know-about-the-fluffy-white-shrub-in-gravel-yards",
+   "city": "apache-junction-az",
+   "vertical": "weed-and-lawn-care",
+   "sub_service": "post-emergent-weed-treatment",
+   "target_question": "what is desert broom (desert broom / broom baccharis / desert broom plant / baccharis sarothroides / desert broom weed / desert broom allergy)",
+   "az_volume": 1020,
+   "queue_rank": null,
+   "source": "Live DataForSEO Google Ads search volume, location Arizona, pulled 2026-12-05 (2 pulls, 44 keywords): 'desert broom' 880/mo (Nov-Dec 2025 1,600; 'broom baccharis' and 'desert broom plant' report the same grouped 880), 'baccharis sarothroides' 90, 'desert broom weed' 30, 'desert broom allergy' 20 (Dec 110) = ~1,020/mo cluster. Rejected: 'how to get rid of roof rats' (queue #4, topic-check exit 1: 15 roof-rat URLs), 'pack rats' 2,900 (topic-check exit 1: Tucson roof rat/pack rat post), 'tumbleweed' 2,400 (topic-check exit 1, Tumbleweed Park pages; mixed intent), 'russian thistle' 480 (kept for a later run), 'earwigs' 4,400 / 'wolf spider' 12,100 / 'giant desert centipede' 1,000 (summer peaks, Dec at seasonal low), 'shepherd's purse' 170, 'henbit' 70. blog-queue.json exhausted (dated 11-08).",
+   "money_page_linked": "/apache-junction-az/weed-and-lawn-care/post-emergent-weed-treatment",
+   "serp_type": "informational (live DataForSEO SERP 2026-12-05, 'desert broom', Phoenix mobile: knowledge graph, AI overview, PAA, organic, perspectives, video, images; organic = native-plant/botanical/extension pages, one HOA invasive-plants page). No weed-control company in the top 16.",
+   "gate": "topic-check exit 0 for 'desert broom', 'russian thistle', 'packrat'; 0 index.json titles/slugs or publish-log target_questions contain desert broom/baccharis; 0 matches in gsc-ranking-map.json and cannibalization.json; ~20 legacy posts mention it only in passing (no H2/H3 or target). Apache Junction's last weed post 2026-11-14 (DIY weed killer recipes, different intent).",
+   "information_gain": "Male-vs-female ID table (only females seed; males shed fall pollen), fluff-is-seed-not-pollen allergy clarification, season-by-season action table, size-based removal decision table (pull / post-emergent / cut-and-treat regrowth per ASU / pre-emergent), Apache Junction seed-source map (85119 desert edge, 85120 Apache Trail washes, drip emitters, culverts), and an Arizona month-by-month 'desert broom' search table (labeled searches only).",
+   "primary_source": "Arizona State University landscape plant guide, Baccharis sarothroides (https://www.asu.edu/lib/camartin/plants/Plant%20html%20files/baccharissarothroides.html, read 2026-12-05); Wikipedia Baccharis sarothroides (stems/leaves/habitat, read 2026-12-05).",
+   "words": 2203,
+   "internal_links": 12,
+   "striking_distance_linked": [
+    "/apache-junction-az (pos 11.0)",
+    "/apache-junction-az/weed-and-lawn-care (pos 12.8)"
+   ],
+   "impressions": 179,
+   "clicks": 1,
+   "position": 7.2
+  },
+  {
+   "date": "2026-12-06",
+   "slug": "what-is-russian-thistle-what-maricopa-homeowners-should-know-about-the-weed-that-becomes-a-tumbleweed",
+   "city": "maricopa-az",
+   "vertical": "weed-and-lawn-care",
+   "sub_service": "post-emergent-weed-treatment",
+   "target_question": "what is russian thistle (russian thistle / salsola tragus / russian thistle weed / tumbleweed plant / russian thistle allergy)",
+   "az_volume": 640,
+   "queue_rank": null,
+   "source": "Live DataForSEO Google Ads search volume, location Arizona, pulled 2026-12-06 (2 pulls, 16 keywords): 'russian thistle' 480/mo (Mar-Apr 2026 590, Dec 2025 390), 'tumbleweed plant' 70, 'salsola tragus' 40, 'russian thistle weed' 30, 'russian thistle allergy' 20 = ~640/mo cluster. Rejected: 'kissing bug' 4,400 / 'kissing bugs in arizona' 1,000 (topic-check exit 1: Gold Canyon kissing-bug post), 'arizona brown spider' 1,900 (brown recluse wording still waiting on Jordan), 'house centipede' 1,600 (legacy /centipede-pest-control 301s + centipede GSC queries), 'firebrat' 590 (near-variant of silverfish, which legacy /silverfish-pest-control owns), 'poa annua' 90, 'henbit' 70. blog-queue.json exhausted (dated 11-08).",
+   "money_page_linked": "/maricopa-az/weed-and-lawn-care/post-emergent-weed-treatment",
+   "serp_type": "informational (live DataForSEO SERP 2026-12-06, 'russian thistle', Phoenix mobile, depth 20: extension/plant-guide/forum/DIY-herbicide pages; no weed-control company in the top 20).",
+   "gate": "topic-check exit 0 for 'russian thistle'; 0 index.json titles/slugs or publish-log target_questions contain russian thistle/salsola; only 'tumbleweed' hits are Tumbleweed Park HVAC/plumbing posts (place name, different intent); gsc-ranking-map has one 'goathead and tumbleweed removal marana' query (Marana, no Maricopa page); nothing in cannibalization.json. Maricopa's last weed post 2026-07-17 (weed & feed, different intent).",
+   "information_gain": "Four-stage ID table (pine-needle seedling to tumbleweed, with hand-pull feasibility per stage), loose-soil germination fact turned into a 'do not rake or dig this winter' step, 12-hour root fact, >90% of seed gone within a year = two clean seasons run the seed bank down, glyphosate-resistance caution, fire/skin/livestock risk list, spiny-weed lookalike table (goatheads, prickly lettuce, desert broom), Maricopa farm-edge/new-neighborhood seed source angle, and an Arizona month-by-month search table (labeled searches only).",
+   "primary_source": "UC Statewide IPM Program, Pest Notes: Russian Thistle, Publication 7486 (https://ipm.ucanr.edu/PMG/PESTNOTES/pn7486.html, read 2026-12-06).",
+   "words": 2215,
+   "internal_links": 12,
+   "striking_distance_linked": [
+    "/maricopa-az/weed-and-lawn-care (11-08 list)",
+    "/maricopa-az/pest-and-termite (11-08 list)"
+   ],
+   "impressions": 441,
+   "clicks": 1,
+   "position": 11.7
+  },
+  {
+   "date": "2026-12-07",
+   "slug": "what-is-buffelgrass-what-tucson-homeowners-should-know-about-the-invasive-grass-that-fuels-desert-fires",
+   "city": "tucson-az",
+   "vertical": "weed-and-lawn-care",
+   "sub_service": "post-emergent-weed-treatment",
+   "target_question": "what is buffelgrass (buffelgrass / buffel grass / buffelgrass arizona / cenchrus ciliaris / buffelgrass tucson / buffelgrass removal)",
+   "az_volume": 1000,
+   "queue_rank": null,
+   "source": "Live DataForSEO Google Ads search volume, location Arizona, pulled 2026-12-07 (2 pulls, 39 keywords): 'buffelgrass' 1,000/mo (Dec 2025 1,300, Feb 2026 1,900 peak, Jun 480 low); 'buffel grass' 1,000 (same Google cluster, not added); 'buffelgrass arizona' 110, 'cenchrus ciliaris' 30, 'buffelgrass tucson' 30, 'buffelgrass removal' 20. Also pulled: purslane 1,600 (summer peak), dandelion 5,400 (national/edible intent), silverleaf nightshade 480, clover in lawn 480, foxtail weed 390, spurge 320, termite mud tubes 320, nutsedge 260, oxalis 260, horseweed 260, bur clover 110, poa annua 90, henbit 70, fiddleneck 50. Rejected: black widow 5,400 (topic-check exit 1, 5 URLs), bermuda/crabgrass/fountain grass (topic-check exit 1). blog-queue.json exhausted (dated 11-08).",
+   "money_page_linked": "/tucson-az/weed-and-lawn-care/post-emergent-weed-treatment",
+   "serp_type": "informational (live DataForSEO SERP 2026-12-07, 'buffelgrass', Tucson mobile, depth 20: knowledge graph + AI Overview + PAA + short videos + perspectives + images; organic = plant-guide, azcentral, FWS, research and stock-photo pages; no weed-control company in the top 20).",
+   "gate": "topic-check exit 0 for 'buffelgrass' and 'buffel grass'; 0 index.json titles/slugs or publish-log target_questions contain buffel; ~45 legacy weed posts mention buffelgrass once in passing, none target it; nothing in gsc-ranking-map or cannibalization.json. Tucson's last post 2026-10-02 (drain flies, different vertical).",
+   "information_gain": "Dormant vs growing ID table with spray/dig feasibility, hairy-ligule + rough-rachis checks, three native look-alikes (bristlegrass, tanglehead, Arizona cottontop) + fountain grass, fire figures (1,400F, 20 ft flames, football field in <3 min), seed in 6 weeks, UA Extension 50%-green spray rule and 2-4% glyphosate, root-ball removal and bag-to-trash (not green waste), USGS Saguaro NP finding that repeat treatment <3 years apart matters most, Pima County unincorporated enforcement steps (notice, plan, lien), a Tucson season planner labeled as our guidance, and an Arizona monthly search table labeled searches only.",
+   "primary_source": "UA Cooperative Extension, 'What to Do if There Is Buffelgrass on Your Property' (Ben Tully, April 2026, https://extension.arizona.edu/publication/what-do-if-there-bufflegrass-your-property); 'Buffelgrass and Fountain Grass Identification Pocket Guide', 2nd ed. 2017 (https://desertmuseum.org/buffelgrass/buffelgrass_identification.pdf, text read in full); USGS news 2023-05-01 on the Saguaro NP 2011-2020 study; UA AZ1482 Non-Native Invasive Plants of Arizona (2019); Pima County Public Library buffelgrass page. All read 2026-12-07.",
+   "words": 2225,
+   "internal_links": 12,
+   "striking_distance_linked": [
+    "/tucson-az/weed-and-lawn-care (11-08 list, pos 14.9)",
+    "/sahuarita-az/weed-and-lawn-care (11-08 list, pos 17.0)",
+    "/marana-az/weed-and-lawn-care/pre-emergent-weed-control (11-08 list, pos 18.1)"
+   ],
+   "impressions": 180,
+   "clicks": 1,
+   "position": 9.0
+  },
+  {
+   "date": "2026-12-08",
+   "slug": "what-are-foxtails-what-gold-canyon-homeowners-should-know-about-the-winter-grass-that-hurts-dogs",
+   "city": "gold-canyon-az",
+   "vertical": "weed-and-lawn-care",
+   "sub_service": "pre-emergent-weed-control",
+   "target_question": "what are foxtails (foxtail / foxtails / foxtail weed / foxtail grass / foxtail plant / foxtails and dogs / red brome)",
+   "az_volume": 1000,
+   "queue_rank": null,
+   "source": "Live DataForSEO Google Ads search volume, location Arizona, pulled 2026-12-08 (3 pulls, 45 keywords): 'foxtail' 1,000/mo (Dec 2025 390, Jan 390, Feb 480, Mar 1,300); 'foxtails' 1,000 (Mar-Apr 1,300); 'foxtail weed' 390; 'foxtail plant' 260; 'foxtail grass' 140; 'foxtail dog'/'foxtails and dogs' 140; 'what is a foxtail' 110; 'red brome' 110. Also pulled: pack rat 2,900 (rejected: topic-check exit 1, Tucson roof-rat/pack-rat post + Gold Canyon kissing-bug post), deer mouse 1,000 (low-desert accuracy risk), dandelion 5,400 (national intent), field mice 480, spurge 320, nutsedge 260, oxalis 260, house mouse 260, wild oats 140, bur clover 110, poa annua 90. blog-queue.json exhausted (dated 11-08).",
+   "money_page_linked": "/gold-canyon-az/weed-and-lawn-care/pre-emergent-weed-control",
+   "serp_type": "informational (live DataForSEO SERP 2026-12-08, 'foxtail weed', Phoenix desktop, depth 20: AI Overview + PAA + images + popular products + related searches; organic = lawn-brand blogs, hay forums, Wikipedia, stock photos, extension pages; no weed-control company in the top 20).",
+   "gate": "topic-check exit 0 for 'foxtail' (also spurge/nutsedge/oxalis/foxtail-family checked); 0 index.json titles/slugs or publish-log target_questions contain foxtail; 5 legacy data files mention foxtail in passing, none target it; nothing in gsc-ranking-map or cannibalization.json. Gold Canyon's last post was the kissing-bug guide (pest vertical).",
+   "information_gain": "Names the two winter foxtails Arizonans actually meet (hare/wall barley Hordeum murinum and red brome Bromus rubens) vs the summer Setaria foxtails in national lawn articles and the high-country native foxtail barley (H. jubatum, 5,000-7,500 ft per UA); side-by-side ID table (auricles, seed head, color, where in 85118); Arizona monthly search table labeled searches only showing Mar = 3x Jan (act Dec-Feb); dog-awn signs by body part with vet referral; red brome fire-fuel note (USGS/USFS); Gold Canyon lot hot spots as our field guidance.",
+   "primary_source": "UA Cooperative Extension, M. Pena, 'Hare Barley' (2 May 2023, vegetableipmupdates.arizona.edu, read in full); UC IPM Weed Gallery 'Hare barley'; USDA Forest Service FEIS Bromus rubens; UA Arizona invasive plants 'Foxtail barley grass'; USGS red brome/Sonoran fire pages; AKC and PetMD on foxtail signs. All read 2026-12-08.",
+   "words": 2130,
+   "internal_links": 12,
+   "striking_distance_linked": [
+    "/apache-junction-az/weed-and-lawn-care (11-08 list, pos 12.8)",
+    "/mesa-az/weed-and-lawn-care (11-08 list, pos 16.0)"
+   ],
+   "impressions": 64,
+   "clicks": 0,
+   "position": 13.4
+  },
+  {
+   "date": "2026-12-09",
+   "slug": "what-are-termite-tubes-what-san-tan-valley-homeowners-should-know-about-mud-tubes-on-the-foundation",
+   "city": "san-tan-valley-az",
+   "vertical": "pest-and-termite",
+   "sub_service": "termite-treatment",
+   "target_question": "what are termite tubes (termite tubes / termite mud tubes / mud tubes / what do termite mud tubes look like)",
+   "az_volume": 1000,
+   "queue_rank": null,
+   "source": "Live DataForSEO Google Ads search volume, location Arizona, pulled 2026-12-09: 'termite tubes' 1,000/mo (Nov-Jan 1,300, Oct 2026 2,400, Jun-Jul 720); 'termite mud tubes' 320; 'mud tubes' 140; 'what do termite mud tubes look like' 10. Also pulled: giant desert centipede 1,000 and desert centipede 1,000 (rejected: /centipede-pest-control legacy page owns centipede, topic-check exit 1 on 'arizona centipede'), centipede sting 480, do scorpions hibernate 140 (rejected: existing /blog/safe-scorpion-prevention-during-winter-nights), arizona giant centipede 110. silverfish/roof rats/what do scorpions eat: topic-check exit 1. blog-queue.json exhausted (dated 11-08).",
+   "money_page_linked": "/san-tan-valley-az/pest-and-termite/termite-treatment",
+   "serp_type": "informational (live DataForSEO SERP 2026-12-09, 'termite tubes', Phoenix mobile, depth 20: AI Overview + knowledge graph + images + PAA + short videos + forums + video + local pack; organic = pest-company explainers, Reddit, WDO articles). Blog post that links up to the money page fits; local pack handled by GBP.",
+   "gate": "topic-check exit 0 for 'termite tubes' and 'termite mud tubes'; 0 index.json titles/slugs or publish-log target_questions contain 'mud tube'/'termite tube'; 4 legacy posts mention mud tubes in passing as one sign among many (Casa Grande/Mesa/QC 'signs of termites' posts target the broader signs question); nothing in gsc-ranking-map or cannibalization.json. San Tan Valley had 1 termite post (treatment guide, different intent). Picked STV over Queen Creek because QC already has a 'signs of termites' post.",
+   "information_gain": "Arizona-specific: names the desert subterranean termite (Heterotermes aureus) and UA's description of its tubes (small, round, nearly airtight, light-colored fecal lining, often 24+ in. high); separates them from Gnathamitermes desert-termite mud sheeting on dead plants/firewood, which UA says does not cause structural damage (most national guides skip this); 4-row mud-type risk table; UA 'avoid stucco below grade' tied to slab-on-grade stucco homes; scrape-and-recheck activity test; DIY vs pro table from UA's liquid/bait options.",
+   "primary_source": "University of Arizona Cooperative Extension AZ1369, 'Arizona Termites of Economic Importance' (Baker & Marchosky, June 2005), read in full 2026-12-09. UC IPM pn7415 returned HTTP 503 and was not used.",
+   "words": 2290,
+   "internal_links": 12,
+   "striking_distance_linked": [
+    "/san-tan-valley-az (11-08 list, pos 17.0)",
+    "/florence-az/pest-and-termite (11-08 list, pos 9.2)"
+   ],
+   "impressions": 235,
+   "clicks": 0,
+   "position": 30.1
+  },
+  {
+   "date": "2026-12-10",
+   "slug": "what-is-clover-in-a-lawn-what-queen-creek-homeowners-should-know-about-bur-clover-and-winter-lawn-weeds",
+   "city": "queen-creek-az",
+   "vertical": "weed-and-lawn-care",
+   "sub_service": "weed-and-feed-program",
+   "target_question": "why is there clover in my lawn (clover in lawn / clover in grass / bur clover / white clover / how to get rid of clover in lawn)",
+   "az_volume": 480,
+   "queue_rank": null,
+   "source": "Live DataForSEO Google Ads search volume, location Arizona, pulled 2026-12-10: 'clover in lawn' 480/mo (Mar 1,000, Dec-Jan 260), 'clover in grass' 480 (Mar 1,000), 'white clover' 210, 'bur clover' 110, 'clover weed' 50, 'how to get rid of clover in lawn' 40, 'black medic' 30, 'clover in bermuda grass' 10. Also pulled: black widow spider 5,400 (rejected: topic-check exit 1, 12+ existing widow posts incl. Mesa/Phoenix question posts), termite swarmers 260, poa annua 90, henbit 70, dandelion weed 70, arizona weeds 260, oxalis 260. blog-queue.json exhausted (dated 11-08).",
+   "money_page_linked": "/queen-creek-az/weed-and-lawn-care/weed-and-feed-program",
+   "striking_distance_linked": [
+    "/queen-creek-az/weed-and-lawn-care/weed-and-feed-program (721 imp, pos 15.9, striking-distance.json 11-08)"
+   ],
+   "serp_type": "informational/mixed (live DataForSEO SERP 2026-12-10, 'clover in lawn', Phoenix mobile, depth 20: AI Overview + PAA + video + forums + images + perspectives; organic = Reddit, extension 'Lawn and Turfgrass Weeds: White Clover', Scotts, RHS, clover-lawn pros/cons and get-rid-of guides). No local pack. Blog post linking up to the QC weed-and-feed money page fits.",
+   "gate": "topic-check exit 0 for 'clover in lawn' and 'clover in grass'; 0 index.json titles/slugs or publish-log target_questions contain 'clover'; nothing in gsc-ranking-map or cannibalization.json for clover. QC has stinknet (11-28) and weed-killer-pets (11-13) question posts, different questions; H2 outline differs from the 5 latest winter-weed posts (look-alike table + search table + 4-step order).",
+   "information_gain": "Separates the four 'clover' plants Arizona homeowners mean (white clover perennial, bur clover and black medic annuals, oxalis look-alike) with flowers/pods/life cycle per UC IPM Pest Notes 7490; UC's nitrogen-fixation explanation and 'yellow turf and green clover' quote; fall germination at 50-60F soil tied to QC overseeding season; UC note that 2,4-D injures but does not control clover (why store weed-and-feed leaves clover); bee-sting and bur-in-pet-fur concerns; search-count table labeled searches only.",
+   "photos": "tech-backyard-service.jpg, tech-treating-home.jpg (alts describe only what is visible; no turf shown; service area stated separately). ASSET GAP: no turf photos in public/images/photos.",
+   "words": 1767,
+   "h2": 8,
+   "faq": 5,
+   "internal_links": 11,
+   "impressions": 200,
+   "clicks": 1,
+   "position": 9.4
+  },
+  {
+   "date": "2026-12-11",
+   "slug": "what-is-nutsedge-what-coolidge-homeowners-should-know-about-nutgrass-that-comes-back-every-spring",
+   "city": "coolidge-az",
+   "vertical": "weed-and-lawn-care",
+   "sub_service": "post-emergent-weed-treatment",
+   "target_question": "what is nutsedge (nutsedge / nutgrass / purple nutsedge / yellow nutsedge / does nutsedge die in winter)",
+   "az_volume": 260,
+   "queue_rank": null,
+   "source": "Live DataForSEO Google Ads search volume, location Arizona, pulled 2026-12-11: 'nutsedge' 260/mo (Aug-Sep 390, Dec 2025 170), 'nutgrass' 140 (Aug 210), 'how to get rid of nutsedge' 10, 'how to get rid of nutgrass' 10. Also pulled and rejected: 'dandelions' 5,400 (head term mostly non-weed intent; 'dandelion weed' 70, 'how to get rid of dandelions' 10), 'sahara mustard' 170 (already covered by the 12-01 London rocket post's Sahara mustard section), 'oxalis' 260 (look-alike section in the 12-10 clover post), 'purslane' 1,600 (mostly edible/summer intent), 'how to get rid of mice' 390 (15+ rodent posts), 'spurge weed' 320, 'annual bluegrass'/'poa annua' 90, 'henbit' 70. blog-queue.json exhausted (dated 11-08).",
+   "money_page_linked": "/coolidge-az/weed-and-lawn-care/post-emergent-weed-treatment",
+   "striking_distance_linked": [
+    "/coolidge-az/weed-and-lawn-care (378 imp, pos 13.6, striking-distance.json 11-08)"
+   ],
+   "serp_type": "informational (live DataForSEO SERP 2026-12-11, 'nutsedge', Phoenix mobile, depth 20: knowledge graph + PAA + video + perspectives + images; organic = lawn-care company blogs (Blue Sky Landscaping, Sunco Lawns, Weedex, Advance Lawn Care, Fairway Green, Perennial Lawn Care), UGA/U Arkansas extension, AOL/JustAnswer). No local pack. Lawn-care companies rank for the informational term, so a blog post linking up to the Coolidge post-emergent money page fits.",
+   "gate": "topic-check exit 0 for 'nutsedge' and 'nutgrass'; 0 index.json titles or publish-log target_questions contain nutsedge/nutgrass; existing mentions are one-line passing references inside 2026-05/06 templated weed-and-feed/post-emergent posts (no nutsedge H2/H3, no nutsedge target) and the 11-14 DIY weed killer post; nothing in gsc-ranking-map or cannibalization.json. Coolidge's last post was the 11-29 desert hairy scorpion (pest), different vertical.",
+   "information_gain": "Arizona-specific species split from UA AZ1818 (purple more prevalent and harder in the low desert; yellow at higher elevations; program aimed at purple also controls yellow); Kopec UA turf note on 4-6 buds per tuber, first flush at Bermuda green-up and fall decline (why it 'disappears' in December); why pre-emergent fails on purple nutsedge; UA two-stage season program (burndown + low mowing to the solstice, then July + mid-August systemic treatments, limit to two for resistance); MSMA no longer allowed on residential turf; search table labeled searches only.",
+   "sources": [
+    "https://extension.arizona.edu/sites/default/files/2024-08/az1818-2020.pdf",
+    "https://turf.arizona.edu/tips794.html"
+   ],
+   "photos": "tech-service-action.jpg, branded-truck-home.jpg (alts describe only what is visible; service area stated separately). ASSET GAP: no turf photos.",
+   "words": 2050,
+   "h2": 10,
+   "faq": 6,
+   "internal_links": 12,
+   "impressions": 43,
+   "clicks": 1,
+   "position": 21.5
+  },
+  {
+   "date": "2026-12-12",
+   "slug": "are-there-brown-recluse-spiders-in-arizona-what-florence-homeowners-should-know-about-the-arizona-recluse",
+   "city": "florence-az",
+   "vertical": "pest-and-termite",
+   "sub_service": "spider-prevention",
+   "target_question": "are there brown recluse spiders in arizona (brown recluse arizona / arizona brown spider / arizona recluse / desert recluse / are there brown recluse in arizona)",
+   "az_volume": 1600,
+   "queue_rank": null,
+   "source": "Live DataForSEO Google Ads search volume, location Arizona, pulled 2026-12-12: 'brown recluse arizona' 1,600/mo (peak Jun 2,400), 'arizona brown spider' 1,900, 'desert recluse' 720, 'arizona recluse' 390, 'are there brown recluse in arizona' 260. Also pulled and rejected: 'silverfish' 6,600 (topic-check exit 1: /silverfish-pest-control and /residential/silverfish-pest-control own it), 'desert centipede' 1,000 (kept for a later run), 'wolf spider arizona' 1,900 (many templated wolf-spider posts), 'pack rats' 2,900 (Tucson pack-rat post + kissing-bug post), 'carpenter bees' 3,600 (wood-borer bee posts 11-02/11-09), 'purslane' 1,600 (edible intent), 'subterranean termites' 720 (12-09 mud-tube post overlaps). blog-queue.json exhausted (dated 11-08).",
+   "money_page_linked": "/florence-az/pest-and-termite/spider-prevention",
+   "striking_distance_linked": [
+    "/florence-az/pest-and-termite (167,794 imp, pos 9.2, striking-distance.json 11-08)"
+   ],
+   "serp_type": "informational (live DataForSEO SERP 2026-12-12, 'brown recluse arizona', Phoenix mobile, depth 20: AI overview + organic + PAA + images; organic = Reddit ID threads, species pages for Loxosceles arizonica, and pest-company blogs incl. a Chandler 'Are Brown Recluse Spiders In Chandler Dangerous?' post). No local pack. Pest-company blogs rank, so a post linking to the Florence spider-prevention money page fits.",
+   "gate": "topic-check exit 0 for 'brown recluse arizona' and 'arizona recluse spider'; 0 index.json titles or publish-log target_questions contain recluse; nothing in cannibalization.json; gsc-ranking-map has 1 query ('commercial brown recluse exterminator phoenix' -> /phoenix-az/pest-and-termite/spider-prevention, commercial service intent, different). ~25 templated June-July 2026 city spider posts carry a city-swapped FAQ H3 'How do I know if I have brown recluse spiders in my <city> home?' (identification sub-question, not their target; flagged for correction because it implies brown recluses live in AZ). Florence's last post was 07-15 (black widows/wolf spiders), different question.",
+   "information_gain": "Range fact that L. reclusa is not established in AZ (UC IPM 7468 range map: SE Nebraska-SW Ohio-Texas-N Georgia); L. arizonica most common AZ recluse (UA News, Cordes); UC IPM 5-trait recluse ID (6 eyes in 3 dyads etc.) and AZ look-alike table; bite odds (Cordes 10-20% necrosis; UC ~10%), MRSA misdiagnosis (29% in 11-center study) and multiple-lesion rule; UC IPM prevention steps; search table labeled searches only.",
+   "sources": [
+    "https://ipm.ucanr.edu/pdf/pestnotes/pnbrownrecluse.pdf",
+    "https://news.arizona.edu/news/5-things-you-might-not-know-about-brown-recluse"
+   ],
+   "word_count": 2014,
+   "internal_links": 12,
+   "images": [
+    "/images/photos/tech-pest-control.jpg",
+    "/images/photos/tech-treating-home.jpg"
+   ],
+   "h2": 9,
+   "faq": 6,
+   "impressions": 90,
+   "clicks": 0,
+   "position": 15.7
+  },
+  {
+   "date": "2026-12-13",
+   "slug": "what-is-a-giant-desert-centipede-what-apache-junction-homeowners-should-know-about-arizona-centipedes",
+   "city": "apache-junction-az",
+   "vertical": "pest-and-termite",
+   "sub_service": "pest-and-termite (general pest; no centipede sub-service)",
+   "target_question": "what is a giant desert centipede (giant desert centipede / desert centipede / arizona centipede / centipedes in arizona / are centipedes poisonous / centipede bite)",
+   "az_volume": 1000,
+   "queue_rank": null,
+   "source": "Live DataForSEO Google Ads search volume, location Arizona, pulled 2026-12-13: 'desert centipede' 1,000/mo, 'giant desert centipede' 1,000, 'are centipedes poisonous' 880, 'arizona centipede' 480, 'centipedes in arizona' 480, 'centipede bite' 480, 'giant centipede arizona' 110. 'house centipede' 1,600 not targeted (different species). blog-queue.json (11-08) exhausted; 'desert centipede' was the item kept for a later run on 12-12.",
+   "money_page_linked": "/apache-junction-az/pest-and-termite",
+   "striking_distance_linked": [
+    "/apache-junction-az/pest-and-termite (2,173 imp, pos 20.0, striking-distance.json 11-08)",
+    "/apache-junction-az/pest-and-termite/scorpion-control (332 imp, pos 20.4)",
+    "/gold-canyon-az/pest-and-termite (398 imp, pos 23.7)"
+   ],
+   "serp_type": "informational (live DataForSEO SERP 2026-12-13, 'giant desert centipede', Phoenix: AI overview + People Also Ask + species/fact pages, video, iNaturalist; no local pack). Post supports the AJ pest hub.",
+   "gate": "topic-check exit 0 for 'desert centipede'; 0 index.json titles or publish-log target_questions contain 'centipede'; nothing in cannibalization.json; gsc-ranking-map has 6 centipede queries, all commercial service intent ('centipede pest control phoenix az' etc. -> /phoenix-az/pest-and-termite), different intent. AJ's other recent posts: termite swarmers 11-17, tarantula hawk 11-25 (different questions).",
+   "information_gain": "Four-way look-alike table (S. heros vs S. polymorpha vs house centipede vs millipede, with risk column); pseudohead/rear-leg explanation (CSU) for which end bites; Poison Control first-aid + escalation table; prey-driven prevention tied to crickets/roaches; AJ desert-edge harborage list.",
+   "sources": [
+    "https://webdoc.agsci.colostate.edu/bspm/Chilopoda/DesertCentipede.pdf",
+    "https://www.poison.org/articles/are-centipede-stings-harmful-191",
+    "https://www.nps.gov/amis/learn/nature/myriapods.htm",
+    "https://mdc.mo.gov/discover-nature/field-guide/giant-redheaded-centipede"
+   ],
+   "word_count": 2186,
+   "internal_links": 12,
+   "images": [
+    "/images/photos/truck-superstitions.jpg",
+    "/images/photos/tech-outdoor-service.jpg"
+   ],
+   "h2": 9,
+   "faq": 6,
+   "impressions": 495,
+   "clicks": 0,
+   "position": 9.5
+  },
+  {
+   "date": "2026-12-14",
+   "slug": "what-is-a-velvet-ant-what-chandler-homeowners-should-know-about-cow-killer-wasps",
+   "city": "chandler-az",
+   "vertical": "pest-and-termite",
+   "sub_service": "bee-wasp-removal",
+   "target_question": "what is a velvet ant (velvet ant / velvet ants / cow killer / red velvet ant / velvet ant arizona / velvet ant sting)",
+   "az_volume": 1300,
+   "queue_rank": null,
+   "source": "Live DataForSEO Google Ads search volume, location Arizona, pulled 2026-12-14: 'velvet ant' 1,300/mo (Jul 2026 2,400, Dec 2025 590), 'velvet ants' 1,300, 'cow killer' 590, 'red velvet ant' 320, 'cow killer ant' 170, 'velvet ant arizona' 140, 'velvet ant sting' 70. blog-queue.json (11-08) exhausted. Rejected today: 'silverfish' 6,600 (topic-check exit 1, legacy /silverfish-pest-control owns it), 'pack rat' 2,900 (existing posts), 'paper wasp' 1,300 (40+ posts cover wasps), 'drywood termites' 320 (no drywood service in knowledge/).",
+   "money_page_linked": "/chandler-az/pest-and-termite/bee-wasp-removal",
+   "striking_distance_linked": [
+    "/chandler-az/pest-and-termite (4,661 imp, pos 23.6, striking-distance.json 11-08)",
+    "/san-tan-valley-az/pest-and-termite/bee-wasp-removal (393 imp, pos 19.1)"
+   ],
+   "serp_type": "informational (live DataForSEO SERP 2026-12-14, 'velvet ant', Phoenix: AI overview + knowledge graph + People Also Ask + images + short videos; no local pack). Post supports the Chandler bee/wasp money page.",
+   "gate": "topic-check exit 0 for 'velvet ant'; 0 index.json titles/slugs and 0 publish-log target_questions contain 'velvet'; nothing in gsc-ranking-map.json or cannibalization.json (12-14). Chandler's other stinging-insect posts: bumble/carpenter/honey bee 10-10, wasp nest removal 06-22 (different questions).",
+   "information_gain": "Velvet ant vs harvester ant vs fire ant ID table; female vs male sting table; sourced human first aid (VT) + 911 escalation and dog escalation (VCA); host-driven explanation of why they appear (ground-nesting bees/wasps on bare soil) with honest 'no spray keeps them away' guidance; real AZ month-by-month search table labeled as searches only.",
+   "sources": [
+    "https://citybugs.tamu.edu/factsheets/biting-stinging/wasps/ent-3004",
+    "https://pubs.ext.vt.edu/ENTO/ENTO-22/ENTO-22.html",
+    "https://mdc.mo.gov/discover-nature/field-guide/velvet-ants",
+    "https://www.usgs.gov/media/images/dasymutilla-gloriosa-right-side-2-cochise-co-az",
+    "https://vcahospitals.com/know-your-pet/first-aid-for-insect-stings-in-dogs"
+   ],
+   "word_count": 2185,
+   "internal_links": 11,
+   "images": [
+    "/images/photos/tech-backyard-service.jpg",
+    "/images/photos/tech-spraying-early.jpg"
+   ],
+   "h2": 9,
+   "faq": 6,
+   "impressions": 277,
+   "clicks": 0,
+   "position": 27.7
+  },
+  {
+   "date": "2026-12-15",
+   "slug": "what-is-a-crane-fly-what-mesa-homeowners-should-know-about-the-giant-mosquitoes-of-late-winter",
+   "city": "mesa-az",
+   "vertical": "pest-and-termite",
+   "sub_service": "mosquito-control",
+   "target_question": "what is a crane fly (crane fly / crane flies / mosquito hawk / do crane flies bite)",
+   "az_volume": 2900,
+   "queue_rank": null,
+   "source": "Live DataForSEO Google Ads search volume, location Arizona, pulled 2026-12-15: 'crane fly' 2,900/mo (Mar 2026 12,100, Feb 8,100, Dec 2025 720), 'crane flies' 2,900, 'mosquito hawk' 1,300 (Mar 5,400). blog-queue.json (11-08) exhausted. Rejected today: 'purslane' 1,600 (summer weed, mostly edible/recipe intent), 'spurge' 320 and 'sow thistle' 140 (lower demand; keep for spring), 'poa annua' 90, 'henbit' 70.",
+   "money_page_linked": "/mesa-az/pest-and-termite/mosquito-control",
+   "striking_distance_linked": [
+    "/mesa-az/pest-and-termite (striking-distance.json 11-08: 255,419 imp, pos 8.4)",
+    "/mesa-az/pest-and-termite/mosquito-control (1,099 imp, pos 20.9; cannibalization.json 12-14 'mosquito control mesa' money page 17.3)"
+   ],
+   "serp_type": "informational (live DataForSEO SERP 2026-12-15, 'crane fly', Phoenix: AI overview + People Also Ask + perspectives + short videos; no local pack; a pest control company's pest library ranks #1). Post supports the Mesa mosquito money page.",
+   "gate": "topic-check exit 0 for 'crane fly' and 'mosquito hawk'; 0 index.json titles/slugs and 0 publish-log target_questions contain 'crane'; nothing in gsc-ranking-map.json or cannibalization.json (12-14). Mesa mosquito posts answer different questions (how to stop mosquitoes, repellents, fruit mosquitoes).",
+   "information_gain": "Crane fly vs mosquito ID table; Arizona month-by-month search table labeled as searches only; UA biologist's rain-driven emergence explanation (Tucson 2020, dry 2018); honest 'don't spray, wait it out' guidance with porch-light and watering tips; Mesa neighborhood moisture reasoning stated as inference, not a count.",
+   "sources": [
+    "https://news.arizona.edu/news/whats-all-crane-flies",
+    "https://blogs.ifas.ufl.edu/escambiaco/2024/03/13/weekly-what-is-it-crane-flies/",
+    "https://mdc.mo.gov/discover-nature/field-guide/crane-flies"
+   ],
+   "word_count": 1967,
+   "internal_links": 11,
+   "images": [
+    "/images/photos/truck-superstitions.jpg",
+    "/images/photos/tech-outdoor-service.jpg"
+   ],
+   "h2": 10,
+   "faq": 6,
+   "impressions": 449,
+   "clicks": 0,
+   "position": 23.1
+  },
+  {
+   "date": "2026-12-16",
+   "slug": "what-are-carpet-beetles-what-tempe-homeowners-should-know-about-the-larvae-in-closets-and-rugs",
+   "city": "tempe-az",
+   "vertical": "pest-and-termite",
+   "sub_service": "general-pest",
+   "target_question": "what are carpet beetles (carpet beetles / how to get rid of carpet beetles / what do carpet beetles look like / do carpet beetles bite)",
+   "az_volume": 6600,
+   "queue_rank": null,
+   "source": "Live DataForSEO Google Ads search volume, location Arizona, pulled 2026-12-16: 'carpet beetles' 6,600/mo (Jun 2026 12,100, Dec 2025 2,400, Nov 2026 2,900), 'how to get rid of carpet beetles' 880, 'what do carpet beetles look like' 140. blog-queue.json (11-08) exhausted: unused items failed the gate ('how to get rid of ants in the house' topic-check exit 1; 'how long does a scorpion sting last' near-variant of the Avondale + Tempe scorpion-sting posts; 'what are pack rats' existing posts). Also rejected today: 'yellow jackets' 12,100 (sports-team intent), 'german cockroach' 2,400 (topic-check exit 1, Mesa post), 'house centipede' 1,600 (overlaps 12-13 centipede post), 'fungus gnats' 1,600 (houseplant intent; kept for later), 'silverleaf nightshade' 480 (summer weed).",
+   "money_page_linked": "/tempe-az/pest-and-termite",
+   "striking_distance_linked": [
+    "/tempe-az/pest-and-termite/bed-bug-treatment (striking-distance.json 11-08: 1,106 imp, pos 10.0)"
+   ],
+   "serp_type": "informational (live DataForSEO SERP 2026-12-16, 'carpet beetles', Phoenix mobile: knowledge graph + People Also Ask + perspectives; organic = pest-control company libraries/blogs; no local pack). Pest-company content ranks, so a post linking the Tempe pest hub fits.",
+   "gate": "topic-check exit 0 for 'carpet beetles'; 0 index.json titles/slugs and 0 publish-log target_questions contain 'carpet'; no 'carpet' query in gsc-ranking-map.json or cannibalization.json (12-14). Only prior mention is one row of the Phoenix bed-bug guide's look-alike table (linked).",
+   "information_gain": "Carpet beetle larva vs bed bug comparison table for a rental-heavy city; three-species ID table; Arizona month-by-month search table labeled as searches only; carpet beetle dermatitis explained (Penn State) instead of the 'they bite' myth; nests-as-source tie to rodent exclusion.",
+   "sources": [
+    "https://ipm.ucanr.edu/home-and-landscape/carpet-beetles/",
+    "https://extension.psu.edu/carpet-beetle-dermatitis"
+   ],
+   "word_count": 1886,
+   "internal_links": 12,
+   "images": [
+    "/images/photos/tech-residential-service.jpg",
+    "/images/photos/tech-treating-home.jpg"
+   ],
+   "h2": 10,
+   "faq": 6,
+   "impressions": 803,
+   "clicks": 0,
+   "position": 21.7
+  },
+  {
+   "date": "2026-12-17",
+   "slug": "/blog/what-do-termite-droppings-look-like-what-maricopa-homeowners-should-know-about-frass-pellets-and-sawdust",
+   "city": "maricopa-az",
+   "vertical": "pest-and-termite",
+   "sub_service": "termite-treatment",
+   "target_question": "what do termite droppings look like (termite droppings / termite frass / termite poop)",
+   "az_volume": "'termite droppings' 210/mo (CPC $20.67), 'termite frass' 170, 'termite poop' 170, 'what do termite droppings look like' 70, 'drywood termite droppings' 50 (~670/mo cluster, flat year-round); related 'drywood termites' 320 (CPC $53.59). Live DataForSEO Google Ads volume, Arizona, 2026-12-17.",
+   "queue_rank": "none (blog-queue.json from 11-08 is used up; every unused item fails the gate)",
+   "source": "live DataForSEO via Zapier 2026-12-17",
+   "money_page_linked": "/maricopa-az/pest-and-termite/termite-treatment",
+   "striking_distance_linked": [
+    "/maricopa-az/pest-and-termite (striking-distance.json 11-08: 2,815 imp, pos 20.2)"
+   ],
+   "serp_type": "informational with commercial pull (live DataForSEO SERP 2026-12-17, 'termite droppings', Phoenix mobile: AI Overview + People Also Ask + images + short videos + local pack; organic = pest-company guides (Orkin, Terminix, Western Exterminator) + Reddit). Pest-company content ranks and a local pack shows, so a post feeding the Maricopa termite page fits.",
+   "gate": "topic-check exit 0 for 'termite droppings', 'termite frass', 'termite pellets'; 0 index.json titles and 0 publish-log target_questions contain dropping/frass/pellet/poop; no such query in gsc-ranking-map.json or cannibalization.json (12-14). Existing Maricopa termite post targets swarming season (different SERP); STV post targets mud tubes (linked).",
+   "information_gain": "Arizona drywood species named and placed by elevation (UA AZ1369: light western drywood Phoenix-to-Tucson below 4,000 ft); look-alike table (sawdust, beetle powder, carpet beetle skins, rodent droppings, haboob grit); drywood vs subterranean sign table; UC IPM clean-and-recheck activity test; why a soil treatment doesn't reach drywood termites.",
+   "sources": [
+    "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1369.pdf",
+    "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7440.html",
+    "https://extension.msstate.edu/newsletters/bugs-eye-view/2020/drywood-termite-fecal-pellets-vol-6-no-21"
+   ],
+   "word_count": 1930,
+   "internal_links": 12,
+   "images": [
+    "/images/photos/tech-pretreat-framing.jpg",
+    "/images/photos/tech-residential-service.jpg"
+   ],
+   "h2": 10,
+   "faq": 6,
+   "impressions": 0,
+   "clicks": 0,
+   "position": null
+  },
+  {
+   "date": "2026-12-18",
+   "slug": "/blog/what-are-pantry-moths-what-gilbert-homeowners-should-know-about-indian-meal-moths-in-the-kitchen",
+   "city": "gilbert-az",
+   "vertical": "pest-and-termite",
+   "sub_service": "general pest (rodent-exclusion / roach-elimination for co-occurring pests)",
+   "target_question": "what are pantry moths (pantry moths / indian meal moth / moths in pantry)",
+   "az_volume": "'pantry moths' 480/mo (Aug 880, Sep 720), 'moths in pantry' 480, 'grain moths' 480, 'indian meal moth' 210 (CPC $2.01), 'how to get rid of pantry moths' 50. Live DataForSEO Google Ads volume, Arizona, 2026-12-18. Rejected: fungus gnats 1,600 (houseplant intent, no service fit), box elder bugs 1,300.",
+   "queue_rank": "none (blog-queue.json from 11-08 is used up)",
+   "source": "live DataForSEO via Zapier 2026-12-18",
+   "money_page_linked": "/gilbert-az/pest-and-termite",
+   "striking_distance_linked": [
+    "/gilbert-az/pest-and-termite/rodent-exclusion (striking-distance.json 11-08: 603 imp, pos 20.6)"
+   ],
+   "serp_type": "informational (live DataForSEO SERP 2026-12-18, 'pantry moths', Phoenix: AI Overview + PAA + knowledge graph + products; organic = pest-company city guides (Florida Pest Control, San Mateo, Greensboro) + how-to guides; no local pack).",
+   "gate": "topic-check exit 0 for 'pantry moths', 'indian meal moth', 'what are pantry moths'; 0 index.json titles/slugs and 0 publish-log target_questions contain moth/pantry/weevil; no such query in gsc-ranking-map.json or cannibalization.json (12-14). Carpet beetles (Tempe, fabric pests) is a different SERP and is linked.",
+   "information_gain": "Honest scope: UC IPM says insecticides are not recommended for pantry pests, so the post is a cleanup protocol, with pest service positioned only for misidentification and co-occurring rodents/roaches/ants. Look-alike table (pantry moth vs flour/grain/drugstore beetles vs clothes moths vs rodents), UKY freeze/heat numbers, pheromone traps catch males only.",
+   "sources": [
+    "https://ipm.ucanr.edu/home-and-landscape/pantry-pests/",
+    "https://entomology.mgcafe.uky.edu/ef612"
+   ],
+   "word_count": 1940,
+   "internal_links": 11,
+   "images": [
+    "/images/photos/crew-on-site.jpg",
+    "/images/photos/tech-spraying-early.jpg"
+   ],
+   "h2": 10,
+   "faq": 6,
+   "impressions": 0,
+   "clicks": 0,
+   "position": null
+  },
+  {
+   "date": "2026-12-19",
+   "slug": "/blog/what-are-springtails-what-casa-grande-homeowners-should-know-about-the-tiny-jumping-bugs-in-sinks-and-pools",
+   "city": "casa-grande-az",
+   "vertical": "pest-and-termite",
+   "sub_service": "general pest (moisture pests; roach-elimination / termite-treatment linked for look-alikes)",
+   "target_question": "what are springtails (springtails / springtail bugs / springtails in house)",
+   "az_volume": "'springtails' 2,400/mo (Mar 3,600, Jun/Sep 2,900, Nov 1,600; CPC $0.86, confirmed by live DataForSEO re-pull 2026-12-20), 'what are springtails' 90. Live DataForSEO Google Ads volume, Arizona, 2026-12-19. Rejected: silverfish 6,600 (gate FAIL: /silverfish-pest-control owns it), stink bugs 2,400 (Maricopa post exists), drain flies 1,600 (Tucson fruit/drain fly post owns it), house centipede 1,600 (too close to the AJ desert centipede post), ground squirrels 1,300 (no service).",
+   "queue_rank": "none (blog-queue.json from 11-08 is used up)",
+   "source": "live DataForSEO via Zapier 2026-12-19",
+   "money_page_linked": "/casa-grande-az/pest-and-termite",
+   "striking_distance_linked": [
+    "/casa-grande-az (striking-distance.json 11-08: pos 19.5)",
+    "/casa-grande-az/pest-and-termite/termite-treatment (striking-distance.json 11-08: pos 22.5)"
+   ],
+   "serp_type": "informational (live DataForSEO SERP 2026-12-19, 'springtails', Phoenix: AI Overview + PAA + perspectives + knowledge graph + images; organic = extension/ID guides + pest-company city guides (Schendel, Katy, Nevada, Plano); no local pack).",
+   "gate": "topic-check exit 0 for 'springtails'; 0 index.json titles/slugs and 0 publish-log target_questions contain springtail; no such query in gsc-ranking-map.json or cannibalization.json (12-14). Look-alike posts (carpet beetles Tempe, fruit/drain flies Tucson, pill bugs Gilbert, termite tubes STV) are different SERPs and are linked.",
+   "information_gain": "Honest scope: UC IPM says insecticide sprays are generally not recommended for springtails; post is a moisture-fix protocol with professional foundation treatment positioned as a supplement. Look-alike table (springtails vs fleas vs carpet beetle larvae vs drain flies vs termite swarmers), AZ search-seasonality table labeled as searches only, Penn State new-construction wall moisture note, pool guidance.",
+   "sources": [
+    "https://ipm.ucanr.edu/home-and-landscape/springtails/",
+    "https://extension.psu.edu/springtails"
+   ],
+   "word_count": 1903,
+   "internal_links": 11,
+   "images": [
+    "/images/photos/tech-residential-service.jpg",
+    "/images/photos/tech-backyard-service.jpg"
+   ],
+   "h2": 10,
+   "faq": 6,
+   "impressions": 0,
+   "clicks": 0,
+   "position": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "/blog/what-are-clover-mites-what-san-tan-valley-homeowners-should-know-about-the-tiny-red-bugs-on-windowsills",
+   "city": "san-tan-valley-az",
+   "vertical": "pest-and-termite",
+   "sub_service": "general pest (cool-season nuisance mites; post-emergent weed treatment linked for the foundation strip)",
+   "target_question": "what are clover mites (clover mites / tiny red bugs on windowsill / clover mites in house)",
+   "az_volume": "'clover mites' 720/mo (Mar 1,900, Apr 1,000, Feb 880, May 720; CPC $4.07, competition LOW). Live DataForSEO Google Ads volume, Arizona, 2026-12-20. Rejected: german cockroach 2,400 (topic-check FAIL: Mesa German cockroach post owns it), termite inspection 2,900 (topic-check FAIL: already split across / + money pages), carpenter ants 1,600 / flying ants 1,300 (not a fit for a cool-season run; existing ant coverage), pseudoscorpion 720 (no CPC, curiosity), fungus gnats 1,600 (rejected 12-18, houseplant problem).",
+   "queue_rank": "none (blog-queue.json from 11-08 is used up)",
+   "source": "live DataForSEO via Zapier 2026-12-20",
+   "money_page_linked": "/san-tan-valley-az/pest-and-termite",
+   "striking_distance_linked": [
+    "/san-tan-valley-az (striking-distance.json 11-08: pos 17.0)",
+    "/san-tan-valley-az/pest-and-termite/scorpion-control (striking-distance.json 11-08: pos 21.6)"
+   ],
+   "serp_type": "informational (live DataForSEO SERP 2026-12-20, 'clover mites', Phoenix: AI Overview + PAA + perspectives + knowledge graph + video + images; organic = extension guides (UKY, Clemson, Ohioline, Penn State-type) + pest-company guides; no local pack).",
+   "gate": "topic-check exit 0 for 'clover mites'; 0 index.json titles/slugs and 0 publish-log target_questions contain 'clover mite'; no clover-mite query in gsc-ranking-map.json or cannibalization.json (12-14). Queen Creek 'clover in a lawn' post is a weed SERP (bur clover), different search; linked, not competing.",
+   "information_gain": "Arizona timing derived from Texas A&M's 50-80F activity / >85F dormancy range (cool-season pest in the Valley, fades by June); AZ monthly search-seasonality table labeled searches only; red-bug look-alike table (clover vs spider mite vs giant red velvet mite vs chigger vs carpet beetle larva); both extension strip widths (6-24 in Penn State, 3-5 ft Texas A&M); honest scope: vacuum + strip first, no indoor sprays (Penn State), foundation treatment only for persistent numbers.",
+   "sources": [
+    "https://extension.psu.edu/clover-mites",
+    "https://citybugs.tamu.edu/2024/03/27/clover-mites-tiny-creatures-big-impact/"
+   ],
+   "word_count": 2000,
+   "internal_links": 12,
+   "images": [
+    "/images/photos/tech-treating-home.jpg",
+    "/images/photos/tech-outdoor-service.jpg"
+   ],
+   "h2": 10,
+   "faq": 6,
+   "impressions": 0,
+   "clicks": 0,
+   "position": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "/blog/what-are-drywood-termites-what-chandler-homeowners-should-know-about-termites-that-live-inside-the-wood",
+   "city": "chandler-az",
+   "vertical": "pest-and-termite",
+   "sub_service": "termite-treatment (drywood termites; localized/spot treatment)",
+   "target_question": "what are drywood termites (drywood termites / drywood termite / signs of drywood termites / drywood termite treatment)",
+   "az_volume": "'drywood termites' 320/mo and 'drywood termite' 320/mo (Oct 480, Sep 480, Jul 480, Aug 390; CPC $53.59, competition LOW); 'drywood termite treatment' 40/mo, CPC $4.28. Live DataForSEO Google Ads volume, Arizona, 2026-12-21. Rejected: brown widow spider 1,600 (no CPC; existing city black widow/spider coverage), dandelions 5,400 (CPC $0.34; not an Arizona desert-lawn problem), poa annua / annual bluegrass 90 (no CPC, low volume).",
+   "queue_rank": "none (blog-queue.json from 11-08 is used up)",
+   "source": "live DataForSEO via Zapier 2026-12-21",
+   "money_page_linked": "/chandler-az/pest-and-termite/termite-treatment",
+   "striking_distance_linked": [
+    "/chandler-az/pest-and-termite (striking-distance.json 11-08: pos 23.6)",
+    "/chandler-az/pest-and-termite/rodent-exclusion (striking-distance.json 11-08: pos 24.7)"
+   ],
+   "serp_type": "informational (live DataForSEO SERP 2026-12-21, 'drywood termites', Phoenix: AI Overview + PAA + images + related searches; organic = UC IPM, PestWorld, pest-company identification/treatment guides; no local pack).",
+   "gate": "topic-check exit 0 for 'drywood termites' and 'what are drywood termites'; 0 index.json titles/slugs and 0 publish-log target_questions contain 'drywood'; no drywood query in gsc-ranking-map.json or cannibalization.json (12-21). Maricopa termite-droppings post (frass/pellets) is a different search; linked, not competing.",
+   "information_gain": "The two Arizona drywood species from UA AZ1369 (light western Marginitermes hubbardi in the low desert Phoenix-Tucson, below 4,000 ft; dark western Incisitermes minor at higher elevations), their swarm timing not tied to monsoon rain, drywood vs subterranean table, UC IPM whole-structure vs localized treatment table with trade-offs, honest scope (spot treatment when activity is confined; say so when it is not), orange-oil efficacy caveat.",
+   "sources": [
+    "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1369.pdf",
+    "https://ipm.ucanr.edu/home-and-landscape/drywood-termites/"
+   ],
+   "word_count": 2180,
+   "internal_links": 12,
+   "images": [
+    "/images/photos/tech-pretreat-framing.jpg",
+    "/images/photos/tech-detail-work.jpg"
+   ],
+   "h2": 11,
+   "faq": 6,
+   "impressions": 0,
+   "clicks": 0,
+   "position": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "/blog/what-does-mouse-poop-look-like-what-gilbert-homeowners-should-know-about-mouse-rat-and-roach-droppings",
+   "city": "gilbert-az",
+   "vertical": "pest-and-termite",
+   "sub_service": "rodent-exclusion (mouse / rat / roach dropping identification)",
+   "target_question": "what does mouse poop look like (mouse poop / mouse droppings / what do mouse droppings look like / rat poop vs mouse poop)",
+   "az_volume": "'mouse poop' 590/mo (Oct 880, May 880; CPC $23.04), 'mouse droppings' 320 (CPC $4.58), 'what do mouse droppings look like' 260, 'rat poop vs mouse poop' 260, 'rat droppings' 260. Live DataForSEO Google Ads volume, Arizona, 2026-12-22. Rejected: jumping spider 8,100 (CPC $0.31, no service intent), mud dauber / paper wasp 1,300 (CPC under $1, summer), roach eggs 1,000 (CPC $0.51), termite larvae 210 and termite wings 390 (close to existing swarmer posts).",
+   "queue_rank": "none (blog-queue.json from 11-08 is used up)",
+   "source": "live DataForSEO via Zapier 2026-12-22",
+   "money_page_linked": "/gilbert-az/pest-and-termite/rodent-exclusion",
+   "striking_distance_linked": [
+    "/gilbert-az/pest-and-termite/rodent-exclusion (striking-distance.json 11-08: pos 20.6)",
+    "/chandler-az/pest-and-termite/rodent-exclusion (striking-distance.json 11-08: pos 24.7)"
+   ],
+   "serp_type": "informational (live DataForSEO SERP 2026-12-22, 'mouse poop', Phoenix, top 10 items: organic = CDC-style cleanup page, Nebraska Extension, pest-company identification guides, Reddit; only organic items were extracted, so AI Overview / PAA / local pack presence was not recorded).",
+   "gate": "topic-check exit 0 for 'mouse poop', 'mouse droppings', 'what do mouse droppings look like', 'rat poop vs mouse poop'. Mesa 'how to get rid of mice' post (removal) has a one-line dropping mention; now links here. No matching GSC/cannibalization query.",
+   "information_gain": "Side-by-side ruler test for mouse vs rat vs roach (UA sizes + Cornell ridges); CDC 5-minute vs UA 15-minute soak times shown together; Arizona hantavirus counts by year with the house mouse vs deer mouse distinction (UA AZ2158); clean-and-recheck activity test.",
+   "sources": [
+    "https://extension.arizona.edu/sites/extension.arizona.edu/files/attachment/commensalrodents.pdf",
+    "https://extension.arizona.edu/publication/hantavirus-and-disease-prevention",
+    "https://www.cdc.gov/healthy-pets/rodent-control/clean-up.html",
+    "https://www.cdc.gov/hantavirus/about/index.html",
+    "https://ipm.ucanr.edu/home-and-landscape/house-mouse/",
+    "https://ipm.ucanr.edu/home-and-landscape/rats/",
+    "https://blogs.cornell.edu/nysipm/?p=470"
+   ],
+   "word_count": 1870,
+   "internal_links": 11,
+   "images": [
+    "/images/photos/tech-service-action.jpg",
+    "/images/photos/tech-outdoor-service.jpg"
+   ],
+   "h2": 10,
+   "faq": 6,
+   "impressions": 0,
+   "clicks": 0,
+   "position": null
+  },
+  {
+   "date": "2026-12-23",
+   "slug": "/blog/what-are-africanized-bees-what-apache-junction-homeowners-should-know-about-killer-bees-swarms-and-hives",
+   "city": "apache-junction-az",
+   "vertical": "pest-and-termite",
+   "sub_service": "bee-wasp-removal (Africanized honey bees: swarm vs hive, attack response, bee-proofing)",
+   "target_question": "what are africanized bees (africanized bees / killer bees / africanized honey bee / killer bees arizona)",
+   "az_volume": "'africanized bees' 1,900/mo, 'killer bees' 1,900, 'africanized honey bee' 1,900 (Google groups these three: identical volume, CPC $11.01, Apr 2026 4,400, Nov 2026 1,300); 'killer bees arizona' 480; 'bee swarm' 320 (CPC $7.08). Live DataForSEO Google Ads volume, Arizona, 2026-12-23. Rejected: millipedes 3,600 (no CPC), weevils 2,900 (CPC $0.04), cellar spider 1,900 (no CPC), boxelder bugs 1,300 (CPC $0.69), american cockroach 1,000 (CPC $1.48, close to existing roach guides), puncturevine 720 (San Tan Valley goathead post covers the same plant).",
+   "queue_rank": "none (blog-queue.json from 11-08 is used up)",
+   "source": "live DataForSEO via Zapier 2026-12-23",
+   "money_page_linked": "/apache-junction-az/pest-and-termite/bee-wasp-removal",
+   "striking_distance_linked": [
+    "/apache-junction-az/pest-and-termite/bee-wasp-removal (gsc-ranking-map 11-08: 'bee removal apache junction' 13.6, 'bee removal apache junction az' 14.8)",
+    "/san-tan-valley-az/pest-and-termite/bee-wasp-removal (striking-distance.json 11-08)"
+   ],
+   "serp_type": "informational (live DataForSEO SERP 2026-12-23, 'africanized bees', Phoenix: AI Overview, organic, People Also Ask, short videos, product considerations, knowledge graph; extension, university and government guides; no local pack). AI Overview citations were not returned by the pull.",
+   "gate": "topic-check exit 0 for 'africanized bees', 'killer bees', 'africanized honey bee', 'bee swarm'. No matching GSC or cannibalization query. Two older Apache Junction bee-removal posts mention Africanized bees but target removal; this one links to one of them through related posts and sends removal intent to the money page.",
+   "information_gain": "Swarm-vs-colony decision table with an action per sighting; Apache Junction nest sites mapped from the USDA Tucson bee lab list (mobile home skirts, meter boxes, junk piles); 1/8-inch sealing in winter tied to Arizona's April search peak.",
+   "sources": [
+    "https://extension.arizona.edu/sites/default/files/2024-08/az1846-2020.pdf",
+    "https://www.ars.usda.gov/pacific-west-area/tucson-az/carl-hayden-bee-research-center/docs/africanized-honey-bees/africanized-honey-bees-overview/",
+    "https://ipm.ucanr.edu/home-and-landscape/bee-and-wasp-stings/"
+   ],
+   "word_count": 1940,
+   "internal_links": 10,
+   "images": [
+    "/images/photos/tech-residential-service.jpg",
+    "/images/photos/tech-outdoor-service.jpg"
+   ],
+   "h2": 9,
+   "faq": 6,
+   "impressions": 0,
+   "clicks": 0,
+   "position": null
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "/blog/are-there-ticks-in-arizona-what-mesa-homeowners-should-know-about-brown-dog-ticks-in-homes-and-yards",
+   "city": "mesa-az",
+   "vertical": "pest-and-termite",
+   "sub_service": "general pest (brown dog ticks; no tick sub-service page)",
+   "target_question": "are there ticks in arizona (ticks in arizona / does arizona have ticks / brown dog tick)",
+   "az_volume": "'ticks in arizona' 1,000/mo (May 2,400, Jan 390, CPC $2.21), 'are there ticks in arizona' 720, 'brown dog tick' 480, 'does arizona have ticks' 170, 'how to get rid of ticks in house' 140; related 'tick exterminator' 70 (CPC $51.15). Live DataForSEO Google Ads volume, Arizona, 2026-12-24. Rejected: palo verde beetle 8,100 (no CPC), fleas 5,400 (CPC $1.03), gophers 2,900 (CPC $1.78), orb weaver 2,400 (AZ-specific term only 210), rat poop 720 (Gilbert droppings post covers it).",
+   "queue_rank": "none (blog-queue.json from 11-08 is used up)",
+   "source": "live DataForSEO via Zapier 2026-12-24",
+   "money_page_linked": "/mesa-az/pest-and-termite",
+   "striking_distance_linked": [
+    "/mesa-az/pest-and-termite (striking-distance.json 11-08: 8.4)",
+    "/chandler-az/pest-and-termite (23.6)",
+    "/mesa-az (12.4)"
+   ],
+   "serp_type": "informational (live DataForSEO SERP 2026-12-24, 'ticks in arizona', Phoenix: AI Overview, images, organic, People Also Ask, short videos; county, UA Extension, ADHS and guide pages; one pest-company page; no local pack). AI Overview citations were not returned by the pull.",
+   "gate": "topic-check exit 0 for 'ticks in arizona', 'tick bite', 'ticks on dogs'. 'tick control' (service intent) is already split in Sahuarita/Tucson, so this post does not target it. No existing tick post.",
+   "information_gain": "Species-by-likelihood table for a Mesa home; brown dog ticks have not been seen questing in Arizona, so kennels and loose dogs matter more than trails; who-does-what plan for dog, house and yard; monthly Arizona search curve.",
+   "sources": [
+    "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1769-2024.pdf",
+    "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1871-2021.pdf",
+    "https://extension.arizona.edu/sites/default/files/attachment/ticks.pdf",
+    "https://www.cdc.gov/ticks/about/where-ticks-live.html",
+    "https://www.cdc.gov/rocky-mountain-spotted-fever/about/index.html"
+   ],
+   "word_count": 2018,
+   "internal_links": 10,
+   "images": [
+    "/images/photos/tech-residential-service.jpg",
+    "/images/photos/tech-backyard-service.jpg"
+   ],
+   "h2": 9,
+   "faq": 6,
+   "impressions": 0,
+   "clicks": 0,
+   "position": null
+  },
+  {
+   "date": "2026-12-25",
+   "slug": "what-does-a-termite-queen-look-like-what-casa-grande-homeowners-should-know-about-queens-eggs-and-larvae",
+   "city": "casa-grande-az",
+   "vertical": "pest-and-termite",
+   "sub_service": "termite-treatment (termite queen, eggs and larvae identification)",
+   "target_question": "what does a termite queen look like (termite queen / queen termite / termite larvae / termite eggs)",
+   "az_volume": "'termite queen' / 'queen termite' 480/mo (Dec 2025 1,000, Oct 2026 720, CPC $11.98), 'termite larvae' 210 (CPC $33.91), 'termite nest' 210, 'termite eggs' 110, 'termite king' 90. Live DataForSEO Google Ads volume, Arizona, 2026-12-25. Rejected: pack rat 2,900 (topic-check FAIL: the Tucson rodent post covers it, so that post was improved instead), bed bug heat treatment 1,300 (Phoenix bed bug page owns it), yellow jackets 12,100 (/yellow-jackets-pest-control exists; term is ambiguous), subterranean termites 720 (owned), sewer roaches 1,000 (Tucson post), assassin bug 1,900 (kissing bug post is close).",
+   "queue_rank": "none (blog-queue.json from 11-08 is used up)",
+   "source": "live DataForSEO via Zapier 2026-12-25",
+   "money_page_linked": "/casa-grande-az/pest-and-termite/termite-treatment",
+   "striking_distance_linked": [
+    "/casa-grande-az/pest-and-termite/termite-treatment (striking-distance.json 11-08: 22.5)"
+   ],
+   "serp_type": "informational (live DataForSEO SERP 2026-12-25, 'termite queen', Phoenix: AI Overview, organic, People Also Ask, videos; Orkin, Terminix, Cascade Pest guides and Wikipedia; no local pack). AI Overview citations were not returned by the pull.",
+   "gate": "topic-check exit 0 for 'what does a termite queen look like' and 'termite larvae'. 'termite queen' alone exits 1 only because the word 'queen' matches Queen Creek URLs; no post body used the phrase 'termite queen' more than once.",
+   "information_gain": "Who-you-are-looking-at table (queen, king, swarmer, worker, soldier) with the odds of seeing each in a house; why killing the queen fails with Arizona subterranean termites (several hundred backup egg layers per UA AZ1369); larva vs beetle grub check; colony timeline table.",
+   "sources": [
+    "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1369.pdf",
+    "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7415.html",
+    "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7418.html",
+    "https://extension.msstate.edu/insects/termites/termite-biology-eastern-subterranean-termites-and-formosan-termites"
+   ],
+   "word_count": 1879,
+   "internal_links": 11,
+   "images": [
+    "/images/photos/tech-pretreat-framing.jpg",
+    "/images/photos/tech-detail-work.jpg"
+   ],
+   "h2": 8,
+   "faq": 6,
+   "impressions": 0,
+   "clicks": 0,
+   "position": null
+  },
+  {
+   "date": "2026-12-26",
+   "slug": "what-is-spurge-weed-what-mesa-homeowners-should-know-about-the-flat-milky-sap-weed-in-gravel",
+   "city": "mesa-az",
+   "vertical": "weed-and-lawn-care",
+   "sub_service": "pre-emergent-weed-control (spurge; post-emergent linked)",
+   "target_question": "what is spurge weed (spurge weed / spotted spurge / prostrate spurge / what does spurge look like)",
+   "az_volume": "'spurge weed' 320/mo (Aug and Sep 2026 720, Oct 590, Jan and Feb 140; CPC $0.96), 'spurge' 320, 'spotted spurge' / 'prostrate spurge' 170, 'spurge weed killer' 70, 'spurge vs purslane' 50. Live DataForSEO Google Ads volume, Arizona, 2026-12-26. Rejected: hantavirus arizona 2,900 (health topic, no CPC, no service), crabgrass 880 (Maricopa post owns it), bed bug eggs 720 (Phoenix bed bug guide), rat vs mouse 590 (CPC $0.03, close to the 12-22 droppings post), oriental cockroach 480 (CPC $0.14), fire ants arizona 390 (many city pages own it), rats in attic 30 (Tucson posts own it).",
+   "queue_rank": "none (blog-queue.json from 11-08 is used up)",
+   "source": "live DataForSEO via Zapier 2026-12-26",
+   "money_page_linked": "/mesa-az/weed-and-lawn-care/pre-emergent-weed-control",
+   "striking_distance_linked": [
+    "/mesa-az/weed-and-lawn-care (striking-distance.json 11-08: 16.0)"
+   ],
+   "serp_type": "informational (live DataForSEO SERP 2026-12-26, 'spurge weed', Phoenix, depth 20: organic results are identification and control guides plus forum threads; no local pack in the items returned). The pull did not return AI Overview or People Also Ask details.",
+   "gate": "topic-check exit 0 for 'spurge weed'; no title contains spurge; no spurge query in gsc-ranking-map.json; existing posts mention it at most 6 times.",
+   "information_gain": "Mesa treatment calendar that joins UC soil-temperature timing, UA's two-application advice and the NWS Phoenix January normal high; sap-test comparison of spurge, purslane and goatheads; Arizona search demand by season.",
+   "sources": [
+    "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1572.pdf",
+    "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7445.html",
+    "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7461.html",
+    "https://www.weather.gov/media/psr/Climate/January2024Climate.pdf"
+   ],
+   "word_count": 1797,
+   "internal_links": 11,
+   "images": [
+    "/images/photos/tech-spraying-early.jpg",
+    "/images/photos/tech-wide-shot.jpg"
+   ],
+   "h2": 8,
+   "faq": 6,
+   "impressions": 0,
+   "clicks": 0,
+   "position": null
+  },
+  {
+   "date": "2026-12-27",
+   "slug": "brown-widow-spiders-in-arizona-what-gilbert-homeowners-should-know-about-telling-them-from-black-widows",
+   "city": "gilbert-az",
+   "vertical": "pest-and-termite",
+   "sub_service": "spider-prevention (brown widow vs black widow identification)",
+   "target_question": "are there brown widow spiders in arizona (brown widow spider / brown widow vs black widow / brown widow arizona / brown widow egg sac)",
+   "az_volume": "'brown widow spider' 1,600/mo (May, Jun, Aug 2026 2,400; Dec 2025 and Jan 2026 720; no CPC returned), 'brown widow arizona' 260, 'brown widow spider bite' 70, 'brown widow vs black widow' 50. Related service term 'spider exterminator' 590, CPC $27.31. Live DataForSEO Google Ads volume, Arizona, 2026-12-27. Rejected: wolf spider 12,100 and wolf spider arizona 1,900 (5 city posts already target it), palo verde beetle 8,100 (no CPC), silverfish 6,600 (/silverfish-pest-control owns it), drain flies / sewer flies 1,600 (Tucson and Mesa posts own it), roof rat 1,600 (many posts), mud daubers 1,300 (peaks May to July), gophers arizona 590 (CPC $9.23, but gophers are not in knowledge/services-truth.json).",
+   "queue_rank": "none (blog-queue.json from 11-08 is used up)",
+   "source": "live DataForSEO via Zapier 2026-12-27",
+   "money_page_linked": "/gilbert-az/pest-and-termite/spider-prevention",
+   "striking_distance_linked": [
+    "/phoenix-az/pest-and-termite/spider-prevention (striking-distance.json 11-08: 16.2; 'spider exterminator phoenix az' 19.5 in the live GSC feed 12-27)"
+   ],
+   "serp_type": "informational (live DataForSEO SERP 2026-12-27, 'brown widow spider', Phoenix, depth 20: AI Overview, organic, People Also Ask; UC Riverside, UF/IFAS, Clemson and Natural History Museum guides; no local pack). AI Overview citations were not returned by the pull.",
+   "gate": "topic-check exit 0 for 'brown widow spider'; the phrase appeared in no existing post; no brown widow query in the live 28-day GSC feed.",
+   "information_gain": "Counts of confirmed iNaturalist records (5 brown vs 615 western black widow in Maricopa County, 11 vs 2,620 statewide, read 2026-12-27), so a brown widow look-alike in Gilbert is more likely a young black widow; three-way ID table that includes the young black widow.",
+   "sources": [
+    "https://cisr.ucr.edu/invasive-species/brown-widow-spider",
+    "https://ipm.ucanr.edu/PMG/PESTNOTES/pn74149.html",
+    "https://aridspiders.nmsu.edu/taxonomic/entelegynes.html",
+    "https://aridspiders.nmsu.edu/spiders/venomous.html",
+    "https://www.inaturalist.org/taxa/47383-Latrodectus-geometricus"
+   ],
+   "word_count": 1703,
+   "internal_links": 11,
+   "images": [
+    "/images/photos/tech-backyard-service.jpg",
+    "/images/photos/tech-outdoor-service.jpg"
+   ],
+   "h2": 9,
+   "faq": 6,
    "impressions": 0,
    "clicks": 0,
    "position": null

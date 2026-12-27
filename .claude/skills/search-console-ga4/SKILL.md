@@ -23,8 +23,8 @@ description: Google Search Console + GA4 for getyourbucksworth.com — property 
   - `ga4-cities-28d.json`: visitor city (top 300)
 - GA4 property for the live site: `properties/538697254` ("buck 2026 analytics", stream
   `G-ZDL1V7HMVV`). Ignore the old properties (369427854 old WP site, 390450885 phoenix subdomain).
-- `seo-data/gsc-ranking-map.json`, `striking-distance.json`, `performance.json` are OLD (last 2026-11-08).
-  Use the Drive feed instead. The Zapier GA4 app has been broken since 2026-10-06; don't rely on it.
+- `seo-data/gsc-ranking-map.json`, `striking-distance.json`, `performance.json` hold a 90-day Search Console window
+  (refreshed 2026-12-27; check `generated` in each file). For anything newer use the Drive feed. The Zapier GA4 app has been broken since 2026-10-06; don't rely on it.
 - Google Ads/LSA data: `seo-data/ads-insights.json` (Viktor, every Monday) + Viktor's weekly review in Slack.
 - Property: `sc-domain:getyourbucksworth.com` (domain property). Live host is
   `https://www.getyourbucksworth.com` (the apex 301s to www). GA4 tag `G-ZDL1V7HMVV`.

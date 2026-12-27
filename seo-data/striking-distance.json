@@ -1,1211 +1,1209 @@
 {
- "generated": "2026-11-08T17:46:50.994136+00:00",
+ "generated": "2026-12-27T16:25:12.642419+00:00",
  "sources": {
-  "demand": "DataForSEO google_ads search_volume, Arizona,United States",
-  "questions": "DataForSEO Labs keyword_suggestions (US) re-measured with google_ads search_volume, Arizona,United States",
-  "gsc": "Search Console query+page 2026-08-08..2026-11-06"
+  "gsc": "Search Console 2026-09-26..2026-12-25"
  },
  "note": "money/city pages ranking 8-25 in GSC: new posts should link UP to these with descriptive anchors",
  "striking_distance_pages": [
   {
    "page": "/phoenix-az/pest-and-termite",
-   "impressions": 804372,
-   "clicks": 15,
-   "position": 15.4
+   "impressions": 835612,
+   "clicks": 11,
+   "position": 17.5
   },
   {
    "page": "/mesa-az/pest-and-termite",
-   "impressions": 255419,
-   "clicks": 9,
+   "impressions": 255187,
+   "clicks": 5,
    "position": 8.4
   },
   {
    "page": "/florence-az/pest-and-termite",
-   "impressions": 167794,
+   "impressions": 208183,
    "clicks": 6,
-   "position": 9.2
+   "position": 16.1
   },
   {
    "page": "/phoenix-az/plumbing-and-water-heaters/drain-cleaning",
-   "impressions": 28367,
+   "impressions": 24677,
    "clicks": 2,
-   "position": 20.1
+   "position": 19.9
   },
   {
    "page": "/mesa-az/plumbing-and-water-heaters",
-   "impressions": 12879,
+   "impressions": 11160,
    "clicks": 3,
-   "position": 23.8
-  },
-  {
-   "page": "/tucson-az/pest-and-termite",
-   "impressions": 6425,
-   "clicks": 11,
-   "position": 24.7
-  },
-  {
-   "page": "/chandler-az/pest-and-termite",
-   "impressions": 4661,
-   "clicks": 2,
-   "position": 23.6
+   "position": 22.3
   },
   {
    "page": "/chandler-az/plumbing-and-water-heaters",
-   "impressions": 4646,
+   "impressions": 4252,
    "clicks": 1,
-   "position": 20.8
+   "position": 22.3
   },
   {
-   "page": "/apache-junction-az/plumbing-and-water-heaters",
-   "impressions": 4321,
+   "page": "/surprise-az/pest-and-termite/bed-bug-treatment",
+   "impressions": 4182,
    "clicks": 1,
-   "position": 14.9
+   "position": 24.6
   },
   {
-   "page": "/gilbert-az/plumbing-and-water-heaters/water-heater-repair",
-   "impressions": 3946,
+   "page": "/green-valley-az",
+   "impressions": 3909,
+   "clicks": 4,
+   "position": 17.0
+  },
+  {
+   "page": "/scottsdale-az/plumbing-and-water-heaters/leak-detection-repair",
+   "impressions": 3522,
+   "clicks": 2,
+   "position": 20.4
+  },
+  {
+   "page": "/mesa-az/plumbing-and-water-heaters/drain-cleaning",
+   "impressions": 3438,
    "clicks": 0,
-   "position": 19.5
+   "position": 24.3
+  },
+  {
+   "page": "/scottsdale-az/plumbing-and-water-heaters/water-heater-installation",
+   "impressions": 3417,
+   "clicks": 0,
+   "position": 24.2
+  },
+  {
+   "page": "/sahuarita-az/weed-and-lawn-care",
+   "impressions": 3270,
+   "clicks": 9,
+   "position": 22.4
   },
   {
    "page": "/peoria-az/plumbing-and-water-heaters",
-   "impressions": 3730,
-   "clicks": 0,
-   "position": 15.4
+   "impressions": 3172,
+   "clicks": 1,
+   "position": 18.1
   },
   {
-   "page": "/marana-az/pest-and-termite",
-   "impressions": 3704,
+   "page": "/paradise-valley-az/pest-and-termite",
+   "impressions": 2808,
    "clicks": 0,
    "position": 14.7
   },
   {
-   "page": "/scottsdale-az/plumbing-and-water-heaters/leak-detection-repair",
-   "impressions": 3576,
-   "clicks": 2,
-   "position": 17.7
-  },
-  {
-   "page": "/sahuarita-az",
-   "impressions": 3547,
-   "clicks": 7,
-   "position": 13.3
-  },
-  {
-   "page": "/green-valley-az",
-   "impressions": 3528,
-   "clicks": 9,
-   "position": 16.5
-  },
-  {
-   "page": "/scottsdale-az/plumbing-and-water-heaters/water-heater-installation",
-   "impressions": 3491,
-   "clicks": 1,
-   "position": 20.6
-  },
-  {
-   "page": "/vail-az",
-   "impressions": 3409,
-   "clicks": 2,
-   "position": 23.1
-  },
-  {
-   "page": "/fountain-hills-az/air-conditioning-and-heating/ac-repair",
-   "impressions": 3406,
-   "clicks": 0,
-   "position": 23.5
-  },
-  {
-   "page": "/san-tan-valley-az",
-   "impressions": 3017,
-   "clicks": 13,
-   "position": 17.0
-  },
-  {
-   "page": "https://getyourbucksworth.com/ac-repair-in-gilbert-az-expert-help-for-your-hvac-system/",
-   "impressions": 2953,
-   "clicks": 0,
-   "position": 12.1
-  },
-  {
    "page": "/maricopa-az/pest-and-termite",
-   "impressions": 2815,
+   "impressions": 2736,
    "clicks": 0,
    "position": 20.2
   },
   {
-   "page": "/tempe-az/air-conditioning-and-heating",
-   "impressions": 2802,
-   "clicks": 0,
-   "position": 19.0
-  },
-  {
-   "page": "/paradise-valley-az/pest-and-termite",
-   "impressions": 2728,
-   "clicks": 0,
-   "position": 15.4
-  },
-  {
-   "page": "/tempe-az/plumbing-and-water-heaters/water-heater-repair",
-   "impressions": 2616,
-   "clicks": 0,
-   "position": 21.5
-  },
-  {
-   "page": "/queen-creek-az/plumbing-and-water-heaters",
-   "impressions": 2447,
-   "clicks": 0,
-   "position": 21.4
-  },
-  {
-   "page": "/mesa-az/plumbing-and-water-heaters/drain-cleaning",
-   "impressions": 2362,
-   "clicks": 0,
-   "position": 20.9
-  },
-  {
-   "page": "/green-valley-az/pest-and-termite",
-   "impressions": 2271,
-   "clicks": 0,
-   "position": 18.5
-  },
-  {
-   "page": "/apache-junction-az/pest-and-termite",
-   "impressions": 2173,
-   "clicks": 3,
-   "position": 20.0
-  },
-  {
-   "page": "/tempe-az/plumbing-and-water-heaters",
-   "impressions": 2133,
-   "clicks": 1,
-   "position": 21.4
-  },
-  {
-   "page": "/peoria-az/plumbing-and-water-heaters/leak-detection-repair",
-   "impressions": 2131,
-   "clicks": 0,
-   "position": 10.4
-  },
-  {
-   "page": "/scottsdale-az/pest-and-termite/scorpion-control",
-   "impressions": 2096,
-   "clicks": 2,
-   "position": 23.0
-  },
-  {
-   "page": "/apache-junction-az",
-   "impressions": 2073,
-   "clicks": 2,
-   "position": 11.0
-  },
-  {
-   "page": "/sahuarita-az/weed-and-lawn-care",
-   "impressions": 2006,
-   "clicks": 9,
-   "position": 17.0
-  },
-  {
-   "page": "/el-mirage-az",
-   "impressions": 1997,
-   "clicks": 0,
-   "position": 13.7
-  },
-  {
-   "page": "/tucson-az/pest-and-termite/scorpion-control",
-   "impressions": 1986,
-   "clicks": 7,
-   "position": 20.0
-  },
-  {
-   "page": "/tucson-az/pest-and-termite/rodent-exclusion",
-   "impressions": 1894,
-   "clicks": 4,
-   "position": 23.0
-  },
-  {
-   "page": "/marana-az",
-   "impressions": 1884,
-   "clicks": 2,
-   "position": 20.8
-  },
-  {
-   "page": "/phoenix-az/plumbing-and-water-heaters/sewer-line-services",
-   "impressions": 1848,
-   "clicks": 0,
-   "position": 24.9
-  },
-  {
-   "page": "/buckeye-az/plumbing-and-water-heaters/water-heater-repair",
-   "impressions": 1743,
-   "clicks": 0,
-   "position": 11.1
-  },
-  {
-   "page": "/scottsdale-az/air-conditioning-and-heating/ac-installation",
-   "impressions": 1729,
-   "clicks": 0,
-   "position": 24.5
-  },
-  {
-   "page": "/termite-warranty",
-   "impressions": 1715,
-   "clicks": 20,
-   "position": 16.5
-  },
-  {
-   "page": "/anthem-az/plumbing-and-water-heaters",
-   "impressions": 1700,
-   "clicks": 0,
-   "position": 15.3
-  },
-  {
-   "page": "/mesa-az/pest-and-termite/scorpion-control",
-   "impressions": 1619,
-   "clicks": 3,
-   "position": 22.2
-  },
-  {
-   "page": "/ahwatukee-az/air-conditioning-and-heating",
-   "impressions": 1604,
-   "clicks": 0,
-   "position": 16.4
-  },
-  {
-   "page": "/gilbert-az/pest-and-termite/scorpion-control",
-   "impressions": 1462,
-   "clicks": 6,
-   "position": 17.4
-  },
-  {
-   "page": "/scottsdale-az/plumbing-and-water-heaters/drain-cleaning",
-   "impressions": 1453,
-   "clicks": 0,
-   "position": 20.0
-  },
-  {
-   "page": "/gold-canyon-az",
-   "impressions": 1443,
-   "clicks": 0,
-   "position": 16.9
-  },
-  {
-   "page": "/peoria-az/plumbing-and-water-heaters/water-softener",
-   "impressions": 1435,
-   "clicks": 1,
-   "position": 17.3
-  },
-  {
-   "page": "/coolidge-az/air-conditioning-and-heating/ac-repair",
-   "impressions": 1419,
-   "clicks": 2,
-   "position": 13.4
-  },
-  {
-   "page": "/goodyear-az/pest-and-termite",
-   "impressions": 1389,
-   "clicks": 0,
-   "position": 13.1
-  },
-  {
-   "page": "/buckeye-az/plumbing-and-water-heaters/water-heater-installation",
-   "impressions": 1382,
-   "clicks": 0,
-   "position": 11.8
-  },
-  {
-   "page": "/buckeye-az/air-conditioning-and-heating",
-   "impressions": 1339,
-   "clicks": 1,
-   "position": 23.8
-  },
-  {
-   "page": "/goodyear-az/plumbing-and-water-heaters",
-   "impressions": 1321,
-   "clicks": 0,
-   "position": 20.3
-  },
-  {
-   "page": "/gilbert-az/plumbing-and-water-heaters/leak-detection-repair",
-   "impressions": 1315,
-   "clicks": 0,
-   "position": 15.1
-  },
-  {
-   "page": "/surprise-az",
-   "impressions": 1296,
-   "clicks": 1,
-   "position": 22.0
-  },
-  {
-   "page": "/scottsdale-az/plumbing-and-water-heaters/sewer-line-services",
-   "impressions": 1286,
-   "clicks": 1,
-   "position": 15.2
-  },
-  {
-   "page": "/peoria-az/plumbing-and-water-heaters/sewer-line-services",
-   "impressions": 1279,
-   "clicks": 0,
-   "position": 11.7
-  },
-  {
-   "page": "/tucson-az/pest-and-termite/bee-wasp-removal",
-   "impressions": 1257,
-   "clicks": 1,
-   "position": 17.3
-  },
-  {
-   "page": "/chandler-az/pest-and-termite/scorpion-control",
-   "impressions": 1253,
-   "clicks": 0,
-   "position": 19.5
-  },
-  {
-   "page": "/tempe-az/plumbing-and-water-heaters/leak-detection-repair",
-   "impressions": 1240,
-   "clicks": 2,
-   "position": 13.2
-  },
-  {
-   "page": "/coolidge-az",
-   "impressions": 1172,
-   "clicks": 0,
-   "position": 23.8
-  },
-  {
-   "page": "/fountain-hills-az/plumbing-and-water-heaters/sewer-line-services",
-   "impressions": 1169,
-   "clicks": 0,
-   "position": 8.1
-  },
-  {
-   "page": "/maricopa-az/air-conditioning-and-heating/ac-repair",
-   "impressions": 1168,
-   "clicks": 0,
-   "position": 19.3
-  },
-  {
-   "page": "/fountain-hills-az/air-conditioning-and-heating/ac-installation",
-   "impressions": 1158,
-   "clicks": 0,
-   "position": 22.6
-  },
-  {
-   "page": "/mesa-az/weed-and-lawn-care",
-   "impressions": 1143,
-   "clicks": 4,
-   "position": 16.0
-  },
-  {
-   "page": "/fountain-hills-az",
-   "impressions": 1113,
-   "clicks": 0,
-   "position": 24.3
-  },
-  {
-   "page": "/chandler-az/pest-and-termite/rodent-exclusion",
-   "impressions": 1108,
-   "clicks": 1,
-   "position": 24.7
-  },
-  {
-   "page": "/tempe-az/pest-and-termite/bed-bug-treatment",
-   "impressions": 1106,
-   "clicks": 0,
-   "position": 10.0
-  },
-  {
-   "page": "/mesa-az/pest-and-termite/mosquito-control",
-   "impressions": 1099,
-   "clicks": 0,
-   "position": 20.9
-  },
-  {
-   "page": "/surprise-az/air-conditioning-and-heating",
-   "impressions": 1080,
-   "clicks": 0,
-   "position": 22.9
-  },
-  {
-   "page": "/queen-creek-az/pest-and-termite/scorpion-control",
-   "impressions": 1042,
-   "clicks": 2,
-   "position": 19.9
-  },
-  {
-   "page": "/phoenix-az/pest-and-termite/spider-prevention",
-   "impressions": 974,
-   "clicks": 0,
-   "position": 16.2
-  },
-  {
-   "page": "/buckeye-az/plumbing-and-water-heaters/leak-detection-repair",
-   "impressions": 956,
-   "clicks": 2,
-   "position": 11.5
-  },
-  {
-   "page": "/casa-grande-az",
-   "impressions": 931,
-   "clicks": 1,
-   "position": 19.5
-  },
-  {
-   "page": "/marana-az/pest-and-termite/scorpion-control",
-   "impressions": 892,
-   "clicks": 3,
-   "position": 23.6
-  },
-  {
-   "page": "/catalina-foothills-az",
-   "impressions": 878,
-   "clicks": 0,
-   "position": 17.2
-  },
-  {
-   "page": "/laveen-az/air-conditioning-and-heating/ac-repair",
-   "impressions": 874,
-   "clicks": 0,
-   "position": 19.5
-  },
-  {
-   "page": "/coolidge-az/plumbing-and-water-heaters",
-   "impressions": 870,
-   "clicks": 0,
-   "position": 15.0
-  },
-  {
-   "page": "/litchfield-park-az",
-   "impressions": 846,
-   "clicks": 0,
-   "position": 18.8
-  },
-  {
-   "page": "/red-rock-az",
-   "impressions": 843,
-   "clicks": 3,
-   "position": 13.2
-  },
-  {
-   "page": "/goodyear-az",
-   "impressions": 839,
-   "clicks": 3,
-   "position": 16.3
-  },
-  {
-   "page": "/gilbert-az/plumbing-and-water-heaters/sewer-line-services",
-   "impressions": 822,
-   "clicks": 0,
-   "position": 13.2
-  },
-  {
-   "page": "/buckeye-az/plumbing-and-water-heaters/water-softener",
-   "impressions": 809,
-   "clicks": 0,
-   "position": 18.2
-  },
-  {
-   "page": "/anthem-az/plumbing-and-water-heaters/sewer-line-services",
-   "impressions": 801,
-   "clicks": 0,
-   "position": 12.5
-  },
-  {
-   "page": "/goodyear-az/plumbing-and-water-heaters/water-softener",
-   "impressions": 786,
-   "clicks": 0,
-   "position": 12.7
-  },
-  {
-   "page": "/phoenix-az/weed-and-lawn-care/gravel-rock-yard-maintenance",
-   "impressions": 778,
-   "clicks": 3,
-   "position": 20.4
-  },
-  {
-   "page": "/ahwatukee-az",
-   "impressions": 777,
-   "clicks": 0,
-   "position": 18.9
-  },
-  {
-   "page": "/phoenix-az",
-   "impressions": 770,
-   "clicks": 1,
-   "position": 12.5
-  },
-  {
-   "page": "/peoria-az/plumbing-and-water-heaters/drain-cleaning",
-   "impressions": 762,
-   "clicks": 0,
-   "position": 17.2
-  },
-  {
-   "page": "/scottsdale-az/air-conditioning-and-heating/mini-split-systems",
-   "impressions": 761,
-   "clicks": 2,
-   "position": 22.0
-  },
-  {
-   "page": "/laveen-az/air-conditioning-and-heating/ac-installation",
-   "impressions": 751,
-   "clicks": 1,
-   "position": 19.7
-  },
-  {
-   "page": "/florence-az/plumbing-and-water-heaters/water-heater-installation",
-   "impressions": 721,
-   "clicks": 0,
-   "position": 15.8
-  },
-  {
-   "page": "/queen-creek-az/weed-and-lawn-care/weed-and-feed-program",
-   "impressions": 721,
-   "clicks": 0,
-   "position": 15.9
-  },
-  {
-   "page": "/red-rock-az/pest-and-termite",
-   "impressions": 691,
-   "clicks": 1,
-   "position": 23.8
-  },
-  {
-   "page": "/paradise-valley-az/plumbing-and-water-heaters/leak-detection-repair",
-   "impressions": 691,
-   "clicks": 0,
-   "position": 9.1
-  },
-  {
-   "page": "/queen-creek-az/plumbing-and-water-heaters/leak-detection-repair",
-   "impressions": 679,
-   "clicks": 0,
-   "position": 10.4
-  },
-  {
-   "page": "/ahwatukee-az/plumbing-and-water-heaters/water-heater-installation",
-   "impressions": 676,
-   "clicks": 1,
-   "position": 15.7
-  },
-  {
-   "page": "/goodyear-az/plumbing-and-water-heaters/water-heater-repair",
-   "impressions": 670,
-   "clicks": 0,
-   "position": 16.3
-  },
-  {
-   "page": "/vail-az/pest-and-termite/termite-treatment",
-   "impressions": 660,
-   "clicks": 0,
-   "position": 18.1
-  },
-  {
-   "page": "/tempe-az/plumbing-and-water-heaters/drain-cleaning",
-   "impressions": 654,
-   "clicks": 0,
-   "position": 13.6
-  },
-  {
-   "page": "/surprise-az/plumbing-and-water-heaters/drain-cleaning",
-   "impressions": 648,
-   "clicks": 0,
-   "position": 15.1
-  },
-  {
-   "page": "/maricopa-az/plumbing-and-water-heaters/water-heater-installation",
-   "impressions": 633,
-   "clicks": 0,
-   "position": 17.0
-  },
-  {
-   "page": "/surprise-az/weed-and-lawn-care",
-   "impressions": 626,
-   "clicks": 6,
-   "position": 13.6
-  },
-  {
-   "page": "/litchfield-park-az/air-conditioning-and-heating/ac-installation",
-   "impressions": 626,
-   "clicks": 1,
-   "position": 23.3
-  },
-  {
-   "page": "/coolidge-az/plumbing-and-water-heaters/water-heater-repair",
-   "impressions": 624,
-   "clicks": 0,
-   "position": 16.0
-  },
-  {
-   "page": "/apache-junction-az/air-conditioning-and-heating/ac-installation",
-   "impressions": 621,
-   "clicks": 0,
-   "position": 24.1
-  },
-  {
-   "page": "/gilbert-az/pest-and-termite/rodent-exclusion",
-   "impressions": 603,
-   "clicks": 0,
-   "position": 20.6
-  },
-  {
-   "page": "/casa-grande-az/plumbing-and-water-heaters/leak-detection-repair",
-   "impressions": 597,
-   "clicks": 1,
-   "position": 12.3
-  },
-  {
-   "page": "/peoria-az/pest-and-termite/scorpion-control",
-   "impressions": 595,
-   "clicks": 1,
-   "position": 10.1
-  },
-  {
-   "page": "/gold-canyon-az/plumbing-and-water-heaters/leak-detection-repair",
-   "impressions": 591,
-   "clicks": 0,
-   "position": 13.5
-  },
-  {
-   "page": "/marana-az/weed-and-lawn-care/pre-emergent-weed-control",
-   "impressions": 588,
-   "clicks": 0,
-   "position": 18.1
-  },
-  {
-   "page": "/green-valley-az/pest-and-termite/rodent-exclusion",
-   "impressions": 586,
-   "clicks": 0,
-   "position": 13.3
-  },
-  {
-   "page": "/tucson-az/pest-and-termite/mosquito-control",
-   "impressions": 583,
-   "clicks": 0,
-   "position": 24.3
-  },
-  {
-   "page": "/florence-az",
-   "impressions": 579,
-   "clicks": 1,
-   "position": 18.2
-  },
-  {
-   "page": "/goodyear-az/plumbing-and-water-heaters/leak-detection-repair",
-   "impressions": 576,
-   "clicks": 0,
-   "position": 15.0
-  },
-  {
-   "page": "/buckeye-az/air-conditioning-and-heating/spray-foam-insulation",
-   "impressions": 569,
-   "clicks": 17,
-   "position": 9.4
-  },
-  {
-   "page": "/casa-grande-az/plumbing-and-water-heaters/water-heater-installation",
-   "impressions": 554,
-   "clicks": 1,
-   "position": 11.4
-  },
-  {
-   "page": "/sahuarita-az/pest-and-termite",
-   "impressions": 547,
-   "clicks": 0,
-   "position": 21.9
-  },
-  {
-   "page": "/apache-junction-az/pest-and-termite/bed-bug-treatment",
-   "impressions": 544,
-   "clicks": 0,
-   "position": 10.3
-  },
-  {
-   "page": "/apache-junction-az/pest-and-termite/bee-wasp-removal",
-   "impressions": 543,
-   "clicks": 1,
-   "position": 15.3
-  },
-  {
-   "page": "/anthem-az",
-   "impressions": 540,
-   "clicks": 0,
-   "position": 21.1
-  },
-  {
-   "page": "/mesa-az/plumbing-and-water-heaters/leak-detection-repair",
-   "impressions": 539,
-   "clicks": 0,
-   "position": 17.7
-  },
-  {
-   "page": "/anthem-az/pest-and-termite/scorpion-control",
-   "impressions": 535,
-   "clicks": 0,
-   "position": 18.0
-  },
-  {
-   "page": "/gold-canyon-az/air-conditioning-and-heating/ac-maintenance",
-   "impressions": 535,
-   "clicks": 0,
-   "position": 17.3
-  },
-  {
-   "page": "/coolidge-az/pest-and-termite/bed-bug-treatment",
-   "impressions": 529,
-   "clicks": 0,
-   "position": 20.9
-  },
-  {
-   "page": "/gilbert-az/pest-and-termite/mosquito-control",
-   "impressions": 529,
-   "clicks": 0,
-   "position": 15.7
-  },
-  {
-   "page": "/san-tan-valley-az/pest-and-termite/rodent-exclusion",
-   "impressions": 517,
-   "clicks": 2,
-   "position": 21.3
-  },
-  {
-   "page": "/queen-creek-az/plumbing-and-water-heaters/water-heater-installation",
-   "impressions": 512,
-   "clicks": 0,
-   "position": 8.3
-  },
-  {
-   "page": "/san-tan-valley-az/plumbing-and-water-heaters/water-heater-installation",
-   "impressions": 508,
-   "clicks": 0,
-   "position": 16.1
-  },
-  {
-   "page": "/mesa-az",
-   "impressions": 500,
-   "clicks": 3,
-   "position": 12.4
-  },
-  {
-   "page": "/tempe-az/weed-and-lawn-care",
-   "impressions": 498,
-   "clicks": 3,
-   "position": 15.1
-  },
-  {
-   "page": "/buckeye-az/pest-and-termite/termite-treatment",
-   "impressions": 497,
-   "clicks": 0,
-   "position": 16.9
-  },
-  {
-   "page": "/marana-az/pest-and-termite/mosquito-control",
-   "impressions": 495,
-   "clicks": 0,
-   "position": 19.0
-  },
-  {
-   "page": "/gilbert-az",
-   "impressions": 492,
-   "clicks": 2,
-   "position": 11.3
-  },
-  {
-   "page": "/buckeye-az/pest-and-termite/bee-wasp-removal",
-   "impressions": 485,
-   "clicks": 0,
-   "position": 15.2
-  },
-  {
-   "page": "/san-tan-valley-az/pest-and-termite/scorpion-control",
-   "impressions": 485,
-   "clicks": 0,
-   "position": 21.6
-  },
-  {
-   "page": "/mesa-az/plumbing-and-water-heaters/water-softener",
-   "impressions": 481,
-   "clicks": 0,
-   "position": 20.2
-  },
-  {
-   "page": "/buckeye-az/pest-and-termite/rodent-exclusion",
-   "impressions": 479,
-   "clicks": 4,
-   "position": 23.3
-  },
-  {
-   "page": "/vail-az/pest-and-termite/bee-wasp-removal",
-   "impressions": 476,
-   "clicks": 0,
-   "position": 15.4
-  },
-  {
-   "page": "/phoenix-az/air-conditioning-and-heating/smart-thermostat",
-   "impressions": 475,
-   "clicks": 0,
-   "position": 17.8
-  },
-  {
-   "page": "/gilbert-az/plumbing-and-water-heaters/water-heater-installation",
-   "impressions": 473,
-   "clicks": 0,
-   "position": 15.6
-  },
-  {
-   "page": "/tempe-az/plumbing-and-water-heaters/sewer-line-services",
-   "impressions": 473,
-   "clicks": 0,
-   "position": 13.7
-  },
-  {
-   "page": "/mesa-az/pest-and-termite/ant-control",
-   "impressions": 465,
-   "clicks": 0,
-   "position": 21.3
-  },
-  {
-   "page": "/queen-creek-az",
-   "impressions": 457,
-   "clicks": 3,
-   "position": 12.3
-  },
-  {
-   "page": "/goodyear-az/pest-and-termite/bee-wasp-removal",
-   "impressions": 457,
-   "clicks": 0,
-   "position": 14.2
-  },
-  {
-   "page": "/florence-az/air-conditioning-and-heating/mini-split-systems",
-   "impressions": 453,
-   "clicks": 2,
-   "position": 15.9
-  },
-  {
-   "page": "/buckeye-az/air-conditioning-and-heating/mini-split-systems",
-   "impressions": 445,
-   "clicks": 1,
-   "position": 23.3
-  },
-  {
-   "page": "/surprise-az/plumbing-and-water-heaters/sewer-line-services",
-   "impressions": 444,
-   "clicks": 1,
-   "position": 11.0
-  },
-  {
-   "page": "/green-valley-az/pest-and-termite/scorpion-control",
-   "impressions": 441,
-   "clicks": 1,
-   "position": 20.0
-  },
-  {
-   "page": "/scottsdale-az/pest-and-termite/roach-elimination",
-   "impressions": 440,
-   "clicks": 0,
-   "position": 24.7
-  },
-  {
-   "page": "/phoenix-az/weed-and-lawn-care/overseeding",
-   "impressions": 436,
-   "clicks": 5,
-   "position": 12.5
-  },
-  {
-   "page": "/mesa-az/air-conditioning-and-heating/attic-insulation",
-   "impressions": 436,
-   "clicks": 0,
-   "position": 14.9
-  },
-  {
-   "page": "/ahwatukee-az/plumbing-and-water-heaters/sewer-line-services",
-   "impressions": 435,
-   "clicks": 1,
-   "position": 16.7
-  },
-  {
-   "page": "/sahuarita-az/pest-and-termite/rodent-exclusion",
-   "impressions": 429,
-   "clicks": 1,
-   "position": 22.5
-  },
-  {
-   "page": "/sahuarita-az/pest-and-termite/spider-prevention",
-   "impressions": 428,
-   "clicks": 0,
-   "position": 24.6
-  },
-  {
-   "page": "/buckeye-az",
-   "impressions": 427,
-   "clicks": 1,
-   "position": 23.2
-  },
-  {
-   "page": "/apache-junction-az/plumbing-and-water-heaters/sewer-line-services",
-   "impressions": 427,
-   "clicks": 0,
-   "position": 10.8
-  },
-  {
-   "page": "/maricopa-az/weed-and-lawn-care",
-   "impressions": 425,
-   "clicks": 2,
-   "position": 13.6
-  },
-  {
-   "page": "/goodyear-az/pest-and-termite/scorpion-control",
-   "impressions": 422,
-   "clicks": 2,
-   "position": 11.8
-  },
-  {
-   "page": "/sahuarita-az/pest-and-termite/bee-wasp-removal",
-   "impressions": 406,
-   "clicks": 0,
-   "position": 20.3
-  },
-  {
-   "page": "/tempe-az/air-conditioning-and-heating/indoor-air-quality",
-   "impressions": 406,
-   "clicks": 0,
-   "position": 18.3
-  },
-  {
-   "page": "/buckeye-az/weed-and-lawn-care/lawn-fertilization",
-   "impressions": 400,
-   "clicks": 0,
-   "position": 17.2
-  },
-  {
-   "page": "/anthem-az/plumbing-and-water-heaters/leak-detection-repair",
-   "impressions": 399,
-   "clicks": 0,
-   "position": 17.2
-  },
-  {
-   "page": "/casa-grande-az/pest-and-termite/termite-treatment",
-   "impressions": 399,
-   "clicks": 0,
-   "position": 22.5
-  },
-  {
-   "page": "/gold-canyon-az/pest-and-termite",
-   "impressions": 398,
-   "clicks": 2,
-   "position": 23.7
-  },
-  {
-   "page": "/buckeye-az/pest-and-termite/scorpion-control",
-   "impressions": 397,
-   "clicks": 3,
-   "position": 23.4
-  },
-  {
-   "page": "/anthem-az/plumbing-and-water-heaters/drain-cleaning",
-   "impressions": 397,
-   "clicks": 0,
-   "position": 11.9
-  },
-  {
-   "page": "/paradise-valley-az/plumbing-and-water-heaters/sewer-line-services",
-   "impressions": 397,
-   "clicks": 0,
-   "position": 12.5
-  },
-  {
-   "page": "/apache-junction-az/weed-and-lawn-care",
-   "impressions": 396,
-   "clicks": 3,
-   "position": 12.8
-  },
-  {
-   "page": "/san-tan-valley-az/pest-and-termite/bee-wasp-removal",
-   "impressions": 393,
-   "clicks": 0,
-   "position": 19.1
-  },
-  {
-   "page": "/catalina-foothills-az/pest-and-termite",
-   "impressions": 391,
-   "clicks": 0,
-   "position": 19.9
-  },
-  {
-   "page": "/scottsdale-az/air-conditioning-and-heating/smart-thermostat",
-   "impressions": 388,
-   "clicks": 1,
-   "position": 15.7
-  },
-  {
-   "page": "/tucson-az/weed-and-lawn-care",
-   "impressions": 384,
-   "clicks": 0,
-   "position": 14.9
-  },
-  {
-   "page": "/gilbert-az/plumbing-and-water-heaters/re-piping",
-   "impressions": 380,
-   "clicks": 1,
-   "position": 21.4
-  },
-  {
-   "page": "/coolidge-az/weed-and-lawn-care",
-   "impressions": 378,
-   "clicks": 1,
-   "position": 13.6
-  },
-  {
-   "page": "/maricopa-az/plumbing-and-water-heaters/drain-cleaning",
-   "impressions": 377,
-   "clicks": 1,
-   "position": 10.6
-  },
-  {
-   "page": "/sahuarita-az/pest-and-termite/scorpion-control",
-   "impressions": 377,
-   "clicks": 0,
-   "position": 20.7
-  },
-  {
-   "page": "/peoria-az/plumbing-and-water-heaters/water-heater-installation",
-   "impressions": 376,
-   "clicks": 0,
-   "position": 20.5
-  },
-  {
-   "page": "/green-valley-az/weed-and-lawn-care/pre-emergent-weed-control",
-   "impressions": 368,
-   "clicks": 1,
-   "position": 17.6
-  },
-  {
-   "page": "/peoria-az/pest-and-termite/rodent-exclusion",
-   "impressions": 366,
-   "clicks": 1,
-   "position": 17.3
-  },
-  {
-   "page": "/chandler-az/plumbing-and-water-heaters/re-piping",
-   "impressions": 365,
-   "clicks": 1,
-   "position": 20.3
-  },
-  {
-   "page": "/san-tan-valley-az/air-conditioning-and-heating",
-   "impressions": 364,
-   "clicks": 1,
-   "position": 17.0
-  },
-  {
-   "page": "/catalina-foothills-az/pest-and-termite/scorpion-control",
-   "impressions": 362,
-   "clicks": 2,
-   "position": 15.3
-  },
-  {
-   "page": "/apache-junction-az/air-conditioning-and-heating/mini-split-systems",
-   "impressions": 357,
-   "clicks": 1,
-   "position": 13.9
-  },
-  {
-   "page": "/coolidge-az/air-conditioning-and-heating/ac-installation",
-   "impressions": 357,
-   "clicks": 0,
-   "position": 24.5
-  },
-  {
-   "page": "/youngtown-az",
-   "impressions": 357,
-   "clicks": 0,
-   "position": 20.9
-  },
-  {
-   "page": "/buckeye-az/weed-and-lawn-care",
-   "impressions": 351,
-   "clicks": 3,
-   "position": 11.6
-  },
-  {
-   "page": "/litchfield-park-az/plumbing-and-water-heaters/re-piping",
-   "impressions": 348,
-   "clicks": 1,
-   "position": 22.0
-  },
-  {
-   "page": "/san-tan-valley-az/plumbing-and-water-heaters",
-   "impressions": 345,
-   "clicks": 0,
-   "position": 15.7
-  },
-  {
-   "page": "/scottsdale-az/plumbing-and-water-heaters/water-softener",
-   "impressions": 345,
-   "clicks": 0,
-   "position": 17.0
-  },
-  {
-   "page": "/litchfield-park-az/plumbing-and-water-heaters/sewer-line-services",
-   "impressions": 341,
-   "clicks": 0,
-   "position": 12.3
-  },
-  {
-   "page": "/florence-az/plumbing-and-water-heaters/water-heater-repair",
-   "impressions": 339,
-   "clicks": 0,
-   "position": 19.1
-  },
-  {
-   "page": "/maricopa-az/plumbing-and-water-heaters/water-heater-repair",
-   "impressions": 339,
-   "clicks": 0,
-   "position": 15.9
-  },
-  {
-   "page": "/surprise-az/plumbing-and-water-heaters/gas-line-services",
-   "impressions": 337,
-   "clicks": 2,
-   "position": 9.9
-  },
-  {
-   "page": "/apache-junction-az/air-conditioning-and-heating",
-   "impressions": 335,
-   "clicks": 0,
-   "position": 19.1
-  },
-  {
-   "page": "/scottsdale-az/pest-and-termite/bed-bug-treatment",
-   "impressions": 333,
+   "page": "/apache-junction-az/plumbing-and-water-heaters",
+   "impressions": 2629,
    "clicks": 0,
    "position": 18.4
   },
   {
-   "page": "/apache-junction-az/pest-and-termite/scorpion-control",
-   "impressions": 332,
+   "page": "/marana-az/pest-and-termite",
+   "impressions": 2298,
    "clicks": 0,
    "position": 20.4
   },
   {
-   "page": "/peoria-az/pest-and-termite/bed-bug-treatment",
-   "impressions": 331,
+   "page": "/sahuarita-az",
+   "impressions": 2233,
+   "clicks": 4,
+   "position": 19.1
+  },
+  {
+   "page": "/san-tan-valley-az",
+   "impressions": 2153,
+   "clicks": 10,
+   "position": 15.0
+  },
+  {
+   "page": "/tempe-az/air-conditioning-and-heating",
+   "impressions": 2052,
+   "clicks": 0,
+   "position": 18.9
+  },
+  {
+   "page": "/apache-junction-az",
+   "impressions": 1913,
+   "clicks": 1,
+   "position": 15.9
+  },
+  {
+   "page": "/gold-canyon-az/air-conditioning-and-heating/ac-maintenance",
+   "impressions": 1860,
+   "clicks": 0,
+   "position": 17.0
+  },
+  {
+   "page": "/peoria-az/plumbing-and-water-heaters/leak-detection-repair",
+   "impressions": 1555,
+   "clicks": 0,
+   "position": 11.3
+  },
+  {
+   "page": "/apache-junction-az/pest-and-termite",
+   "impressions": 1519,
+   "clicks": 3,
+   "position": 23.5
+  },
+  {
+   "page": "/goodyear-az/plumbing-and-water-heaters",
+   "impressions": 1376,
+   "clicks": 0,
+   "position": 22.9
+  },
+  {
+   "page": "/tempe-az/plumbing-and-water-heaters/leak-detection-repair",
+   "impressions": 1333,
+   "clicks": 2,
+   "position": 14.9
+  },
+  {
+   "page": "/maricopa-az/plumbing-and-water-heaters/leak-detection-repair",
+   "impressions": 1246,
+   "clicks": 0,
+   "position": 23.6
+  },
+  {
+   "page": "/paradise-valley-az/plumbing-and-water-heaters/leak-detection-repair",
+   "impressions": 1235,
+   "clicks": 2,
+   "position": 17.5
+  },
+  {
+   "page": "/goodyear-az",
+   "impressions": 1226,
+   "clicks": 1,
+   "position": 19.2
+  },
+  {
+   "page": "/chandler-az/pest-and-termite/rodent-exclusion",
+   "impressions": 1218,
+   "clicks": 0,
+   "position": 24.5
+  },
+  {
+   "page": "/fountain-hills-az/plumbing-and-water-heaters/sewer-line-services",
+   "impressions": 1170,
+   "clicks": 0,
+   "position": 10.8
+  },
+  {
+   "page": "/buckeye-az/plumbing-and-water-heaters/water-heater-installation",
+   "impressions": 1162,
+   "clicks": 0,
+   "position": 16.2
+  },
+  {
+   "page": "/mesa-az/weed-and-lawn-care",
+   "impressions": 1116,
+   "clicks": 3,
+   "position": 21.9
+  },
+  {
+   "page": "/surprise-az/weed-and-lawn-care",
+   "impressions": 1087,
+   "clicks": 10,
+   "position": 20.0
+  },
+  {
+   "page": "/coolidge-az/air-conditioning-and-heating/ac-repair",
+   "impressions": 1085,
+   "clicks": 0,
+   "position": 13.4
+  },
+  {
+   "page": "/surprise-az/plumbing-and-water-heaters/drain-cleaning",
+   "impressions": 1050,
+   "clicks": 0,
+   "position": 17.9
+  },
+  {
+   "page": "/tempe-az/plumbing-and-water-heaters",
+   "impressions": 1008,
+   "clicks": 0,
+   "position": 25.0
+  },
+  {
+   "page": "/tucson-az/pest-and-termite/bee-wasp-removal",
+   "impressions": 982,
+   "clicks": 1,
+   "position": 19.8
+  },
+  {
+   "page": "/coolidge-az",
+   "impressions": 949,
+   "clicks": 0,
+   "position": 22.5
+  },
+  {
+   "page": "/casa-grande-az/pest-and-termite/bed-bug-treatment",
+   "impressions": 926,
+   "clicks": 0,
+   "position": 23.4
+  },
+  {
+   "page": "/phoenix-az",
+   "impressions": 898,
+   "clicks": 3,
+   "position": 24.2
+  },
+  {
+   "page": "/casa-grande-az/plumbing-and-water-heaters/leak-detection-repair",
+   "impressions": 843,
+   "clicks": 0,
+   "position": 21.6
+  },
+  {
+   "page": "/peoria-az/plumbing-and-water-heaters/sewer-line-services",
+   "impressions": 840,
+   "clicks": 1,
+   "position": 15.8
+  },
+  {
+   "page": "/sahuarita-az/pest-and-termite/mosquito-control",
+   "impressions": 831,
+   "clicks": 0,
+   "position": 21.2
+  },
+  {
+   "page": "/goodyear-az/plumbing-and-water-heaters/leak-detection-repair",
+   "impressions": 827,
+   "clicks": 0,
+   "position": 17.6
+  },
+  {
+   "page": "/gilbert-az/pest-and-termite/rodent-exclusion",
+   "impressions": 817,
+   "clicks": 0,
+   "position": 23.3
+  },
+  {
+   "page": "/apache-junction-az/pest-and-termite/bed-bug-treatment",
+   "impressions": 814,
+   "clicks": 1,
+   "position": 11.2
+  },
+  {
+   "page": "/red-rock-az",
+   "impressions": 798,
+   "clicks": 2,
+   "position": 9.5
+  },
+  {
+   "page": "/scottsdale-az/plumbing-and-water-heaters/sewer-line-services",
+   "impressions": 797,
+   "clicks": 0,
+   "position": 20.4
+  },
+  {
+   "page": "/queen-creek-az",
+   "impressions": 777,
+   "clicks": 2,
+   "position": 15.2
+  },
+  {
+   "page": "/gold-canyon-az/plumbing-and-water-heaters/leak-detection-repair",
+   "impressions": 774,
+   "clicks": 0,
+   "position": 15.5
+  },
+  {
+   "page": "/vail-az/pest-and-termite/mosquito-control",
+   "impressions": 759,
+   "clicks": 0,
+   "position": 14.1
+  },
+  {
+   "page": "/litchfield-park-az",
+   "impressions": 758,
+   "clicks": 0,
+   "position": 20.6
+  },
+  {
+   "page": "/anthem-az/plumbing-and-water-heaters",
+   "impressions": 746,
+   "clicks": 0,
+   "position": 14.3
+  },
+  {
+   "page": "/mesa-az/plumbing-and-water-heaters/leak-detection-repair",
+   "impressions": 712,
+   "clicks": 0,
+   "position": 18.8
+  },
+  {
+   "page": "/gilbert-az/pest-and-termite/scorpion-control",
+   "impressions": 711,
+   "clicks": 2,
+   "position": 23.2
+  },
+  {
+   "page": "/surprise-az/plumbing-and-water-heaters/water-heater-installation",
+   "impressions": 694,
+   "clicks": 0,
+   "position": 20.7
+  },
+  {
+   "page": "/goodyear-az/pest-and-termite",
+   "impressions": 690,
+   "clicks": 0,
+   "position": 23.1
+  },
+  {
+   "page": "/coolidge-az/plumbing-and-water-heaters",
+   "impressions": 669,
+   "clicks": 0,
+   "position": 14.8
+  },
+  {
+   "page": "/peoria-az/air-conditioning-and-heating",
+   "impressions": 659,
+   "clicks": 0,
+   "position": 21.6
+  },
+  {
+   "page": "/buckeye-az/pest-and-termite/rodent-exclusion",
+   "impressions": 650,
+   "clicks": 1,
+   "position": 21.5
+  },
+  {
+   "page": "/fountain-hills-az/air-conditioning-and-heating/mini-split-systems",
+   "impressions": 646,
+   "clicks": 0,
+   "position": 24.9
+  },
+  {
+   "page": "/tempe-az/plumbing-and-water-heaters/drain-cleaning",
+   "impressions": 634,
+   "clicks": 0,
+   "position": 13.9
+  },
+  {
+   "page": "/san-tan-valley-az/pest-and-termite/rodent-exclusion",
+   "impressions": 630,
+   "clicks": 1,
+   "position": 21.3
+  },
+  {
+   "page": "/marana-az/pest-and-termite/mosquito-control",
+   "impressions": 613,
+   "clicks": 0,
+   "position": 22.2
+  },
+  {
+   "page": "/phoenix-az/pest-and-termite/spider-prevention",
+   "impressions": 582,
+   "clicks": 0,
+   "position": 22.6
+  },
+  {
+   "page": "/buckeye-az/plumbing-and-water-heaters/leak-detection-repair",
+   "impressions": 580,
+   "clicks": 1,
+   "position": 18.3
+  },
+  {
+   "page": "/sahuarita-az/pest-and-termite/rodent-exclusion",
+   "impressions": 579,
+   "clicks": 1,
+   "position": 21.3
+  },
+  {
+   "page": "/peoria-az/pest-and-termite/scorpion-control",
+   "impressions": 577,
+   "clicks": 0,
+   "position": 21.4
+  },
+  {
+   "page": "/apache-junction-az/pest-and-termite/bee-wasp-removal",
+   "impressions": 573,
+   "clicks": 0,
+   "position": 16.7
+  },
+  {
+   "page": "/red-rock-az/pest-and-termite",
+   "impressions": 565,
+   "clicks": 1,
+   "position": 23.2
+  },
+  {
+   "page": "/chandler-az/plumbing-and-water-heaters/leak-detection-repair",
+   "impressions": 562,
+   "clicks": 0,
+   "position": 19.8
+  },
+  {
+   "page": "/buckeye-az/pest-and-termite/termite-treatment",
+   "impressions": 560,
+   "clicks": 0,
+   "position": 15.3
+  },
+  {
+   "page": "/catalina-foothills-az",
+   "impressions": 557,
+   "clicks": 0,
+   "position": 17.0
+  },
+  {
+   "page": "/casa-grande-az",
+   "impressions": 555,
+   "clicks": 2,
+   "position": 18.8
+  },
+  {
+   "page": "/avondale-az/pest-and-termite/bed-bug-treatment",
+   "impressions": 543,
+   "clicks": 0,
+   "position": 9.5
+  },
+  {
+   "page": "/phoenix-az/air-conditioning-and-heating/smart-thermostat",
+   "impressions": 538,
+   "clicks": 0,
+   "position": 21.8
+  },
+  {
+   "page": "/catalina-foothills-az/pest-and-termite/scorpion-control",
+   "impressions": 531,
+   "clicks": 3,
+   "position": 19.8
+  },
+  {
+   "page": "/scottsdale-az/pest-and-termite/spider-prevention",
+   "impressions": 531,
+   "clicks": 0,
+   "position": 24.2
+  },
+  {
+   "page": "/mesa-az/pest-and-termite/mosquito-control",
+   "impressions": 508,
+   "clicks": 0,
+   "position": 15.3
+  },
+  {
+   "page": "/tempe-az/plumbing-and-water-heaters/water-heater-repair",
+   "impressions": 504,
+   "clicks": 0,
+   "position": 19.9
+  },
+  {
+   "page": "/tempe-az/weed-and-lawn-care",
+   "impressions": 489,
+   "clicks": 2,
+   "position": 18.5
+  },
+  {
+   "page": "/gilbert-az",
+   "impressions": 484,
+   "clicks": 1,
+   "position": 22.2
+  },
+  {
+   "page": "/green-valley-az/pest-and-termite/bee-wasp-removal",
+   "impressions": 473,
+   "clicks": 0,
+   "position": 12.3
+  },
+  {
+   "page": "/maricopa-az/air-conditioning-and-heating/ac-installation",
+   "impressions": 473,
+   "clicks": 0,
+   "position": 24.5
+  },
+  {
+   "page": "/queen-creek-az/plumbing-and-water-heaters/drain-cleaning",
+   "impressions": 473,
+   "clicks": 0,
+   "position": 14.5
+  },
+  {
+   "page": "/green-valley-az/weed-and-lawn-care/pre-emergent-weed-control",
+   "impressions": 469,
+   "clicks": 2,
+   "position": 24.6
+  },
+  {
+   "page": "/queen-creek-az/weed-and-lawn-care/weed-and-feed-program",
+   "impressions": 466,
+   "clicks": 0,
+   "position": 17.1
+  },
+  {
+   "page": "/florence-az/plumbing-and-water-heaters/water-heater-installation",
+   "impressions": 464,
+   "clicks": 0,
+   "position": 13.3
+  },
+  {
+   "page": "/vail-az/pest-and-termite/bee-wasp-removal",
+   "impressions": 461,
+   "clicks": 0,
+   "position": 13.7
+  },
+  {
+   "page": "/phoenix-az/weed-and-lawn-care/gravel-rock-yard-maintenance",
+   "impressions": 460,
+   "clicks": 2,
+   "position": 21.0
+  },
+  {
+   "page": "/sahuarita-az/pest-and-termite/spider-prevention",
+   "impressions": 460,
+   "clicks": 0,
+   "position": 20.6
+  },
+  {
+   "page": "/scottsdale-az/pest-and-termite/roach-elimination",
+   "impressions": 460,
+   "clicks": 0,
+   "position": 22.1
+  },
+  {
+   "page": "/green-valley-az/pest-and-termite/roach-elimination",
+   "impressions": 458,
+   "clicks": 0,
+   "position": 17.9
+  },
+  {
+   "page": "/queen-creek-az/plumbing-and-water-heaters",
+   "impressions": 448,
+   "clicks": 0,
+   "position": 17.5
+  },
+  {
+   "page": "/florence-az/air-conditioning-and-heating/ac-maintenance",
+   "impressions": 446,
+   "clicks": 0,
+   "position": 23.8
+  },
+  {
+   "page": "/queen-creek-az/weed-and-lawn-care/gravel-rock-yard-maintenance",
+   "impressions": 446,
+   "clicks": 0,
+   "position": 18.7
+  },
+  {
+   "page": "/catalina-foothills-az/pest-and-termite",
+   "impressions": 437,
+   "clicks": 0,
+   "position": 16.5
+  },
+  {
+   "page": "/gilbert-az/pest-and-termite/mosquito-control",
+   "impressions": 422,
+   "clicks": 1,
+   "position": 18.6
+  },
+  {
+   "page": "/ahwatukee-az/plumbing-and-water-heaters/water-heater-installation",
+   "impressions": 420,
+   "clicks": 1,
+   "position": 15.6
+  },
+  {
+   "page": "/gold-canyon-az/plumbing-and-water-heaters/water-heater-repair",
+   "impressions": 414,
+   "clicks": 1,
+   "position": 13.0
+  },
+  {
+   "page": "/gold-canyon-az/plumbing-and-water-heaters",
+   "impressions": 411,
+   "clicks": 0,
+   "position": 14.9
+  },
+  {
+   "page": "/sahuarita-az/pest-and-termite/scorpion-control",
+   "impressions": 411,
+   "clicks": 0,
+   "position": 17.0
+  },
+  {
+   "page": "/gold-canyon-az",
+   "impressions": 405,
+   "clicks": 0,
+   "position": 22.7
+  },
+  {
+   "page": "/anthem-az/pest-and-termite/scorpion-control",
+   "impressions": 397,
+   "clicks": 0,
+   "position": 15.0
+  },
+  {
+   "page": "/gilbert-az/weed-and-lawn-care/overseeding",
+   "impressions": 389,
+   "clicks": 2,
+   "position": 23.9
+  },
+  {
+   "page": "/apache-junction-az/pest-and-termite/rodent-exclusion",
+   "impressions": 383,
+   "clicks": 2,
+   "position": 19.7
+  },
+  {
+   "page": "/gilbert-az/air-conditioning-and-heating/mini-split-systems",
+   "impressions": 381,
+   "clicks": 0,
+   "position": 24.5
+  },
+  {
+   "page": "/paradise-valley-az/plumbing-and-water-heaters/drain-cleaning",
+   "impressions": 380,
+   "clicks": 0,
+   "position": 18.5
+  },
+  {
+   "page": "/san-tan-valley-az/pest-and-termite/bee-wasp-removal",
+   "impressions": 380,
+   "clicks": 0,
+   "position": 19.1
+  },
+  {
+   "page": "/tempe-az/plumbing-and-water-heaters/water-heater-installation",
+   "impressions": 377,
+   "clicks": 0,
+   "position": 16.1
+  },
+  {
+   "page": "/apache-junction-az/pest-and-termite/termite-treatment",
+   "impressions": 376,
+   "clicks": 2,
+   "position": 17.5
+  },
+  {
+   "page": "/casa-grande-az/pest-and-termite/termite-treatment",
+   "impressions": 374,
+   "clicks": 0,
+   "position": 15.7
+  },
+  {
+   "page": "/goodyear-az/pest-and-termite/scorpion-control",
+   "impressions": 371,
+   "clicks": 3,
+   "position": 12.4
+  },
+  {
+   "page": "/peoria-az/plumbing-and-water-heaters/water-heater-repair",
+   "impressions": 368,
+   "clicks": 0,
+   "position": 23.5
+  },
+  {
+   "page": "/scottsdale-az/pest-and-termite/mosquito-control",
+   "impressions": 368,
+   "clicks": 0,
+   "position": 23.7
+  },
+  {
+   "page": "/marana-az/pest-and-termite/ant-control",
+   "impressions": 366,
+   "clicks": 0,
+   "position": 15.2
+  },
+  {
+   "page": "/queen-creek-az/plumbing-and-water-heaters/sewer-line-services",
+   "impressions": 364,
+   "clicks": 0,
+   "position": 14.4
+  },
+  {
+   "page": "/mesa-az",
+   "impressions": 363,
+   "clicks": 4,
+   "position": 15.4
+  },
+  {
+   "page": "/buckeye-az/weed-and-lawn-care/lawn-fertilization",
+   "impressions": 360,
+   "clicks": 0,
+   "position": 14.8
+  },
+  {
+   "page": "/phoenix-az/weed-and-lawn-care/overseeding",
+   "impressions": 357,
+   "clicks": 2,
+   "position": 15.9
+  },
+  {
+   "page": "/coolidge-az/plumbing-and-water-heaters/leak-detection-repair",
+   "impressions": 354,
+   "clicks": 0,
+   "position": 16.6
+  },
+  {
+   "page": "/san-tan-valley-az/weed-and-lawn-care/weed-and-feed-program",
+   "impressions": 353,
+   "clicks": 1,
+   "position": 19.0
+  },
+  {
+   "page": "/san-tan-valley-az/pest-and-termite/ant-control",
+   "impressions": 344,
+   "clicks": 0,
+   "position": 18.8
+  },
+  {
+   "page": "/ahwatukee-az/plumbing-and-water-heaters/water-heater-repair",
+   "impressions": 343,
+   "clicks": 0,
+   "position": 22.1
+  },
+  {
+   "page": "/apache-junction-az/pest-and-termite/scorpion-control",
+   "impressions": 343,
+   "clicks": 0,
+   "position": 24.1
+  },
+  {
+   "page": "/buckeye-az/plumbing-and-water-heaters/water-heater-repair",
+   "impressions": 338,
+   "clicks": 0,
+   "position": 14.2
+  },
+  {
+   "page": "/apache-junction-az/air-conditioning-and-heating/mini-split-systems",
+   "impressions": 337,
+   "clicks": 1,
+   "position": 16.9
+  },
+  {
+   "page": "/peoria-az/plumbing-and-water-heaters/water-softener",
+   "impressions": 330,
+   "clicks": 0,
+   "position": 15.4
+  },
+  {
+   "page": "/maricopa-az/plumbing-and-water-heaters/water-heater-installation",
+   "impressions": 324,
+   "clicks": 0,
+   "position": 17.6
+  },
+  {
+   "page": "/gold-canyon-az/air-conditioning-and-heating/mini-split-systems",
+   "impressions": 320,
+   "clicks": 0,
+   "position": 17.8
+  },
+  {
+   "page": "/apache-junction-az/weed-and-lawn-care",
+   "impressions": 318,
+   "clicks": 2,
+   "position": 11.7
+  },
+  {
+   "page": "/gilbert-az/plumbing-and-water-heaters/leak-detection-repair",
+   "impressions": 318,
+   "clicks": 0,
+   "position": 18.2
+  },
+  {
+   "page": "/gilbert-az/air-conditioning-and-heating/ductwork",
+   "impressions": 316,
+   "clicks": 0,
+   "position": 20.6
+  },
+  {
+   "page": "/el-mirage-az",
+   "impressions": 292,
+   "clicks": 0,
+   "position": 12.5
+  },
+  {
+   "page": "/anthem-az/plumbing-and-water-heaters/water-heater-installation",
+   "impressions": 291,
+   "clicks": 0,
+   "position": 9.1
+  },
+  {
+   "page": "/casa-grande-az/air-conditioning-and-heating/attic-insulation",
+   "impressions": 286,
+   "clicks": 0,
+   "position": 17.7
+  },
+  {
+   "page": "/anthem-az/air-conditioning-and-heating/ductwork",
+   "impressions": 285,
+   "clicks": 0,
+   "position": 16.6
+  },
+  {
+   "page": "/maricopa-az/pest-and-termite/bed-bug-treatment",
+   "impressions": 279,
+   "clicks": 0,
+   "position": 13.8
+  },
+  {
+   "page": "/catalina-foothills-az/pest-and-termite/bee-wasp-removal",
+   "impressions": 276,
+   "clicks": 0,
+   "position": 18.0
+  },
+  {
+   "page": "/anthem-az/plumbing-and-water-heaters/sewer-line-services",
+   "impressions": 275,
+   "clicks": 0,
+   "position": 11.6
+  },
+  {
+   "page": "/peoria-az",
+   "impressions": 275,
+   "clicks": 0,
+   "position": 18.1
+  },
+  {
+   "page": "/ahwatukee-az/pest-and-termite/bed-bug-treatment",
+   "impressions": 272,
+   "clicks": 0,
+   "position": 23.6
+  },
+  {
+   "page": "/scottsdale-az/air-conditioning-and-heating/smart-thermostat",
+   "impressions": 267,
+   "clicks": 0,
+   "position": 17.4
+  },
+  {
+   "page": "/casa-grande-az/plumbing-and-water-heaters/water-heater-installation",
+   "impressions": 264,
+   "clicks": 1,
+   "position": 13.6
+  },
+  {
+   "page": "/coolidge-az/weed-and-lawn-care",
+   "impressions": 264,
+   "clicks": 0,
+   "position": 12.8
+  },
+  {
+   "page": "/marana-az/weed-and-lawn-care/gravel-rock-yard-maintenance",
+   "impressions": 263,
+   "clicks": 1,
+   "position": 16.6
+  },
+  {
+   "page": "/gilbert-az/plumbing-and-water-heaters/water-heater-repair",
+   "impressions": 260,
    "clicks": 0,
    "position": 20.1
   },
   {
+   "page": "/apache-junction-az/plumbing-and-water-heaters/leak-detection-repair",
+   "impressions": 257,
+   "clicks": 0,
+   "position": 13.4
+  },
+  {
+   "page": "/ahwatukee-az/plumbing-and-water-heaters/leak-detection-repair",
+   "impressions": 254,
+   "clicks": 0,
+   "position": 24.9
+  },
+  {
+   "page": "/laveen-az",
+   "impressions": 253,
+   "clicks": 0,
+   "position": 24.6
+  },
+  {
+   "page": "/litchfield-park-az/plumbing-and-water-heaters/drain-cleaning",
+   "impressions": 253,
+   "clicks": 0,
+   "position": 19.1
+  },
+  {
+   "page": "/chandler-az/weed-and-lawn-care/overseeding",
+   "impressions": 252,
+   "clicks": 3,
+   "position": 23.0
+  },
+  {
+   "page": "/litchfield-park-az/plumbing-and-water-heaters",
+   "impressions": 251,
+   "clicks": 0,
+   "position": 21.5
+  },
+  {
+   "page": "/goodyear-az/plumbing-and-water-heaters/water-heater-repair",
+   "impressions": 246,
+   "clicks": 0,
+   "position": 16.7
+  },
+  {
+   "page": "/laveen-az/plumbing-and-water-heaters/drain-cleaning",
+   "impressions": 246,
+   "clicks": 0,
+   "position": 8.8
+  },
+  {
+   "page": "/paradise-valley-az/plumbing-and-water-heaters/re-piping",
+   "impressions": 246,
+   "clicks": 0,
+   "position": 15.2
+  },
+  {
+   "page": "/mesa-az/air-conditioning-and-heating/mini-split-systems",
+   "impressions": 245,
+   "clicks": 0,
+   "position": 24.0
+  },
+  {
+   "page": "/buckeye-az/plumbing-and-water-heaters/drain-cleaning",
+   "impressions": 244,
+   "clicks": 0,
+   "position": 13.6
+  },
+  {
+   "page": "/chandler-az/weed-and-lawn-care/gravel-rock-yard-maintenance",
+   "impressions": 244,
+   "clicks": 0,
+   "position": 20.8
+  },
+  {
+   "page": "/buckeye-az/plumbing-and-water-heaters/water-softener",
+   "impressions": 242,
+   "clicks": 0,
+   "position": 11.8
+  },
+  {
+   "page": "/casa-grande-az/pest-and-termite/bee-wasp-removal",
+   "impressions": 238,
+   "clicks": 0,
+   "position": 15.1
+  },
+  {
+   "page": "/scottsdale-az/pest-and-termite/bee-wasp-removal",
+   "impressions": 231,
+   "clicks": 0,
+   "position": 23.5
+  },
+  {
+   "page": "/green-valley-az/pest-and-termite/rodent-exclusion",
+   "impressions": 230,
+   "clicks": 0,
+   "position": 13.9
+  },
+  {
+   "page": "/oro-valley-az/pest-and-termite",
+   "impressions": 229,
+   "clicks": 0,
+   "position": 21.5
+  },
+  {
+   "page": "/coolidge-az/pest-and-termite/rodent-exclusion",
+   "impressions": 228,
+   "clicks": 0,
+   "position": 17.2
+  },
+  {
+   "page": "/red-rock-az/pest-and-termite/termite-treatment",
+   "impressions": 228,
+   "clicks": 0,
+   "position": 21.1
+  },
+  {
    "page": "/tempe-az",
-   "impressions": 324,
-   "clicks": 4,
-   "position": 12.4
+   "impressions": 225,
+   "clicks": 2,
+   "position": 16.2
+  },
+  {
+   "page": "/peoria-az/pest-and-termite/roach-elimination",
+   "impressions": 224,
+   "clicks": 0,
+   "position": 24.2
+  },
+  {
+   "page": "/buckeye-az/air-conditioning-and-heating/mini-split-systems",
+   "impressions": 218,
+   "clicks": 0,
+   "position": 20.6
   },
   {
    "page": "/tucson-az/pest-and-termite/spider-prevention",
-   "impressions": 320,
+   "impressions": 218,
    "clicks": 0,
-   "position": 13.9
+   "position": 13.0
+  },
+  {
+   "page": "/vail-az/pest-and-termite",
+   "impressions": 215,
+   "clicks": 0,
+   "position": 13.1
+  },
+  {
+   "page": "/maricopa-az",
+   "impressions": 213,
+   "clicks": 2,
+   "position": 17.7
+  },
+  {
+   "page": "/laveen-az/air-conditioning-and-heating/ac-installation",
+   "impressions": 212,
+   "clicks": 0,
+   "position": 14.7
+  },
+  {
+   "page": "/litchfield-park-az/pest-and-termite/bed-bug-treatment",
+   "impressions": 210,
+   "clicks": 0,
+   "position": 9.4
+  },
+  {
+   "page": "/sahuarita-az/pest-and-termite/bee-wasp-removal",
+   "impressions": 207,
+   "clicks": 0,
+   "position": 15.2
+  },
+  {
+   "page": "/litchfield-park-az/plumbing-and-water-heaters/re-piping",
+   "impressions": 205,
+   "clicks": 0,
+   "position": 11.8
+  },
+  {
+   "page": "/casa-grande-az/plumbing-and-water-heaters/re-piping",
+   "impressions": 204,
+   "clicks": 1,
+   "position": 20.2
+  },
+  {
+   "page": "/buckeye-az/air-conditioning-and-heating/ductwork",
+   "impressions": 202,
+   "clicks": 0,
+   "position": 15.6
+  },
+  {
+   "page": "/tempe-az/pest-and-termite/bed-bug-treatment",
+   "impressions": 201,
+   "clicks": 0,
+   "position": 15.8
+  },
+  {
+   "page": "/laveen-az/air-conditioning-and-heating/ac-maintenance",
+   "impressions": 200,
+   "clicks": 0,
+   "position": 16.7
+  },
+  {
+   "page": "/scottsdale-az/air-conditioning-and-heating/ac-repair",
+   "impressions": 200,
+   "clicks": 0,
+   "position": 21.7
+  },
+  {
+   "page": "/coolidge-az/plumbing-and-water-heaters/drain-cleaning",
+   "impressions": 199,
+   "clicks": 0,
+   "position": 14.8
+  },
+  {
+   "page": "/vail-az/pest-and-termite/spider-prevention",
+   "impressions": 196,
+   "clicks": 0,
+   "position": 11.0
+  },
+  {
+   "page": "/catalina-foothills-az/pest-and-termite/termite-treatment",
+   "impressions": 194,
+   "clicks": 0,
+   "position": 13.4
+  },
+  {
+   "page": "/laveen-az/pest-and-termite/bee-wasp-removal",
+   "impressions": 193,
+   "clicks": 0,
+   "position": 14.4
+  },
+  {
+   "page": "/gilbert-az/pest-and-termite/bed-bug-treatment",
+   "impressions": 190,
+   "clicks": 0,
+   "position": 16.4
+  },
+  {
+   "page": "/mesa-az/plumbing-and-water-heaters/sewer-line-services",
+   "impressions": 189,
+   "clicks": 0,
+   "position": 22.2
+  },
+  {
+   "page": "/queen-creek-az/weed-and-lawn-care",
+   "impressions": 188,
+   "clicks": 1,
+   "position": 9.3
+  },
+  {
+   "page": "/paradise-valley-az/plumbing-and-water-heaters/sewer-line-services",
+   "impressions": 187,
+   "clicks": 0,
+   "position": 15.2
+  },
+  {
+   "page": "/sahuarita-az/pest-and-termite/ant-control",
+   "impressions": 186,
+   "clicks": 0,
+   "position": 23.3
+  },
+  {
+   "page": "/tempe-az/plumbing-and-water-heaters/re-piping",
+   "impressions": 185,
+   "clicks": 0,
+   "position": 17.2
+  },
+  {
+   "page": "/gold-canyon-az/plumbing-and-water-heaters/water-softener",
+   "impressions": 184,
+   "clicks": 0,
+   "position": 19.1
+  },
+  {
+   "page": "/marana-az/pest-and-termite/bee-wasp-removal",
+   "impressions": 183,
+   "clicks": 0,
+   "position": 9.3
+  },
+  {
+   "page": "/vail-az/pest-and-termite/rodent-exclusion",
+   "impressions": 181,
+   "clicks": 0,
+   "position": 13.5
+  },
+  {
+   "page": "/casa-grande-az/pest-and-termite/rodent-exclusion",
+   "impressions": 180,
+   "clicks": 2,
+   "position": 20.9
+  },
+  {
+   "page": "/vail-az/weed-and-lawn-care/gravel-rock-yard-maintenance",
+   "impressions": 177,
+   "clicks": 1,
+   "position": 14.5
+  },
+  {
+   "page": "/apache-junction-az/plumbing-and-water-heaters/water-heater-installation",
+   "impressions": 177,
+   "clicks": 0,
+   "position": 15.4
+  },
+  {
+   "page": "/tucson-az/plumbing-and-water-heaters",
+   "impressions": 176,
+   "clicks": 0,
+   "position": 24.1
+  },
+  {
+   "page": "/anthem-az/plumbing-and-water-heaters/re-piping",
+   "impressions": 175,
+   "clicks": 0,
+   "position": 15.8
   }
  ]
 }
