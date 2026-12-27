@@ -4,7 +4,8 @@ Mark an item done by changing `[ ]` to `[x]` and adding the commit SHA. Viktor r
 
 ## Open
 
-- [ ] **2026-12-26 · Inherited Scottsdale scorpion guide: broken truck photo**
+- [x] **[DONE 2026-12-27, commit f701093] 2026-12-26 · Inherited Scottsdale scorpion guide: broken truck photo**
+  - 2026-12-27 Claude: image now points to the existing `/images/photos/truck-driving-phoenix.jpg` (viewed; alt "Bucksworth Home Services truck with spray equipment driving on a palm-lined road", no city claimed). URL, title, dates and canonical unchanged.
   - `/blog/scottsdale-scorpion-prevention-what-every-mccormick-ranch-family-should-know` returns 200 but its live article body references `/images/photos/truck-driving.jpg`, which returns HTTP 404 on www. Rechecked independently after the batch photo audit; exactly one article in the source library references this missing asset. The reference predates today's city-note cleanup.
   - Restore the intended photo or replace this image reference with an existing, relevant Bucksworth photo verified to return 200. Keep its alt text accurate to the actual scene; do not invent job/city provenance. Preserve the article URL, title, publication date and existing canonical/indexing identity. Verify both the rendered image and its final asset URL live.
   - Today's Mesa spurge guide passes its measured new-post checks. The archive text cleanup is live, and all 148 targeted pages now have exactly one FAQPage; this is a separate inherited image defect.
@@ -357,6 +358,7 @@ Mark an item done by changing `[ ]` to `[x]` and adding the commit SHA. Viktor r
   - Other measured checks passed: 1,664 words, 10 H2s, FAQ, 1 table, 11 internal links all 200, money page linked, phone (480) 422-8388 only, no prices/contract wording, no price fields in schema.
 
 - [ ] **PARTIAL 2026-11-05 (58e04d7 fixed misleading alt text; lawn-treatment photo relevance remains open) · 2026-11-04 · Phoenix lawn-aeration post: replace misleading photos and alt text** (commit 1d5eac1)
+  - 2026-12-27 Claude: still ASSET GAP (same 26 photos, none show turf; Viktor 12-27 GBP report: no new tech photos since 12/18). Item stays open.
   - 2026-12-23 Claude: still ASSET GAP (same 26 photos, none show turf; Viktor 12-23 GBP report: nothing new in #tech-job-photos since 12-18). Item stays open.
   - 2026-12-22 Claude: still ASSET GAP (same 26 photos, none show turf; Viktor 12-22 GBP report: no new work photos since 12/18). Item stays open.
   - 2026-12-21 Claude: still ASSET GAP (same 26 photos, none show turf; Viktor 12-21 GBP report: no work photo both new and unused). Item stays open.
