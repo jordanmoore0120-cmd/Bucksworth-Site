@@ -1521,5 +1521,38 @@
     ],
     "h2": 8,
     "faq": 6
+  },
+  {
+    "date": "2026-12-27",
+    "slug": "brown-widow-spiders-in-arizona-what-gilbert-homeowners-should-know-about-telling-them-from-black-widows",
+    "city": "gilbert-az",
+    "vertical": "pest-and-termite",
+    "sub_service": "spider-prevention (brown widow vs black widow identification)",
+    "target_question": "are there brown widow spiders in arizona (brown widow spider / brown widow vs black widow / brown widow arizona / brown widow egg sac)",
+    "az_volume": "'brown widow spider' 1,600/mo (May, Jun, Aug 2026 2,400; Dec 2025 and Jan 2026 720; no CPC returned), 'brown widow arizona' 260, 'brown widow spider bite' 70, 'brown widow vs black widow' 50. Related service term 'spider exterminator' 590, CPC $27.31. Live DataForSEO Google Ads volume, Arizona, 2026-12-27. Rejected: wolf spider 12,100 and wolf spider arizona 1,900 (5 city posts already target it), palo verde beetle 8,100 (no CPC), silverfish 6,600 (/silverfish-pest-control owns it), drain flies / sewer flies 1,600 (Tucson and Mesa posts own it), roof rat 1,600 (many posts), mud daubers 1,300 (peaks May to July), gophers arizona 590 (CPC $9.23, but gophers are not in knowledge/services-truth.json).",
+    "queue_rank": "none (blog-queue.json from 11-08 is used up)",
+    "source": "live DataForSEO via Zapier 2026-12-27",
+    "money_page_linked": "/gilbert-az/pest-and-termite/spider-prevention",
+    "striking_distance_linked": [
+      "/phoenix-az/pest-and-termite/spider-prevention (striking-distance.json 11-08: 16.2; 'spider exterminator phoenix az' 19.5 in the live GSC feed 12-27)"
+    ],
+    "serp_type": "informational (live DataForSEO SERP 2026-12-27, 'brown widow spider', Phoenix, depth 20: AI Overview, organic, People Also Ask; UC Riverside, UF/IFAS, Clemson and Natural History Museum guides; no local pack). AI Overview citations were not returned by the pull.",
+    "gate": "topic-check exit 0 for 'brown widow spider'; the phrase appeared in no existing post; no brown widow query in the live 28-day GSC feed.",
+    "information_gain": "Counts of confirmed iNaturalist records (5 brown vs 615 western black widow in Maricopa County, 11 vs 2,620 statewide, read 2026-12-27), so a brown widow look-alike in Gilbert is more likely a young black widow; three-way ID table that includes the young black widow.",
+    "sources": [
+      "https://cisr.ucr.edu/invasive-species/brown-widow-spider",
+      "https://ipm.ucanr.edu/PMG/PESTNOTES/pn74149.html",
+      "https://aridspiders.nmsu.edu/taxonomic/entelegynes.html",
+      "https://aridspiders.nmsu.edu/spiders/venomous.html",
+      "https://www.inaturalist.org/taxa/47383-Latrodectus-geometricus"
+    ],
+    "word_count": 1703,
+    "internal_links": 11,
+    "images": [
+      "/images/photos/tech-backyard-service.jpg",
+      "/images/photos/tech-outdoor-service.jpg"
+    ],
+    "h2": 9,
+    "faq": 6
   }
 ]
