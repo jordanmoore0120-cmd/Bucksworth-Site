@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-27T16:25:12.642419+00:00",
+ "generated": "2026-12-28T12:36:25.021726+00:00",
  "sources": {
-  "gsc": "Search Console 2026-09-26..2026-12-25"
+  "gsc": "Search Console 2026-09-27..2026-12-26"
  },
  "note": "GSC 90d results for posts in publish-log.json",
  "posts": [
@@ -57,7 +57,7 @@
    "az_volume": 1600,
    "queue_rank": 1,
    "money_page_linked": "/mesa-az/pest-and-termite/termite-treatment",
-   "impressions": 1046,
+   "impressions": 1083,
    "clicks": 5,
    "position": 35.0
   },
@@ -86,9 +86,9 @@
    "queue_rank": 4,
    "money_page_linked": "/chandler-az/pest-and-termite/mosquito-control",
    "serp_type": "how-to/blog informational (queue data; live SERP not re-pulled, no Zapier DataForSEO in this run)",
-   "impressions": 351,
+   "impressions": 355,
    "clicks": 1,
-   "position": 12.8
+   "position": 13.0
   },
   {
    "date": "2026-10-10",
@@ -102,9 +102,9 @@
    "money_page_linked": "/chandler-az/pest-and-termite/bee-wasp-removal",
    "serp_type": "informational how-to/ID (queue data; live SERP not pulled, no DataForSEO via Zapier this run)",
    "gate": "topic-check pass; queue rank 2 fails topic-check, rank 3 overlaps the 2026-09-30 Mesa bed bug inspection post",
-   "impressions": 1188,
+   "impressions": 1216,
    "clicks": 2,
-   "position": 23.3
+   "position": 23.4
   },
   {
    "date": "2026-10-11",
@@ -118,8 +118,8 @@
    "money_page_linked": "/mesa-az/weed-and-lawn-care/post-emergent-weed-treatment",
    "serp_type": "informational product/how-to (queue data; live SERP not pulled, no DataForSEO via Zapier this run)",
    "gate": "topic-check pass; rank 1 fails (Mesa termite post exists), rank 2/5 published, rank 3/4 bed bug cluster overlaps the 2026-09-30 Mesa bed bug post, rank 6 overlaps bumble bee post cluster; striking-distance pages linked: /mesa-az/weed-and-lawn-care, /mesa-az/weed-and-lawn-care/overseeding",
-   "impressions": 475,
-   "clicks": 6,
+   "impressions": 486,
+   "clicks": 7,
    "position": 8.1
   },
   {
@@ -134,7 +134,7 @@
    "money_page_linked": "/mesa-az/pest-and-termite/roach-elimination",
    "serp_type": "informational how-to/ID (queue data; live SERP not pulled, DataForSEO via Zapier unavailable this run)",
    "gate": "topic-check pass; queue ranks 1-2 fail topic-check (existing bed bug pages); rank 3 passes; existing Mesa roach post targets general 'getting rid of cockroaches', not German-specific; striking-distance pages linked: /mesa-az/pest-and-termite, /mesa-az",
-   "impressions": 2988,
+   "impressions": 3024,
    "clicks": 1,
    "position": 33.3
   },
@@ -150,9 +150,9 @@
    "money_page_linked": "/phoenix-az/pest-and-termite/bed-bug-treatment",
    "serp_type": "informational how-to (queue data; live SERP not pulled, DataForSEO via Zapier not checked this run)",
    "gate": "topic-check on queue rank 1 flags only generic bed-bug service pages (city+service money pages, bed bug treatment posts); no existing post targets 'how to get rid of bed bugs'; Mesa post targets 'what do bed bugs look like' (different intent); striking-distance pages linked: /phoenix-az, /phoenix-az/pest-and-termite/spider-prevention",
-   "impressions": 3841,
+   "impressions": 3883,
    "clicks": 0,
-   "position": 46.3
+   "position": 46.2
   },
   {
    "date": "2026-10-14",
@@ -166,9 +166,9 @@
    "money_page_linked": "/phoenix-az/weed-and-lawn-care/bermuda-grass-control",
    "serp_type": "informational how-to (queue data; live SERP/DataForSEO not pulled this run)",
    "gate": "queue ranks 1-3 skipped (1-2 bed bug pages exist, 3 published 10-12); topic-check on rank 4 passes; no post targets seeding bermuda (existing Phoenix overseeding posts target winter rye overseeding, post explains the difference and links them); linked overseeding + pre-emergent + Tempe bermuda pages",
-   "impressions": 638,
+   "impressions": 656,
    "clicks": 2,
-   "position": 17.0
+   "position": 16.9
   },
   {
    "date": "2026-10-15",
@@ -182,9 +182,9 @@
    "money_page_linked": "/mesa-az/pest-and-termite/scorpion-control",
    "serp_type": "informational how-to/ID (queue data; live SERP/DataForSEO not pulled this run)",
    "gate": "topic-check pass for \"what can/do scorpions eat\"; queue ranks 1-4 skipped (1,3,4 published 10-12..10-14; 2 fails topic-check); no existing scorpion post targets diet; striking-distance pages linked: /mesa-az/pest-and-termite, /mesa-az",
-   "impressions": 3340,
-   "clicks": 10,
-   "position": 9.5
+   "impressions": 3392,
+   "clicks": 11,
+   "position": 9.6
   },
   {
    "date": "2026-10-16",
@@ -214,9 +214,9 @@
    "money_page_linked": "/queen-creek-az/pest-and-termite/mosquito-control",
    "serp_type": "informational how-to/ID (queue data generated 10-11; live SERP/DataForSEO not pulled this run)",
    "gate": "topic-check pass for \"bed bugs vs mosquitoes bites\" and \"bed bug bites vs mosquito bites\"; queue ranks 1-7 used or blocked; no existing post/title targets this comparison (roach-bite post has a small bite table but targets cockroach bites); striking-distance pages linked: /queen-creek-az/pest-and-termite/scorpion-control, /queen-creek-az/pest-and-termite/ant-control, /queen-creek-az",
-   "impressions": 675,
+   "impressions": 691,
    "clicks": 0,
-   "position": 24.6
+   "position": 24.9
   },
   {
    "date": "2026-10-18",
@@ -230,9 +230,9 @@
    "money_page_linked": "/mesa-az/pest-and-termite/spider-prevention",
    "serp_type": "informational medical/ID (queue data generated 10-11; live SERP/DataForSEO not pulled this run)",
    "gate": "topic-check pass for \"can black widow spiders kill you\" and \"black widow spider mesa\"; queue ranks 1-8 used or blocked; existing Mesa spider post targets control not bite danger; striking-distance pages linked: /mesa-az/pest-and-termite, /mesa-az/pest-and-termite/scorpion-control, /mesa-az",
-   "impressions": 664,
+   "impressions": 685,
    "clicks": 0,
-   "position": 20.8
+   "position": 21.2
   },
   {
    "date": "2026-10-19",
@@ -246,7 +246,7 @@
    "money_page_linked": "/tempe-az/pest-and-termite/mosquito-control",
    "serp_type": "informational how-to/list (queue data generated 10-18; live SERP/DataForSEO not pulled this run)",
    "gate": "topic-check pass for \"plants to prevent mosquitoes\"; rank 1 (termites) fails topic-check; only other Tempe mosquito post is monsoon season, different question; striking-distance pages linked: /mesa-az/pest-and-termite, /chandler-az/pest-and-termite, /tempe-az/pest-and-termite",
-   "impressions": 384,
+   "impressions": 385,
    "clicks": 1,
    "position": 6.0
   },
@@ -262,7 +262,7 @@
    "money_page_linked": "/mesa-az/pest-and-termite/mosquito-control",
    "serp_type": "informational list/product roundup (queue data generated 10-18; live SERP/DataForSEO not pulled this run)",
    "gate": "topic-check pass for \"best mosquitoes repellents\"; rank 1 fails topic-check, rank 2 already published 10-19; no existing repellent title in index.json; Mesa mosquito posts cover 85208 control and fruit flies, different questions; striking-distance pages linked: /mesa-az/pest-and-termite",
-   "impressions": 198,
+   "impressions": 199,
    "clicks": 0,
    "position": 7.9
   },
@@ -358,9 +358,9 @@
    "money_page_linked": "/mesa-az/pest-and-termite/scorpion-control",
    "serp_type": "informational how-it-works (queue data generated 10-25; live SERP/DataForSEO not pulled this run, no Zapier)",
    "gate": "topic-check pass for \"how do scorpions breed\"; no breed/mating/reproduce title in index.json or publish-log; rank1 and rank3 fail topic-check, rank2 skipped (prior overlap with Mesa ant posts), rank4 low volume (50); striking-distance page linked: /mesa-az/pest-and-termite",
-   "impressions": 1144,
+   "impressions": 1170,
    "clicks": 2,
-   "position": 10.5
+   "position": 10.6
   },
   {
    "date": "2026-10-30",
@@ -374,9 +374,9 @@
    "money_page_linked": "/tempe-az/pest-and-termite/scorpion-control",
    "serp_type": "informational health/safety question (queue data generated 10-25; live SERP/DataForSEO not pulled this run, Zapier not used)",
    "gate": "topic-check pass for 'can you die from a scorpion sting'; rank1 fails topic-check (existing termite posts), rank2 skipped (ant overlap), rank3 fails (roof rat posts), rank4 low volume (50), rank5 and rank6 already published, rank7 'how many legs do scorpions have' skipped as near-variant of the QC arachnid post, rank8 fails (pack rat post); Avondale 'what does a scorpion sting look like' is different intent (appearance) and is linked; striking-distance pages linked: /mesa-az/pest-and-termite, /chandler-az/pest-and-termite/scorpion-control, /tempe-az/pest-and-termite",
-   "impressions": 1432,
+   "impressions": 1469,
    "clicks": 3,
-   "position": 18.1
+   "position": 18.2
   },
   {
    "date": "2026-10-31",
@@ -390,9 +390,9 @@
    "money_page_linked": "/scottsdale-az/pest-and-termite/ant-control",
    "serp_type": "informational how-to question (queue data generated 10-25; live SERP/DataForSEO/Zapier not pulled this run)",
    "gate": "topic-check pass for 'how to repel sugar ants' (no owning URL); ranks 1-4, 7-9 fail/skip per 10-30 gate or published; rank 10 lawn fertilizer lower volume (50). Existing Scottsdale ant post (Troon North, colony control service) and Glendale 'sugar ants keep coming back after spray' are different intents and are linked. Striking-distance pages linked: /mesa-az/pest-and-termite, /phoenix-az/pest-and-termite",
-   "impressions": 11,
+   "impressions": 13,
    "clicks": 0,
-   "position": 8.2
+   "position": 8.3
   },
   {
    "date": "2026-11-01",
@@ -406,9 +406,9 @@
    "money_page_linked": "/scottsdale-az/weed-and-lawn-care/lawn-fertilization",
    "serp_type": "informational best-product question (queue data generated 10-25; live SERP/DataForSEO/Zapier not pulled this run)",
    "gate": "topic-check pass for 'best grass lawn fertilizer'. Queue ranks 1-9, 11 published/skipped earlier; rank 12 'signs of white ants in house' skipped (termite-signs posts in ~10 cities, white ants = termites); rank 13 wood boring bees skipped (near-variant of Chandler carpenter bee post, 50 vol); rank 14 crabgrass vs bermuda fails topic-check. Overlap note: existing Scottsdale fertilization post (McDowell Sonoran) is service-angle; this post targets product/timing question and links to it. Striking-distance pages linked: /tempe-az/weed-and-lawn-care, /phoenix-az/weed-and-lawn-care/overseeding. Information gain: season-by-season Bermuda vs winter-rye table + pre-emergent/overseed conflict",
-   "impressions": 964,
+   "impressions": 986,
    "clicks": 4,
-   "position": 14.5
+   "position": 14.4
   },
   {
    "date": "2026-11-02",
@@ -422,9 +422,9 @@
    "money_page_linked": "/tempe-az/pest-and-termite/bee-wasp-removal",
    "serp_type": "informational how-to question (queue data generated 11-01; live SERP/DataForSEO/Zapier not pulled this run)",
    "gate": "topic-check pass (no owning URL). Rank 1 termites and rank 3 roof rats owned by existing posts; rank 2 near-variant of the 2023 'how-to-get-rid-of-ants' post; rank 5 near-variant of the Queen Creek 'are scorpions arachnids / eight legs' post. Chandler 'do bumble bees sting' is a different intent and is linked. Striking-distance pages linked: /mesa-az/pest-and-termite, /phoenix-az/pest-and-termite",
-   "impressions": 440,
+   "impressions": 454,
    "clicks": 0,
-   "position": 39.5
+   "position": 39.6
   },
   {
    "date": "2026-11-03",
@@ -438,9 +438,9 @@
    "money_page_linked": "/phoenix-az/weed-and-lawn-care/pre-emergent-weed-control",
    "serp_type": "informational definition question (queue data generated 11-01; live SERP/DataForSEO/Zapier not pulled this run)",
    "gate": "topic-check pass for 'what is a pre emergent herbicide'. Queue rank 6 pack rats fails topic-check (Tucson rodent post), rank 7 white ants skipped earlier, rank 8 crabgrass vs bermuda fails earlier, rank 9 passes: no definitional pre-emergent post exists (existing pre-emergent posts are city timing/service angle; Mesa 'window most homeowners miss' is timing). Striking-distance page linked: /phoenix-az/pest-and-termite. Information gain: pre vs post vs weed-type tables plus fall/winter/late-winter action calendar including what to do if weeds are already up in early November",
-   "impressions": 157,
+   "impressions": 163,
    "clicks": 2,
-   "position": 19.9
+   "position": 20.4
   },
   {
    "date": "2026-11-04",
@@ -454,9 +454,9 @@
    "money_page_linked": "/phoenix-az/weed-and-lawn-care/weed-and-feed-program",
    "serp_type": "informational how-to question; live DataForSEO SERP pulled 2026-11-04 (Phoenix, desktop): AI Overview + extension/lawn-brand articles + People Also Ask + videos, no local pack, no service pages",
    "gate": "topic-check pass for 'lawn care when to aerate' (no owning URL; no aeration posts in index.json, no aerat queries in gsc-ranking-map). Rank 10 overseeding and rank 11 weed-and-feed fail topic-check (dozens of existing posts/pages); rank 13 owned by /phoenix-az/weed-and-lawn-care (split query). Striking-distance pages linked: /phoenix-az/pest-and-termite. Information gain: aerate-vs-pre-emergent sequencing table (aeration breaks the barrier) + Phoenix Bermuda month-by-month aeration calendar; honest note that core aeration is not a Bucksworth service",
-   "impressions": 566,
-   "clicks": 22,
-   "position": 10.4
+   "impressions": 581,
+   "clicks": 24,
+   "position": 10.2
   },
   {
    "date": "2026-11-06",
@@ -470,9 +470,9 @@
    "money_page_linked": "/phoenix-az/pest-and-termite/termite-treatment",
    "serp_type": "informational question (queue data generated 11-01; live SERP/DataForSEO/Zapier not pulled this run)",
    "gate": "topic-check pass (no owning URL). Rank 1 termites and rank 3 roof rats owned by existing posts; rank 2 near-variant of 2023 ants post; rank 4 published 11-02; rank 5 pack rats and ranks 7-10 owned. Striking-distance pages linked: /phoenix-az/pest-and-termite, /mesa-az/pest-and-termite",
-   "impressions": 229,
+   "impressions": 240,
    "clicks": 0,
-   "position": 21.6
+   "position": 21.4
   },
   {
    "date": "2026-11-09",
@@ -553,7 +553,7 @@
    "serp_type": "informational + product mix (live DataForSEO SERP 2026-11-13, Phoenix mobile: AI Overview, PAA, popular products, perspectives; guides from bhg, lanaturo, plantwise, lawnphix, reddit/forums, retailer product pages). getyourbucksworth.com not in top 20. Blog matches the dominant guide intent.",
    "gate": "topic-check exit 0. No title/target_question/GSC query with 'pet safe'/'safe for pets'. Closest: /blog/best-weed-killer-for-mesa-yards-... (target 'best weed killer', one H2 on spraying around pets) - different SERP, now linked from this post as the product guide. Rejected: german vs american cockroaches (topic-check exit 1, Mesa german roach post), termites vs ants (Phoenix white-ants post), how to eradicate bermuda grass (owned), where black widows live (Mesa black widow post). Striking-distance pages linked: /queen-creek-az/weed-and-lawn-care/weed-and-feed-program (pos 15.9), /san-tan-valley-az (pos 17.0).",
    "information_gain": "EPA label rules ban 'safe/non-toxic' claims, so 'pet safe' is marketing; local dog hazards are the weeds themselves (foxtail barley awns, puncturevine burrs) and pre-emergent cuts spray days for pet owners.",
-   "impressions": 212,
+   "impressions": 215,
    "clicks": 0,
    "position": 10.8
   },
@@ -575,7 +575,7 @@
     "/mesa-az/weed-and-lawn-care (pos 16.0)"
    ],
    "information_gain": "Contact-only mechanism explained per ingredient (Epsom salt is a nutrient, soap only a surfactant); salt lingers in low-rainfall caliche soils; weed-by-weed table of how a vinegar recipe does on Apache Junction winter and monsoon weeds; cites University of Illinois Extension.",
-   "impressions": 443,
+   "impressions": 461,
    "clicks": 2,
    "position": 10.8
   },
@@ -598,9 +598,9 @@
     "/san-tan-valley-az/pest-and-termite/scorpion-control (pos 21.6)"
    ],
    "information_gain": "Explains why a homemade bait must be slow (UC IPM) and the 4 failure modes (too strong, dries out in desert air, colony switched to protein, multi-queen colonies); species table for STV ants with foods from UC IPM and whether a sugar bait helps; borax safety facts from NPIC (eye/skin, infants, pets within 2 hours) + Poison Control number; STV-specific causes (graded desert lots, irrigation, monsoon, slider/expansion-joint entries).",
-   "impressions": 1987,
+   "impressions": 2058,
    "clicks": 3,
-   "position": 15.9
+   "position": 16.2
   },
   {
    "date": "2026-11-16",
@@ -642,9 +642,9 @@
     "/florence-az/pest-and-termite (pos 9.2)"
    ],
    "information_gain": "Caste explanation (only alates fly), AZ species swarm-season table (Heterotermes monsoon dusk swarms, Reticulitermes spring daytime, Gnathamitermes, drywood), indoor vs outdoor swarm diagnosis, first-hour checklist, AJ-specific risk factors (Superstition desert edge, monsoon runoff, manufactured + site-built housing mix); cites UC IPM termite pest note and UA Extension.",
-   "impressions": 886,
+   "impressions": 942,
    "clicks": 1,
-   "position": 21.2
+   "position": 21.4
   },
   {
    "date": "2026-11-18",
@@ -664,7 +664,7 @@
     "/san-tan-valley-az/pest-and-termite"
    ],
    "information_gain": "Cricket -> bark scorpion food-chain angle with Florence-specific causes (field edges drying, Gila River corridor, new-build coach lights in Anthem at Merrill Ranch / Magic Ranch); real Arizona month-by-month search-demand table from DataForSEO; honest DIY-remedy table; cites UC IPM crickets page.",
-   "impressions": 268,
+   "impressions": 271,
    "clicks": 1,
    "position": 9.0
   },
@@ -732,9 +732,9 @@
     "/gilbert-az/pest-and-termite"
    ],
    "information_gain": "UC IPM Pest Note 74102 facts (European earwig introduced early 1900s, 3/4 inch, male vs female cerci, not dangerous, enter homes when outdoors too dry/hot/cold, no indoor spraying, yellow/sodium bulbs, newspaper/cardboard traps, spinosad baits weak when other food present); real AZ month-by-month search-demand table showing June peak; earwig vs silverfish/cricket/roach/pill bug ID table; DIY vs pro table; Mesa angle (Downtown Mesa/Dobson Ranch irrigated yards vs Eastmark/Las Sendas gravel, AC condensate, potted plants); scorpion food-chain link.",
-   "impressions": 138,
+   "impressions": 140,
    "clicks": 0,
-   "position": 25.2
+   "position": 24.9
   },
   {
    "date": "2026-11-22",
@@ -821,9 +821,9 @@
     "/mesa-az/pest-and-termite (pos 8.4, 255K imp)"
    ],
    "information_gain": "Pepsis/Hemipepsis spider wasps (Pompilidae), 18 Pepsis + 3 Hemipepsis US species mostly in Southwest deserts; up to 2.5 in; adults nectar-feed on milkweed, western soapberry, mesquite; female life cycle (paralyze, drag to burrow, single egg, larva feeds on live spider); males hill-top on tall plants; docile; Schmidt pain scale near top (second to bullet ant), pain ~5 min, redness up to a week, not dangerous unless allergic. Real AZ month-by-month demand table; stinging-insect comparison table (tarantula hawk, velvet ant, paper wasp, yellowjacket, honey bee). Apache Junction angle: 85119/85120/85118, Superstition Foothills, Apache Trail, Lost Dutchman State Park, Goldfield Ghost Town, W Houston Ave office. Honest service angle: single tarantula hawks need no treatment; we remove nesting paper wasps, yellowjackets and bees.",
-   "impressions": 178,
+   "impressions": 180,
    "clicks": 2,
-   "position": 15.4
+   "position": 15.3
   },
   {
    "date": "2026-11-26",
@@ -870,9 +870,9 @@
     "/gilbert-az/pest-and-termite/mosquito-control (pos 15.7)",
     "/mesa-az/pest-and-termite (pos 8.4)"
    ],
-   "impressions": 175,
+   "impressions": 176,
    "clicks": 0,
-   "position": 13.0
+   "position": 12.9
   },
   {
    "date": "2026-11-28",
@@ -896,7 +896,7 @@
     "/queen-creek-az/weed-and-lawn-care/weed-and-feed-program (pos 15.9)",
     "/mesa-az/weed-and-lawn-care (pos 16.0)"
    ],
-   "impressions": 142,
+   "impressions": 144,
    "clicks": 0,
    "position": 8.4
   },
@@ -948,9 +948,9 @@
     "/tempe-az/weed-and-lawn-care (pos 15.1)",
     "/apache-junction-az/weed-and-lawn-care (pos 12.8)"
    ],
-   "impressions": 406,
+   "impressions": 407,
    "clicks": 5,
-   "position": 8.2
+   "position": 8.1
   },
   {
    "date": "2026-12-01",
@@ -1075,9 +1075,9 @@
     "/apache-junction-az (pos 11.0)",
     "/apache-junction-az/weed-and-lawn-care (pos 12.8)"
    ],
-   "impressions": 179,
+   "impressions": 183,
    "clicks": 1,
-   "position": 7.2
+   "position": 7.1
   },
   {
    "date": "2026-12-06",
@@ -1100,7 +1100,7 @@
     "/maricopa-az/weed-and-lawn-care (11-08 list)",
     "/maricopa-az/pest-and-termite (11-08 list)"
    ],
-   "impressions": 441,
+   "impressions": 486,
    "clicks": 1,
    "position": 11.7
   },
@@ -1126,9 +1126,9 @@
     "/sahuarita-az/weed-and-lawn-care (11-08 list, pos 17.0)",
     "/marana-az/weed-and-lawn-care/pre-emergent-weed-control (11-08 list, pos 18.1)"
    ],
-   "impressions": 180,
+   "impressions": 213,
    "clicks": 1,
-   "position": 9.0
+   "position": 9.5
   },
   {
    "date": "2026-12-08",
@@ -1151,9 +1151,9 @@
     "/apache-junction-az/weed-and-lawn-care (11-08 list, pos 12.8)",
     "/mesa-az/weed-and-lawn-care (11-08 list, pos 16.0)"
    ],
-   "impressions": 64,
+   "impressions": 67,
    "clicks": 0,
-   "position": 13.4
+   "position": 13.1
   },
   {
    "date": "2026-12-09",
@@ -1176,9 +1176,9 @@
     "/san-tan-valley-az (11-08 list, pos 17.0)",
     "/florence-az/pest-and-termite (11-08 list, pos 9.2)"
    ],
-   "impressions": 235,
+   "impressions": 252,
    "clicks": 0,
-   "position": 30.1
+   "position": 29.8
   },
   {
    "date": "2026-12-10",
@@ -1202,9 +1202,9 @@
    "h2": 8,
    "faq": 5,
    "internal_links": 11,
-   "impressions": 200,
+   "impressions": 217,
    "clicks": 1,
-   "position": 9.4
+   "position": 9.3
   },
   {
    "date": "2026-12-11",
@@ -1232,9 +1232,9 @@
    "h2": 10,
    "faq": 6,
    "internal_links": 12,
-   "impressions": 43,
+   "impressions": 46,
    "clicks": 1,
-   "position": 21.5
+   "position": 22.4
   },
   {
    "date": "2026-12-12",
@@ -1374,9 +1374,9 @@
    ],
    "h2": 10,
    "faq": 6,
-   "impressions": 449,
+   "impressions": 503,
    "clicks": 0,
-   "position": 23.1
+   "position": 22.9
   },
   {
    "date": "2026-12-16",
@@ -1407,7 +1407,7 @@
    ],
    "h2": 10,
    "faq": 6,
-   "impressions": 803,
+   "impressions": 899,
    "clicks": 0,
    "position": 21.7
   },
