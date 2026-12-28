@@ -10,6 +10,7 @@
  *  - 2026-10-07 bee9ed8: hub + sub-service cross-link blocks, guarantee wording
  *  - 2026-10-09 aa13a71: sitewide entity copy (home, city, about, reviews,
  *    request-service), AJ + San Tan Valley scorpion local notes
+ *  - 2026-12-28: "exterminator" section on the Phoenix and Mesa pest hubs
  *  - 2026-10-10 86d1433: "How to choose a pest control company" table on pest hubs
  */
 
@@ -34,8 +35,14 @@ const SUB_SERVICE_MODIFIED: Record<string, string> = {
 };
 const SUB_SERVICE_DEFAULT = "2026-10-07";
 
-export function serviceHubModified(serviceSlug: string): string {
-  return SERVICE_HUB_MODIFIED[serviceSlug] ?? SERVICE_HUB_DEFAULT;
+/** City hubs whose own main content changed after the service-wide date. */
+const CITY_HUB_MODIFIED: Record<string, string> = {
+  "phoenix-az/pest-and-termite": "2026-12-28",
+  "mesa-az/pest-and-termite": "2026-12-28",
+};
+
+export function serviceHubModified(serviceSlug: string, citySlug?: string): string {
+  return (citySlug ? CITY_HUB_MODIFIED[`${citySlug}/${serviceSlug}`] : undefined) ?? SERVICE_HUB_MODIFIED[serviceSlug] ?? SERVICE_HUB_DEFAULT;
 }
 
 export function subServiceModified(citySlug: string, serviceSlug: string, subSlug: string): string {

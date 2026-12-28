@@ -1538,7 +1538,7 @@
     ],
     "serp_type": "informational (live DataForSEO SERP 2026-12-27, 'brown widow spider', Phoenix, depth 20: AI Overview, organic, People Also Ask; UC Riverside, UF/IFAS, Clemson and Natural History Museum guides; no local pack). AI Overview citations were not returned by the pull.",
     "gate": "topic-check exit 0 for 'brown widow spider'; the phrase appeared in no existing post; no brown widow query in the live 28-day GSC feed.",
-    "information_gain": "Counts of confirmed iNaturalist records (5 brown vs 615 western black widow in Maricopa County, 11 vs 2,620 statewide, read 2026-12-27), so a brown widow look-alike in Gilbert is more likely a young black widow; three-way ID table that includes the young black widow.",
+    "information_gain": "Counts of confirmed iNaturalist records (5 brown vs 615 western black widow in Maricopa County, 11 vs 2,620 statewide, read 2026-12-27) (submitted photos, not a survey of Gilbert homes); three-way ID table that includes the young black widow.",
     "sources": [
       "https://cisr.ucr.edu/invasive-species/brown-widow-spider",
       "https://ipm.ucanr.edu/PMG/PESTNOTES/pn74149.html",
@@ -1553,6 +1553,38 @@
       "/images/photos/tech-outdoor-service.jpg"
     ],
     "h2": 9,
+    "faq": 6
+  },
+  {
+    "date": "2026-12-28",
+    "slug": "what-do-roach-eggs-look-like-what-tempe-homeowners-should-know-about-egg-cases-and-hatching",
+    "city": "tempe-az",
+    "vertical": "pest-and-termite",
+    "sub_service": "roach-elimination (egg case identification and hatching)",
+    "target_question": "what do roach eggs look like (roach eggs / cockroach eggs / roach egg case / ootheca / german roach eggs)",
+    "az_volume": "'roach eggs' = 'cockroach eggs' 1,000/mo (Jan and Apr 2026 1,600; CPC $0.51), 'what do roach eggs look like' 210, 'ootheca' 170, 'roach nest' 110, 'german cockroach eggs' 90. Related service term 'roach exterminator' 3,600, CPC $58.02. Live DataForSEO Google Ads volume, Arizona, 2026-12-28. Rejected: cheeseweed / mallow weed (own post 11-30), purslane 1,600 (mostly food intent, CPC $0.11), cellar spiders 1,900 (no CPC), carpenter ants 1,600 (winter low 590), flea bites 2,900 and dust mites 2,400 (health topics, service not confirmed), termite bait stations 480 (product intent).",
+    "queue_rank": "none (blog-queue.json from 11-08 is used up)",
+    "source": "live DataForSEO via Zapier 2026-12-28",
+    "money_page_linked": "/tempe-az/pest-and-termite/roach-elimination",
+    "striking_distance_linked": [
+      "/scottsdale-az/pest-and-termite/roach-elimination (22.1)",
+      "/tempe-az (16.9)"
+    ],
+    "serp_type": "informational (live DataForSEO SERP 2026-12-28, 'roach eggs', Phoenix, depth 20: AI Overview, organic guides, People Also Ask; no local pack). AI Overview citations were not returned by the pull.",
+    "gate": "topic-check exit 0 for 'roach egg case' and 'roach eggs'; 'what do roach eggs look like' only matched the termite queen post on the words 'look like' (different insect); no roach egg query in gsc-ranking-map.json. The Chandler ID post has one short egg case section, so it is linked, not repeated.",
+    "information_gain": "Egg case ID table by species with where it is left and what it means, plus a follow-up check calendar built on the published 14 to 35 day German egg stage.",
+    "sources": [
+      "https://ipm.ucanr.edu/home-and-landscape/cockroaches/",
+      "https://extension.psu.edu/german-cockroaches",
+      "https://extension.arizona.edu/sites/extension.arizona.edu/files/attachment/Cockroaches.pdf"
+    ],
+    "word_count": 1810,
+    "internal_links": 11,
+    "images": [
+      "/images/photos/tech-service-action.jpg",
+      "/images/photos/tech-treating-home.jpg"
+    ],
+    "h2": 8,
     "faq": 6
   }
 ]

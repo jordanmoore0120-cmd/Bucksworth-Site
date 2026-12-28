@@ -19,6 +19,7 @@ import ReviewsSection from "@/components/ReviewsSection";
 import { aggregateRating, tagForService } from "@/lib/reviews";
 import { getRelatedBlogPostsForServiceHub } from "@/lib/blog-links";
 import { getServiceHubOverride } from "@/lib/service-hub-overrides";
+import { EXTERMINATOR_SECTIONS } from "@/lib/exterminator-sections";
 import { nearestCities, anchorFor } from "@/lib/nearest-cities";
 import { serviceHubModified } from "@/lib/content-dates";
 
@@ -350,9 +351,13 @@ export default async function ServiceHubPage({ params }: ServiceHubProps) {
   const phoneRaw = getPhoneForBranchRaw(city.branch);
   const neighborhoods = getNeighborhoods(city.slug);
   const metro = city.branch === "phoenix" ? "Phoenix" : "Tucson";
+  const isPest = svcSlug === "pest-and-termite";
 
   // Check for service hub content override (unique content for priority pages)
   const hubOverride = getServiceHubOverride(citySlug, svcSlug);
+
+  // "Exterminator" searches (GSC 2026-12-28): only the hubs with real demand get this section
+  const exterminator = isPest ? EXTERMINATOR_SECTIONS[citySlug] : undefined;
 
   // Get related blog posts for internal cross-linking
   const relatedPosts = getRelatedBlogPostsForServiceHub(citySlug, svcSlug, 6);
@@ -391,7 +396,7 @@ export default async function ServiceHubPage({ params }: ServiceHubProps) {
     aggregateRating: aggregateRating(city.branch),
     areaServed: { "@type": "City", name: city.name },
     serviceType: service.name,
-    dateModified: serviceHubModified(service.slug),
+    dateModified: serviceHubModified(service.slug, city.slug),
     hasOfferCatalog: {
       "@type": "OfferCatalog",
       name: `${service.name} Services`,
@@ -503,6 +508,40 @@ export default async function ServiceHubPage({ params }: ServiceHubProps) {
             </div>
           </div>
         </section>
+
+        {/* ── EXTERMINATOR ANSWER BLOCK (site-task 147) ── */}
+        {exterminator && (
+          <section className="svc-hub-content">
+            <div className="svc-hub-content-inner">
+              <h2>Need an Exterminator in {city.name}?</h2>
+              <p>
+                {exterminator.answer} Call <a href={`tel:${phoneRaw}`}>{phone}</a> for a free inspection.
+              </p>
+              <div style={{ overflowX: "auto" }}>
+                <table style={{ width: "100%", borderCollapse: "collapse", margin: "16px 0", fontSize: "15px", lineHeight: 1.5 }}>
+                  <thead>
+                    <tr>
+                      <th scope="col" style={{ textAlign: "left", padding: "10px", borderBottom: "2px solid var(--navy)" }}>What you need</th>
+                      <th scope="col" style={{ textAlign: "left", padding: "10px", borderBottom: "2px solid var(--navy)" }}>What our technician does</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {exterminator.rows.map((r) => (
+                      <tr key={r.sub}>
+                        <th scope="row" style={{ textAlign: "left", padding: "10px", borderBottom: "1px solid var(--g200)" }}>
+                          <Link href={`/${city.slug}/pest-and-termite/${r.sub}`}>{r.label}</Link>
+                        </th>
+                        <td style={{ padding: "10px", borderBottom: "1px solid var(--g200)" }}>{r.does}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <h3>Is an exterminator the same as pest control?</h3>
+              <p>{exterminator.difference}</p>
+            </div>
+          </section>
+        )}
 
         {/* ── PROCESS STEPS ── */}
         <ProcessSteps steps={service.process} color={service.color} title={`Our ${service.name} Process in ${city.name}`} />

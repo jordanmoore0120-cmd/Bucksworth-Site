@@ -83,9 +83,9 @@ export const SERVICES: ServiceVertical[] = [
         name: "Spider Prevention",
         slug: "spider-prevention",
         icon: "spider",
-        shortDesc: "Black widow & brown recluse treatments",
+        shortDesc: "Black widow & desert recluse treatments",
         longDesc:
-          "Black widows and brown recluse spiders thrive in Arizona's climate. Our spider prevention program includes web removal, crack and crevice treatments, perimeter spraying, and reducing insect prey that attracts spiders. We keep your home safe from venomous species year-round.",
+          "Black widows and Arizona's native recluse spiders thrive in the desert climate. Our spider prevention program includes web removal, crack and crevice treatments, perimeter spraying, and reducing insect prey that attracts spiders. We keep your home safe from venomous species year-round.",
       },
       {
         name: "Rodent Exclusion",

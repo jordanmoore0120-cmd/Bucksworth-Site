@@ -56,12 +56,17 @@ function staticBlogLeaks() {
     { re: /\b(?:homeowner|family)\b(?:(?!<\/p>|\. )[\s\S]){0,120}\bcalled us (?:about|after|because|last|at)\b|<strong>Real example from/i, why: "Customer story with no source in the repo (AC/plumbing template, found 2026-12-27)." },
     { re: /(?:have |has )?(?:treated|overseeded|treating|servicing|we treat) (?:thousands|hundreds) of (?:(?!<\/p>|\. )[\s\S]){0,80}(?:properties|lawns)|Our data from|Tawny Crazy Ants|roughly 40% of the|over 70% of untreated/, only: /pest|weed|termite|scorpion|ant-|rodent|spider/, why: "Number or claim with no source in the repo (found 2026-12-27)." },
     { re: /50%(?:<\/strong>)? (?:compared to|less than|cheaper than)|50% savings vs/i, only: /pest|weed|termite|scorpion|ant-|rodent|spider/, why: "Unsupported savings comparison (found 2026-12-27)." },
+    { re: /%%/, why: "Doubled percent sign from the template (found 2026-12-28)." },
+    { re: /electrician alone was over|popped the hood of his truck/i, why: "Customer story with no source in the repo (rodent template, found 2026-12-28)." },
+    // Bucksworth prices (house rule: no prices). Cleaned in the June to August 2026 files; older plan posts are site-task 146 batch 2.
+    { re: /\$\s?\d[\d,]*\+?(?:\s?[–-]\s?\$?[\d,]+\+?)?\s?(?:\/|per )\s?(?:mo|month|visit|application|quarter|year)\b(?! \(|\.? ?fine)|(?:starts?|starting) at \$\s?\d/i, files: /data-2026-(?:0[6-9]|1\d)\.json/, only: /pest|weed|termite|scorpion|ant-|rodent|spider/, why: "Bucksworth price in a post (house rule: no prices, found 2026-12-28)." },
     { re: /"@type":\s*"FAQPage"/, why: "Inline FAQPage duplicates the one the template generates." },
   ];
   for (const f of fs.readdirSync(dir).filter((n) => /^data-.*\.json$/.test(n))) {
     for (const [slug, post] of Object.entries(JSON.parse(fs.readFileSync(path.join(dir, f), "utf8")))) {
       if (!live.has(slug)) continue;
       for (const r of RULES) {
+        if (r.files && !r.files.test(f)) continue;
         if (r.only && !r.only.test((post.categorySlugs || []).join(" "))) continue;
         const m = (post.content || "").match(r.re);
         if (m) add("FAIL", "blog-leak(src)", `/blog/${slug}`, `"…${post.content.slice(Math.max(0, m.index - 40), m.index + 60)}…" (${r.why})`, "Remove it from the post body. Keep URL, title and dates.");

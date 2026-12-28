@@ -78,7 +78,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     for (const svc of verticals) {
       entries.push({
         url: `${BASE}/${city.slug}/${svc.slug}`,
-        lastModified: serviceHubModified(svc.slug),
+        lastModified: serviceHubModified(svc.slug, city.slug),
         changeFrequency: "weekly",
         priority: 0.8,
       });

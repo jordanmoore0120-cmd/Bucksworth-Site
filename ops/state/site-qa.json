@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-27T16:17:50.128Z",
+  "ran_at": "2026-12-28T16:21:02.008Z",
   "base": "https://www.getyourbucksworth.com",
   "static_only": true,
   "fails": 1,
@@ -16,7 +16,7 @@
     {
       "sev": "WARN",
       "check": "service-truth(src)",
-      "where": "src/app/[city]/[service]/page.tsx:130",
+      "where": "src/app/[city]/[service]/page.tsx:131",
       "detail": "\"…rding follows knowledge/services-truth.json (treatment, not mowing or yard maintenance). */…\" (We don't mow.)",
       "fix": "Labels/menus/options: reword to the real service (weed control / treatment). Body copy: OK only as homeowner advice, never as something we do. NEVER change the URL slug (page-identity Rule #1); change the visible label only.",
       "count": 1
