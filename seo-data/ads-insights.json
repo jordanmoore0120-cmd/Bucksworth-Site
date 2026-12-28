@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-21T14:21Z",
+ "generated": "2026-12-28T14:27Z",
  "period": [
-  "2026-11-21",
-  "2026-12-20"
+  "2026-11-28",
+  "2026-12-27"
  ],
  "source": "Google Ads account 4486379637 (read-only pull by Viktor's google-ads-bot). Conversions are tracked actions, not unique customers or verified sales. One visitor may trigger multiple actions. Not matched to FieldRoutes booked jobs. LSA inquiry counts use creation dates within the stated period; geographic counts use Google's conversion attribution.",
  "landing_pages": [
@@ -22,12 +22,6 @@
   }
  ],
  "converting_search_terms": [
-  {
-   "term": "bucksworth",
-   "clicks": 1.0,
-   "cost": 4.64,
-   "conversions": 1.0
-  },
   {
    "term": "bucksworth services",
    "clicks": 1.0,
@@ -49,12 +43,6 @@
    "conversions": 0.0
   },
   {
-   "term": "bucksworth",
-   "clicks": 1.0,
-   "cost": 4.64,
-   "conversions": 1.0
-  },
-  {
    "term": "bucksworth services",
    "clicks": 1.0,
    "cost": 3.32,
@@ -63,13 +51,13 @@
  ],
  "leads_by_zip": [
   {
-   "zip": "85209",
-   "lsa_leads": 3.0,
-   "search_leads": 1.0
+   "zip": "85120",
+   "lsa_leads": 3.0
   },
   {
-   "zip": "85234",
-   "lsa_leads": 3.0
+   "zip": "85209",
+   "lsa_leads": 2.0,
+   "search_leads": 1.0
   },
   {
    "zip": "85338",
@@ -80,7 +68,7 @@
    "lsa_leads": 3.0
   },
   {
-   "zip": "85143",
+   "zip": "85387",
    "lsa_leads": 3.0
   },
   {
@@ -88,7 +76,7 @@
    "lsa_leads": 2.0
   },
   {
-   "zip": "85120",
+   "zip": "85204",
    "lsa_leads": 2.0
   },
   {
@@ -96,27 +84,19 @@
    "lsa_leads": 2.0
   },
   {
-   "zip": "85208",
-   "lsa_leads": 2.0
-  },
-  {
    "zip": "85212",
    "lsa_leads": 2.0
   },
   {
-   "zip": "85233",
+   "zip": "85234",
    "lsa_leads": 2.0
   },
   {
-   "zip": "85251",
+   "zip": "85286",
    "lsa_leads": 2.0
   },
   {
-   "zip": "85296",
-   "lsa_leads": 2.0
-  },
-  {
-   "zip": "85387",
+   "zip": "85382",
    "lsa_leads": 2.0
   },
   {
@@ -124,11 +104,11 @@
    "lsa_leads": 1.0
   },
   {
-   "zip": "85007",
+   "zip": "85014",
    "lsa_leads": 1.0
   },
   {
-   "zip": "85014",
+   "zip": "85016",
    "lsa_leads": 1.0
   },
   {
@@ -156,6 +136,10 @@
    "lsa_leads": 1.0
   },
   {
+   "zip": "85041",
+   "lsa_leads": 1.0
+  },
+  {
    "zip": "85042",
    "lsa_leads": 1.0
   },
@@ -164,31 +148,15 @@
    "lsa_leads": 1.0
   },
   {
-   "zip": "85053",
-   "lsa_leads": 1.0
-  },
-  {
    "zip": "85085",
    "lsa_leads": 1.0
-  },
-  {
-   "zip": "85119",
-   "search_leads": 1.0
   },
   {
    "zip": "85142",
    "lsa_leads": 1.0
   },
   {
-   "zip": "85201",
-   "lsa_leads": 1.0
-  },
-  {
    "zip": "85202",
-   "lsa_leads": 1.0
-  },
-  {
-   "zip": "85204",
    "lsa_leads": 1.0
   },
   {
@@ -204,11 +172,15 @@
    "lsa_leads": 1.0
   },
   {
+   "zip": "85233",
+   "lsa_leads": 1.0
+  },
+  {
    "zip": "85242",
    "lsa_leads": 1.0
   },
   {
-   "zip": "85250",
+   "zip": "85251",
    "lsa_leads": 1.0
   },
   {
@@ -220,15 +192,27 @@
    "lsa_leads": 1.0
   },
   {
+   "zip": "85266",
+   "lsa_leads": 1.0
+  },
+  {
    "zip": "85282",
    "lsa_leads": 1.0
   },
   {
-   "zip": "85284",
+   "zip": "85295",
    "lsa_leads": 1.0
   },
   {
-   "zip": "85286",
+   "zip": "85296",
+   "lsa_leads": 1.0
+  },
+  {
+   "zip": "85326",
+   "lsa_leads": 1.0
+  },
+  {
+   "zip": "85345",
    "lsa_leads": 1.0
   },
   {
@@ -236,7 +220,7 @@
    "lsa_leads": 1.0
   },
   {
-   "zip": "85382",
+   "zip": "85383",
    "lsa_leads": 1.0
   },
   {
@@ -244,14 +228,18 @@
    "lsa_leads": 1.0
   },
   {
-   "zip": "85395",
+   "zip": "85143",
+   "lsa_leads": 1.0
+  },
+  {
+   "zip": "85140",
    "lsa_leads": 1.0
   }
  ],
  "lsa_leads_by_service": {
-  "pest_control/MESSAGE": 40,
-  "pest_control/PHONE_CALL": 16,
-  "lawn_care/PHONE_CALL": 46,
-  "lawn_care/MESSAGE": 27
+  "lawn_care/MESSAGE": 29,
+  "lawn_care/PHONE_CALL": 41,
+  "pest_control/MESSAGE": 30,
+  "pest_control/PHONE_CALL": 15
  }
 }
