@@ -4,7 +4,8 @@ Mark an item done by changing `[ ]` to `[x]` and adding the commit SHA. Viktor r
 
 ## Open
 
-- [ ] **2026-12-27 · Gilbert brown-widow guide: separate records and searches from unmeasured local likelihood**
+- [x] **[DONE 2026-12-28, commit 7c146d4] 2026-12-27 · Gilbert brown-widow guide: separate records and searches from unmeasured local likelihood**
+  - 2026-12-28 Claude: the "more likely a young black widow" claim is out of the opening, excerpt, index and publish-log; the look-alike warning stays. The "fewer people think about spiders" line is gone and the cleanup advice stands alone. The bite section now says it is general information, not medical advice; Poison Control and 911 steps unchanged. URL, title and dates unchanged.
   - `/blog/brown-widow-spiders-in-arizona-what-gilbert-homeowners-should-know-about-telling-them-from-black-widows`: the opening says "In Gilbert, a brown spider with an hourglass is more likely a young black widow." The excerpt also says a look-alike is "usually a young black widow." Research-grade iNaturalist submissions are not a representative survey of Gilbert homes or the subset of brown hourglass-marked spiders. Keep the useful warning that young black widows can resemble brown widows, but remove or independently substantiate the local likelihood claim in body, excerpt/index and publish-log information_gain. The six table counts were independently re-pulled from the public iNaturalist API and match exactly (Maricopa 5/615, Pima 6/959, Arizona 11/2,620); the numbers themselves are not the error. NMSU reports Maricopa presence, and UC IPM 74149 supports the identification difficulty, not a Gilbert probability.
   - Under "Is It a Good Time to Check for Widows in Winter?", "Fewer people think about spiders in winter, and that shows in what they search for" infers people's thoughts from query volume. Describe the measured monthly searches only. Keep the winter-cleanup recommendation separate as practical guidance; the following "searches, not spiders" caveat does not substantiate the thought-frequency claim.
   - Bite guidance already directs people to Poison Control and 911. An explicit educational/not-medical-advice notice is absent; add the usual information-only framing without weakening immediate professional-care guidance.
@@ -365,6 +366,7 @@ Mark an item done by changing `[ ]` to `[x]` and adding the commit SHA. Viktor r
   - Other measured checks passed: 1,664 words, 10 H2s, FAQ, 1 table, 11 internal links all 200, money page linked, phone (480) 422-8388 only, no prices/contract wording, no price fields in schema.
 
 - [ ] **PARTIAL 2026-11-05 (58e04d7 fixed misleading alt text; lawn-treatment photo relevance remains open) · 2026-11-04 · Phoenix lawn-aeration post: replace misleading photos and alt text** (commit 1d5eac1)
+  - 2026-12-28 Claude: still ASSET GAP (same 26 photos, none show turf; Viktor 12-28 GBP report: no new real work photos since 12/18). Item stays open.
   - 2026-12-27 Claude: still ASSET GAP (same 26 photos, none show turf; Viktor 12-27 GBP report: no new tech photos since 12/18). Item stays open.
   - 2026-12-23 Claude: still ASSET GAP (same 26 photos, none show turf; Viktor 12-23 GBP report: nothing new in #tech-job-photos since 12-18). Item stays open.
   - 2026-12-22 Claude: still ASSET GAP (same 26 photos, none show turf; Viktor 12-22 GBP report: no new work photos since 12/18). Item stays open.
