@@ -58,8 +58,10 @@ function staticBlogLeaks() {
     { re: /50%(?:<\/strong>)? (?:compared to|less than|cheaper than)|50% savings vs/i, only: /pest|weed|termite|scorpion|ant-|rodent|spider/, why: "Unsupported savings comparison (found 2026-12-27)." },
     { re: /%%/, why: "Doubled percent sign from the template (found 2026-12-28)." },
     { re: /electrician alone was over|popped the hood of his truck/i, why: "Customer story with no source in the repo (rodent template, found 2026-12-28)." },
-    // Bucksworth prices (house rule: no prices). Cleaned in the June to August 2026 files; older plan posts are site-task 146 batch 2.
-    { re: /\$\s?\d[\d,]*\+?(?:\s?[–-]\s?\$?[\d,]+\+?)?\s?(?:\/|per )\s?(?:mo|month|visit|application|quarter|year)\b(?! \(|\.? ?fine)|(?:starts?|starting) at \$\s?\d/i, files: /data-2026-(?:0[6-9]|1\d)\.json/, only: /pest|weed|termite|scorpion|ant-|rodent|spider/, why: "Bucksworth price in a post (house rule: no prices, found 2026-12-28)." },
+    // Prices (house rule: no prices). All pest and weed posts were cleaned 2026-12-29 (site-task 146 batch 2), so any dollar amount fails.
+    { re: /\$\s?\d/, only: /pest|weed|termite|scorpion|ant-|rodent|spider|snake|roach/, skip: /air-conditioning|plumbing|heating|hvac/, why: "Dollar amount in a pest or weed post (house rule: no prices)." },
+    { re: /\$X\b/, why: "Unfilled $X price placeholder (found live 2026-12-29)." },
+    { re: /By the time the (?:(?!<\/p>)[\s\S]){0,60}homeowner called|homeowner called about a persistent|noticed their water bill had doubled|plumbing crew in [^<]{3,40} replaced a water heater|July electric bill was \$487|homeowner recently told us/i, why: "Customer story with no source in the repo (AC/plumbing template, found 2026-12-28)." },
     { re: /"@type":\s*"FAQPage"/, why: "Inline FAQPage duplicates the one the template generates." },
   ];
   for (const f of fs.readdirSync(dir).filter((n) => /^data-.*\.json$/.test(n))) {
@@ -68,6 +70,7 @@ function staticBlogLeaks() {
       for (const r of RULES) {
         if (r.files && !r.files.test(f)) continue;
         if (r.only && !r.only.test((post.categorySlugs || []).join(" "))) continue;
+        if (r.skip && r.skip.test((post.categorySlugs || []).join(" "))) continue;
         const m = (post.content || "").match(r.re);
         if (m) add("FAIL", "blog-leak(src)", `/blog/${slug}`, `"…${post.content.slice(Math.max(0, m.index - 40), m.index + 60)}…" (${r.why})`, "Remove it from the post body. Keep URL, title and dates.");
       }

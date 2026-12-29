@@ -11,6 +11,7 @@
  *  - 2026-10-09 aa13a71: sitewide entity copy (home, city, about, reviews,
  *    request-service), AJ + San Tan Valley scorpion local notes
  *  - 2026-12-28: "exterminator" section on the Phoenix and Mesa pest hubs
+ *  - 2026-12-29: exterminator sections on Tucson roach and Phoenix bee/wasp pages
  *  - 2026-10-10 86d1433: "How to choose a pest control company" table on pest hubs
  */
 
@@ -32,6 +33,8 @@ const SERVICE_HUB_DEFAULT = "2026-10-07";
 const SUB_SERVICE_MODIFIED: Record<string, string> = {
   "apache-junction-az/pest-and-termite/scorpion-control": "2026-10-09",
   "san-tan-valley-az/pest-and-termite/scorpion-control": "2026-10-09",
+  "tucson-az/pest-and-termite/roach-elimination": "2026-12-29",
+  "phoenix-az/pest-and-termite/bee-wasp-removal": "2026-12-29",
 };
 const SUB_SERVICE_DEFAULT = "2026-10-07";
 

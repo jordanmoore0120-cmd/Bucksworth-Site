@@ -58,6 +58,9 @@ export async function generateStaticParams() {
 /* 2026-11-21 (site-task 32, GSC striking-distance 2026-11-08): sub-service pages near page 1 with 0 clicks that
    still used the generic template description. City-specific wording from src/lib/neighborhoods.ts; no prices. */
 const SUB_META: Record<string, string> = {
+  /* 2026-12-29 (site-tasks 152 + 153): exterminator queries at positions 6 to 25 with 0 clicks and the generic description. */
+  "tucson-az/pest-and-termite/roach-elimination": "Roach exterminator in Tucson, AZ for German cockroaches in kitchens and sewer roaches at drains and doors. Free inspection, baits and follow-up. Call (520) 284-9930.",
+  "phoenix-az/pest-and-termite/bee-wasp-removal": "Bee and wasp exterminator in Phoenix, AZ: hives in walls, eaves and trees, plus wasp nests. We relocate honey bees when possible. Call (480) 422-8388.",
   "tempe-az/pest-and-termite/bed-bug-treatment": "Bed bug treatment in Tempe, AZ for homes, apartments and rentals near ASU, The Lakes and South Tempe. We inspect first, then treat. Call (480) 422-8388 for a free inspection.",
   "apache-junction-az/pest-and-termite/bed-bug-treatment": "Bed bug treatment in Apache Junction, AZ 85119 and 85120 from our local office on W Houston Ave. We inspect first, then treat homes and rentals. Call (480) 422-8388 for a free inspection.",
   "green-valley-az/pest-and-termite/rodent-exclusion": "Rodent and pack rat exclusion in Green Valley, AZ 85614. We remove rats and mice, then seal entry points on homes near Continental and Madera Canyon. Call (520) 284-9930 for a free inspection.",

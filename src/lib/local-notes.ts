@@ -237,6 +237,26 @@ const NOTES: Record<string, ContentBlock> = {
       "Black widows are the spider most Tucson homeowners call us about, and we find them in the same places across town: block walls, meter boxes, pool equipment, garage corners and patio furniture. In Sam Hughes and Midtown, older homes and mature landscaping leave more cracks and clutter where webs go unnoticed. In Rita Ranch and Tanque Verde, homes sit next to open desert, and porch lights pull in the insects spiders feed on, so webs build up along eaves and entryways. We remove webs and egg sacs, treat cracks and crevices and the perimeter, and point out the lighting and clutter that keep feeding them.",
     ],
   },
+  /* 2026-12-29 (site-tasks 152 + 153, GSC 90 days to 2026-12-26): both pages rank for "exterminator" searches but never used the
+     word. Tucson roach: "german cockroach exterminator near me" 1,287 imp at 6.5, "exterminator for roaches" 340 at 15.7.
+     Phoenix bee/wasp: "bee exterminator near me" 1,245 at 16.7, "bee exterminator" 924 at 18.2, "wasp control near me" 612 at 19.7.
+     Facts from services.ts and neighborhoods.ts. Do not copy to a city without its own queries. */
+  "tucson-az/pest-and-termite/roach-elimination": {
+    heading: "Need a Roach Exterminator in Tucson?",
+    paragraphs: [
+      "Bucksworth is a licensed roach exterminator serving Tucson from Midtown and Sam Hughes to Rita Ranch and Tanque Verde. A technician first works out which roach you have, because German roaches breed inside the kitchen while American (sewer) roaches come in from outside. Call (520) 284-9930 for a free inspection.",
+      "German cockroaches are small, tan and usually found near the stove, fridge, dishwasher or bathroom sink. We treat them with gel baits and growth regulators placed in the cracks where they hide, then follow up, because young roaches can hatch after the first visit. Skip store-bought foggers before we arrive. They can scatter roaches into other rooms.",
+      "American roaches are large and reddish brown. They tend to show up around drains, garages and doors, so cockroach control for them centers on entry points and a residual treatment outside. Older homes in central Tucson often have more gaps around pipes, and we point those out so they can be sealed.",
+    ],
+  },
+  "phoenix-az/pest-and-termite/bee-wasp-removal": {
+    heading: "Need a Bee or Wasp Exterminator in Phoenix?",
+    paragraphs: [
+      "Bucksworth is a licensed bee and wasp exterminator serving all of Phoenix. We remove hives and nests from walls, eaves, trees and other structures, and we relocate honey bees when possible. Keep people and pets well away from the nest, don't spray it, and call (480) 422-8388.",
+      "For bees, tell us where they are going in and how long you have seen them. A cluster hanging on a branch may be a swarm that is resting, while steady traffic in and out of one hole usually means a hive in the wall. Africanized honey bees live in Arizona and can defend a hive in large numbers, so don't plug the opening or knock on the wall.",
+      "For wasps, look under patio covers and eaves, where paper wasps build open, umbrella-shaped nests. Wasp control means treating and removing the nest, then treating the spot so they are less likely to rebuild there. In Arcadia, Moon Valley and other neighborhoods with mature trees, check branches near doors and play areas too.",
+    ],
+  },
 };
 
 export function getLocalNote(
