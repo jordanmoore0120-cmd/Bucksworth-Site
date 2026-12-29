@@ -1586,5 +1586,39 @@
     ],
     "h2": 8,
     "faq": 6
-  }
+  },
+ {
+  "date": "2026-12-29",
+  "slug": "black-light-for-scorpions-how-chandler-homeowners-can-find-bark-scorpions-at-night",
+  "city": "chandler-az",
+  "vertical": "pest-and-termite",
+  "sub_service": "scorpion-control (finding scorpions with a UV light)",
+  "target_question": "black light for scorpions (blacklight for scorpions / scorpion under black light / scorpion uv light / why do scorpions glow)",
+  "az_volume": "'blacklight for scorpions' = 'scorpion black light' 480/mo (CPC $0.30), 'scorpion under black light' 210, 'scorpion uv light' 140, 'why do scorpions glow under black light' 140. Related service term 'scorpion sealing' 260, CPC $13.77. Live DataForSEO Google Ads volume, Arizona, 2026-12-29. Rejected: termite tubes 1,300, earwigs 4,400, sun spider 12,100, puncture vine 720 (own posts); ground squirrels 880 (service not confirmed); house centipede 1,600 (own centipede post, low ad value); booklice 720 (CPC $0.02).",
+  "queue_rank": "none (blog-queue.json from 11-08 is used up)",
+  "source": "live DataForSEO via Zapier 2026-12-29",
+  "money_page_linked": "/chandler-az/pest-and-termite/scorpion-control",
+  "striking_distance_linked": [
+   "/gilbert-az/pest-and-termite/scorpion-control (23.8)",
+   "/apache-junction-az/pest-and-termite/scorpion-control (24.3)"
+  ],
+  "serp_type": "mixed (live DataForSEO SERPs 2026-12-29, Phoenix, depth 20): 'blacklight for scorpions' shows an AI Overview, People Also Ask, product listings and how-to guides; 'scorpion under black light' is informational. No local pack on either. AI Overview citations were not returned by the pull.",
+  "gate": "topic-check exit 0 for 'scorpion black light', 'scorpion uv light', 'why do scorpions glow' and 'how to find scorpions'. No GSC query. The Queen Creek arachnid post has one short glow section; two older Chandler scorpion posts cover prevention, not UV lights.",
+  "information_gain": "What an empty walk means by season, built on the UA activity temperature, plus the 395 nm flashlight choice sourced to a University of Oklahoma study.",
+  "sources": [
+   "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1768-2018.pdf",
+   "https://extension.arizona.edu/sites/extension.arizona.edu/files/attachment/Scorpions.pdf",
+   "https://askabiologist.asu.edu/ultraviolet-scorpion",
+   "https://ipm.ucanr.edu/home-and-landscape/scorpions/",
+   "https://zenodo.org/records/895450"
+  ],
+  "word_count": 1670,
+  "internal_links": 10,
+  "images": [
+   "/images/photos/tech-outdoor-service.jpg",
+   "/images/photos/tech-backyard-service.jpg"
+  ],
+  "h2": 8,
+  "faq": 6
+ }
 ]

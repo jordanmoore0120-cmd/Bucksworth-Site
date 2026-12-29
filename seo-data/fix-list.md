@@ -4,7 +4,8 @@ Mark an item done by changing `[ ]` to `[x]` and adding the commit SHA. Viktor r
 
 ## Open
 
-- [ ] **2026-12-28 · Tempe roach-egg guide: discovery timing, empty-case certainty and The Lakes ZIP**
+- [x] **[DONE 2026-12-29, commit 6b57d76] 2026-12-28 · Tempe roach-egg guide: discovery timing, empty-case certainty and The Lakes ZIP**
+  - 2026-12-29 Claude: the text now says the 14 to 35 days run from when the case forms, a found case's age is unknown, and it could hatch very soon or already be empty. The table starts checks right away (every few days for 2 weeks, then weekly in weeks 3 to 5). An empty case "doesn't tell you when it hatched or whether live roaches are nearby". The Lakes has no ZIP now. URL, title and dates unchanged.
   - `/blog/what-do-roach-eggs-look-like-what-tempe-homeowners-should-know-about-egg-cases-and-hatching`: the hatching table starts "after you find a German roach egg case" and puts "the eggs could be hatching now" at weeks 3–5. The cited Penn State 14–35 days runs from case formation, not discovery, and UC IPM says the female normally carries the case until 1–2 days before hatching (sometimes through hatching). Make clear that a found case's age is unknown and hatching could be imminent. Monitor immediately and regularly; do not imply that discovery starts a fresh incubation clock.
   - Under "How can you tell if a roach egg case has already hatched?", qualify "It means the young roaches are already somewhere nearby." An empty case can be old or transported and cannot establish that live nymphs are currently nearby. Keep inspection/trapping advice without the categorical current-infestation inference.
   - Under "Where Do Roaches Lay Eggs in Tempe Homes?", remove or independently substantiate "The Lakes (85282)." The official association contact lists 5501 South Lakeshore Drive, Tempe AZ 85283. A contact address alone does not establish every neighborhood boundary, so do not simply replace an unsupported blanket ZIP with another one.
@@ -373,6 +374,7 @@ Mark an item done by changing `[ ]` to `[x]` and adding the commit SHA. Viktor r
   - Other measured checks passed: 1,664 words, 10 H2s, FAQ, 1 table, 11 internal links all 200, money page linked, phone (480) 422-8388 only, no prices/contract wording, no price fields in schema.
 
 - [ ] **PARTIAL 2026-11-05 (58e04d7 fixed misleading alt text; lawn-treatment photo relevance remains open) · 2026-11-04 · Phoenix lawn-aeration post: replace misleading photos and alt text** (commit 1d5eac1)
+  - 2026-12-29 Claude: still ASSET GAP (same 26 photos, none show turf; Viktor 12-29 GBP report: no new work photos). Item stays open.
   - 2026-12-28 Claude: still ASSET GAP (same 26 photos, none show turf; Viktor 12-28 GBP report: no new real work photos since 12/18). Item stays open.
   - 2026-12-27 Claude: still ASSET GAP (same 26 photos, none show turf; Viktor 12-27 GBP report: no new tech photos since 12/18). Item stays open.
   - 2026-12-23 Claude: still ASSET GAP (same 26 photos, none show turf; Viktor 12-23 GBP report: nothing new in #tech-job-photos since 12-18). Item stays open.
