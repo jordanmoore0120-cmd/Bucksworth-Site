@@ -58,6 +58,10 @@ export async function generateStaticParams() {
 /* 2026-11-21 (site-task 32, GSC striking-distance 2026-11-08): sub-service pages near page 1 with 0 clicks that
    still used the generic template description. City-specific wording from src/lib/neighborhoods.ts; no prices. */
 const SUB_META: Record<string, string> = {
+  /* 2026-12-30 (site-tasks 156 to 158): live GSC feed, 0 clicks with the generic description. */
+  "tucson-az/pest-and-termite/bed-bug-treatment": "Bed bug exterminator in Tucson, AZ for homes, apartments and rentals. We inspect first, treat with heat and targeted products, then re-check. Call (520) 284-9930.",
+  "surprise-az/pest-and-termite/bed-bug-treatment": "Bed bug services in Surprise, AZ: free inspection, heat and targeted treatment, and follow-up visits from Sun City Grand to Asante. Call (480) 422-8388.",
+  "phoenix-az/pest-and-termite/rodent-exclusion": "Rat and rodent control in Phoenix, AZ. We inspect, trap and remove roof rats, pack rats and mice, then seal the entry points. Call (480) 422-8388.",
   /* 2026-12-29 (site-tasks 152 + 153): exterminator queries at positions 6 to 25 with 0 clicks and the generic description. */
   "tucson-az/pest-and-termite/roach-elimination": "Roach exterminator in Tucson, AZ for German cockroaches in kitchens and sewer roaches at drains and doors. Free inspection, baits and follow-up. Call (520) 284-9930.",
   "phoenix-az/pest-and-termite/bee-wasp-removal": "Bee and wasp exterminator in Phoenix, AZ: hives in walls, eaves and trees, plus wasp nests. We relocate honey bees when possible. Call (480) 422-8388.",

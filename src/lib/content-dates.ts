@@ -12,6 +12,7 @@
  *    request-service), AJ + San Tan Valley scorpion local notes
  *  - 2026-12-28: "exterminator" section on the Phoenix and Mesa pest hubs
  *  - 2026-12-29: exterminator sections on Tucson roach and Phoenix bee/wasp pages
+ *  - 2026-12-30: exterminator/service sections on Tucson and Surprise bed bug and Phoenix rodent pages
  *  - 2026-10-10 86d1433: "How to choose a pest control company" table on pest hubs
  */
 
@@ -35,6 +36,9 @@ const SUB_SERVICE_MODIFIED: Record<string, string> = {
   "san-tan-valley-az/pest-and-termite/scorpion-control": "2026-10-09",
   "tucson-az/pest-and-termite/roach-elimination": "2026-12-29",
   "phoenix-az/pest-and-termite/bee-wasp-removal": "2026-12-29",
+  "tucson-az/pest-and-termite/bed-bug-treatment": "2026-12-30",
+  "surprise-az/pest-and-termite/bed-bug-treatment": "2026-12-30",
+  "phoenix-az/pest-and-termite/rodent-exclusion": "2026-12-30",
 };
 const SUB_SERVICE_DEFAULT = "2026-10-07";
 

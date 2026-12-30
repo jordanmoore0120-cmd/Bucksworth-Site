@@ -62,6 +62,7 @@ function staticBlogLeaks() {
     { re: /\$\s?\d/, only: /pest|weed|termite|scorpion|ant-|rodent|spider|snake|roach/, skip: /air-conditioning|plumbing|heating|hvac/, why: "Dollar amount in a pest or weed post (house rule: no prices)." },
     { re: /\$X\b/, why: "Unfilled $X price placeholder (found live 2026-12-29)." },
     { re: /By the time the (?:(?!<\/p>)[\s\S]){0,60}homeowner called|homeowner called about a persistent|noticed their water bill had doubled|plumbing crew in [^<]{3,40} replaced a water heater|July electric bill was \$487|homeowner recently told us/i, why: "Customer story with no source in the repo (AC/plumbing template, found 2026-12-28)." },
+    { re: /<strong>(?:The )?Brown Recluses?(?: \/ Desert Recluse)?:?<\/strong>|[Bb]rown recluses? (?:in your|can produce|bites? in|activity|has already|seek|and other indoor|territory)|[Bb]lack widows(?:,| and) brown recluses/, why: "Says brown recluse live in Arizona. They are not established here; name the native Arizona recluse (UC IPM 7468, found 2026-12-30)." },
     { re: /"@type":\s*"FAQPage"/, why: "Inline FAQPage duplicates the one the template generates." },
   ];
   for (const f of fs.readdirSync(dir).filter((n) => /^data-.*\.json$/.test(n))) {

@@ -237,6 +237,34 @@ const NOTES: Record<string, ContentBlock> = {
       "Black widows are the spider most Tucson homeowners call us about, and we find them in the same places across town: block walls, meter boxes, pool equipment, garage corners and patio furniture. In Sam Hughes and Midtown, older homes and mature landscaping leave more cracks and clutter where webs go unnoticed. In Rita Ranch and Tanque Verde, homes sit next to open desert, and porch lights pull in the insects spiders feed on, so webs build up along eaves and entryways. We remove webs and egg sacs, treat cracks and crevices and the perimeter, and point out the lighting and clutter that keep feeding them.",
     ],
   },
+  /* 2026-12-30 (site-tasks 156 to 158, live GSC feed 28 days to 2026-12-27, 0 clicks): Tucson bed bug "bed bug services" 1,228 imp
+     at 27.4 and "bed bug exterminator(s) in tucson, az" 336; Surprise bed bug "bed bug services" 1,131 at 18.0 and "bed bug treatment
+     near me" 420 at 23.7; Phoenix rodent "rat control phoenix" 119 at 30.1 and "rodent inspection" 71 at 14.2. Facts from services.ts,
+     neighborhoods.ts, UC IPM (bed bugs, rats) and A.R.S. 33-1319. Do not copy to a city without its own queries. */
+  "tucson-az/pest-and-termite/bed-bug-treatment": {
+    heading: "Need a Bed Bug Exterminator in Tucson?",
+    paragraphs: [
+      "Bucksworth is a licensed bed bug exterminator for Tucson houses, apartments and rentals, from Sam Hughes and Midtown to Rita Ranch. A technician inspects first to confirm it is bed bugs, treats with heat and targeted products, then comes back to re-inspect. Call (520) 284-9930 for a free inspection.",
+      "Before we arrive, look within about 6 feet of where you sleep: mattress seams, box spring joints, the bed frame, the headboard and baseboards. Dark spots and light brown shed skins count as signs even if you never see a live bug. Leave store-bought foggers on the shelf. University of California pest guides say they don't work on bed bugs. Try not to carry bedding or furniture into other rooms, because that can spread the problem.",
+      "If you rent an apartment, tell your landlord in writing as soon as you know. Arizona law (A.R.S. 33-1319) requires tenants to give written or electronic notice, and it bars landlords from leasing a unit they know has a current infestation. That section does not cover single-family rentals. This is general information, not legal advice.",
+    ],
+  },
+  "surprise-az/pest-and-termite/bed-bug-treatment": {
+    heading: "What Do Bed Bug Services in Surprise Include?",
+    paragraphs: [
+      "Our bed bug services in Surprise include a free inspection, heat and targeted treatment for eggs, nymphs and adults, and follow-up visits to check that they are gone. We treat mattresses, furniture, baseboards and wall voids. Call (480) 422-8388 to book a bed bug exterminator anywhere from Sun City Grand to Asante.",
+      "Heat and targeted products do different jobs. Heat reaches bugs and eggs in items that are hard to spray, such as bedding and upholstered furniture. Targeted products go into cracks, baseboards and wall voids, where bed bugs hide between meals. The inspection tells us which rooms need which.",
+      "You can help before the visit. Wash bedding and clothes in hot water, dry them on the hottest setting the fabric allows, and vacuum along mattress seams and baseboards. If you just got home from a trip or had guests stay over, check the luggage and the guest bed too. Bed bugs usually arrive in luggage, clothing or used furniture, not because a home is dirty.",
+    ],
+  },
+  "phoenix-az/pest-and-termite/rodent-exclusion": {
+    heading: "Need a Rat Exterminator in Phoenix?",
+    paragraphs: [
+      "Bucksworth is a licensed rat exterminator and rodent control company serving all of Phoenix. We inspect the house, trap and remove the rats or mice, clean up contaminated areas, then seal the gaps they used. Call (480) 422-8388 for a free rodent inspection.",
+      "Which rodent you have changes the plan. Roof rats climb, so in Arcadia, Moon Valley and other areas with citrus and mature trees we look up: roof vents, eaves, attic spaces and branches that touch the house. Pack rats are more common at the desert edge in North Phoenix, where they nest in brush and get into garages and engine bays. Mice can use gaps too small for most people to notice, usually around pipes and garage door seals.",
+      "Removal without exclusion rarely lasts, because the next rodent finds the same opening. A rodent inspection should end with a list of entry points, not just a count of traps. While you wait for us, pick up fallen fruit, bring pet food inside at night and trim branches back from the roof.",
+    ],
+  },
   /* 2026-12-29 (site-tasks 152 + 153, GSC 90 days to 2026-12-26): both pages rank for "exterminator" searches but never used the
      word. Tucson roach: "german cockroach exterminator near me" 1,287 imp at 6.5, "exterminator for roaches" 340 at 15.7.
      Phoenix bee/wasp: "bee exterminator near me" 1,245 at 16.7, "bee exterminator" 924 at 18.2, "wasp control near me" 612 at 19.7.

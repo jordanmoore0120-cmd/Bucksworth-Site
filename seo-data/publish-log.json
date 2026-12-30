@@ -1620,5 +1620,37 @@
   ],
   "h2": 8,
   "faq": 6
+ },
+ {
+  "date": "2026-12-30",
+  "slug": "what-are-silverfish-what-queen-creek-homeowners-should-know-about-the-silver-bugs-in-bathtubs-and-boxes",
+  "city": "queen-creek-az",
+  "vertical": "pest-and-termite",
+  "sub_service": "general pest (no silverfish sub-service; roach-elimination linked)",
+  "target_question": "what are silverfish (silverfish / silverfish bug / silverfish arizona / do silverfish bite / how to get rid of silverfish / firebrat)",
+  "az_volume": "'silverfish' 6,600/mo (CPC $0.31), 'silverfish bug' 1,000 (Mar 2026: 2,400), 'firebrat' 590, 'silverfish arizona' 390 (CPC $3.77), 'silverfish exterminator' = 'silverfish pest control' 390 (CPC $3.69), 'how to get rid of silverfish' 320, 'do silverfish bite' 210. Live DataForSEO Google Ads volume, Arizona, 2026-12-30. Rejected: wolf spider 12,100, drain flies 1,600, bed bug bites 18,100, roof rat 1,600 (own posts); palo verde beetle 8,100, kangaroo rat 2,900 (no matching service).",
+  "queue_rank": "none (blog-queue.json from 11-08 is used up)",
+  "source": "live DataForSEO via Zapier 2026-12-30",
+  "money_page_linked": "/queen-creek-az/pest-and-termite",
+  "striking_distance_linked": [
+   "/queen-creek-az (15.3)",
+   "/san-tan-valley-az (15.0)"
+  ],
+  "serp_type": "informational (live DataForSEO SERP 2026-12-30, Phoenix, depth 20): organic results are university extension pages and identification / how-to guides. The filtered pull returned organic results only, so AI Overview and local pack presence is not confirmed.",
+  "gate": "topic-check exit 1, reviewed by hand: its only hits are two legacy WordPress URLs (/silverfish-pest-control and /residential/silverfish-pest-control) that already 308 to /phoenix-az/pest-and-termite, so no live page of ours targets this search. No blog title or heading mentions silverfish. Live GSC feed (28 days): only 'silverfish exterminator tucson' (12 imp) and 'silverfish control tucson' (2), both on /tucson-az.",
+  "information_gain": "Silverfish vs firebrat by Arizona room climate (damp bathroom vs hot attic), plus new-build drywall as a way in, sourced to University of Arizona AZ1677.",
+  "sources": [
+   "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1677-2015.pdf",
+   "https://ipm.ucanr.edu/home-and-landscape/silverfish-and-firebrats/",
+   "https://pubs.ext.vt.edu/ENTO/ENTO-24/ENTO-24.html"
+  ],
+  "word_count": 1759,
+  "internal_links": 10,
+  "images": [
+   "/images/photos/tech-pretreat-framing.jpg",
+   "/images/photos/branded-truck-home.jpg"
+  ],
+  "h2": 8,
+  "faq": 6
  }
 ]
