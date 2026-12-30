@@ -341,3 +341,15 @@ One line per agent action: `YYYY-MM-DD HH:MM | agent | task | what changed | com
 - Lesson: price cleanups that search for "$" plus a digit miss template placeholders like "$X". Search for unfilled placeholders too.
 - Validation: `next build` PASS, tsc PASS, url-guard prepush PASS, site-qa --static 1 pre-existing FAIL + 21 WARN. Live: 489/489 changed or new pages 200 with the new text; all links on the new post and both service pages 200. Lighthouse and the live site-qa browser run not done (text-only change).
 - Connectors: DataForSEO ok (2 volume pulls, 2 SERPs) · GBP ok (Phoenix 4.9 / 2,037, Tucson 4.9 / 401; the 10 reviews read on each are all replied to) · Slack read ok (no messages in Jordan's own words in 48h) · Drive feed files present and dated today, contents not read · Google Ads, GA4, FB, IG not tested.
+
+## 2026-12-30 · Daily site + blog (Claude)
+- Fix-list: nothing new. Phoenix aeration photo item: still ASSET GAP.
+- site-tasks 156, 157, 158, 159 done (all 6600dee); 160 (4.8 vs 4.9 rating text) and 161 (Lighthouse below 90 live) opened.
+- Tucson and Surprise bed bug and Phoenix rodent pages: answer-first section + specific meta description, chosen from the live GSC feed. Leave alone until 2027-01-13.
+- Recluse wording corrected in 79 posts (59 indexable, 20 already noindex); at least 95% of the words kept in each. URLs, titles, dates unchanged.
+- Blog: "What Are Silverfish?" (Queen Creek; 'silverfish' AZ 6,600/mo, 'silverfish bug' 1,000 with a March peak of 2,400, 'silverfish exterminator' 390 at CPC $3.69; live DataForSEO). SERP informational. topic-check exit 1 reviewed by hand: its only hits are two legacy URLs that already 308 to the Phoenix pest hub. Money page /queen-creek-az/pest-and-termite + striking /queen-creek-az (15.3) and /san-tan-valley-az (15.0). Sources UA AZ1677, UC IPM, Virginia Tech. ~1,760 words, 8 H2, 6 FAQ, 2 tables, 2 photos, 10 internal links.
+- Gate rejects: wolf spider 12,100, bed bug bites 18,100, drain flies 1,600, roof rat 1,600 (own posts); palo verde beetle 8,100, kangaroo rat 2,900 (no matching service).
+- AI-search guidelines: Wednesday review done (partial), no rule change.
+- Lesson: publish-log.json does not round-trip through json.dumps; append text to it instead of rewriting. Wait for the new deploy to finish rolling out before reading old text on a page as a miss.
+- Validation: `next build` PASS, tsc PASS, url-guard prepush PASS, site-qa --static 1 pre-existing FAIL + 21 WARN. Live: 83/83 changed or new pages 200 with the new text, 18/18 links and images on the new post 200, post in sitemap. Lighthouse live mobile: home 76, Phoenix pest hub 73, Mesa bed bug 76 (task 161). The live site-qa browser run was not done.
+- Connectors: DataForSEO ok (2 volume pulls, 2 SERPs) · GBP ok (Phoenix 4.9 / 2,037, Tucson 4.9 / 401; the 10 reviews read on each are all replied to) · Drive GSC feed ok (generated 12-30, 0 errors) · Slack read ok (no messages in Jordan's own words in 48h) · Google Ads, GA4, FB, IG not tested.
