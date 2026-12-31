@@ -1,0 +1,188 @@
+{
+  "updated": "2026-12-31",
+  "about": "Off-page outreach queue. Read before researching or drafting. Rebuilt from the live Gmail drafts, Claude's 2026-12-31 Slack report and the 2026 outreach log. already_pitched_2026 = this organization was already emailed in 2026; the pr-backlinks skill bars re-pitching a finished sequence without a new angle.",
+  "entries": [
+    {
+      "prospect": "NPMA",
+      "city": "National",
+      "contact": "npma@pestworld.org",
+      "status": "drafted",
+      "draft_date": "2026-11-26",
+      "subject": "Bucksworth Home Services – Arizona Membership / Find-A-Pro Listing",
+      "sent": false,
+      "already_pitched_2026": false
+    },
+    {
+      "prospect": "Arizona Nursery Association",
+      "city": "Arizona",
+      "contact": "info@azna.org",
+      "status": "drafted",
+      "draft_date": "2026-11-26",
+      "subject": "Bucksworth Home Services – Weed/Lawn Care Membership Question",
+      "sent": false,
+      "already_pitched_2026": false
+    },
+    {
+      "prospect": "Gilbert Chamber",
+      "city": "Gilbert",
+      "contact": "antoinette@gilbertchamber.com",
+      "status": "drafted",
+      "draft_date": "2026-11-26",
+      "subject": "Bucksworth Home Services – Interested in a Gilbert Chamber Listing",
+      "sent": false,
+      "already_pitched_2026": true,
+      "prior_outreach": "Chamber emailed at info@gilbertaz.com 2026-06-19, follow-ups 2026-06-26 and 2026-07-09. This contact is new."
+    },
+    {
+      "prospect": "Chandler Chamber",
+      "city": "Chandler",
+      "contact": "info@chandlerchamber.com",
+      "status": "drafted",
+      "draft_date": "2026-11-26",
+      "subject": "Bucksworth Home Services – Chandler Chamber Membership Inquiry",
+      "sent": false,
+      "already_pitched_2026": true,
+      "prior_outreach": "Emailed 2026-06-11 and 2026-07-09, followed up through 2026-07-28."
+    },
+    {
+      "prospect": "Maricopa Chamber",
+      "city": "Maricopa",
+      "contact": "info@maricopachamber.org",
+      "status": "drafted",
+      "draft_date": "2026-11-26",
+      "subject": "Bucksworth Home Services – Maricopa Chamber Business Directory Listing",
+      "sent": false,
+      "already_pitched_2026": false
+    },
+    {
+      "prospect": "Queen Creek Chamber",
+      "city": "Queen Creek",
+      "contact": "admin@queencreekchamber.com",
+      "status": "drafted",
+      "draft_date": "2026-12-03",
+      "subject": "Bucksworth Home Services – Queen Creek Chamber Membership Inquiry",
+      "sent": false,
+      "already_pitched_2026": true,
+      "prior_outreach": "Chamber emailed at another staff address 2026-10-08, follow-ups 2026-10-16 and 2026-10-30."
+    },
+    {
+      "prospect": "Casa Grande Chamber",
+      "city": "Casa Grande",
+      "contact": "info@casagrandechamber.org",
+      "status": "drafted",
+      "draft_date": "2026-12-03",
+      "subject": "Bucksworth Home Services – Casa Grande Chamber Membership Inquiry",
+      "sent": false,
+      "already_pitched_2026": false
+    },
+    {
+      "prospect": "Mesa Chamber",
+      "city": "Mesa",
+      "contact": "info@mesachamber.org",
+      "status": "drafted",
+      "draft_date": "2026-12-03",
+      "subject": "Bucksworth Home Services – Interested in a Mesa Chamber Listing",
+      "sent": false,
+      "already_pitched_2026": true,
+      "prior_outreach": "Emailed 2026-07-09, follow-ups 2026-07-15 and 2026-07-28."
+    },
+    {
+      "prospect": "Apache Junction Area Chamber",
+      "city": "Apache Junction",
+      "contact": "ceo@ajchamber.com",
+      "status": "drafted",
+      "draft_date": "2026-12-10",
+      "subject": "Interested in joining the Apache Junction Chamber",
+      "sent": false,
+      "already_pitched_2026": true,
+      "prior_outreach": "Emailed 2026-10-08, follow-ups 2026-10-16 and 2026-10-30."
+    },
+    {
+      "prospect": "Tempe Chamber",
+      "city": "Tempe",
+      "contact": "info@tempechamber.org",
+      "status": "drafted",
+      "draft_date": "2026-12-10",
+      "subject": "Tempe Chamber membership inquiry - Bucksworth Home Services",
+      "sent": false,
+      "already_pitched_2026": true,
+      "prior_outreach": "Emailed 2026-06-11 (staff contact) and 2026-07-09, followed up through 2026-07-28."
+    },
+    {
+      "prospect": "Scottsdale Area Chamber",
+      "city": "Scottsdale",
+      "contact": "info@scottsdalechamber.com",
+      "status": "drafted",
+      "draft_date": "2026-12-10",
+      "subject": "Scottsdale business looking to join the Chamber",
+      "sent": false,
+      "already_pitched_2026": true,
+      "prior_outreach": "Emailed 2026-06-04 and again 2026-07-09, two follow-ups each time."
+    },
+    {
+      "prospect": "AzPPO",
+      "city": "Arizona",
+      "contact": "info@azppo.org",
+      "status": "drafted",
+      "draft_date": "2026-12-17",
+      "subject": "Bucksworth Home Services – AzPPO Membership Inquiry",
+      "sent": false,
+      "already_pitched_2026": true,
+      "prior_outreach": "Emailed 2026-06-04 (two follow-ups) and 2026-07-23 (one follow-up)."
+    },
+    {
+      "prospect": "Greater Florence Chamber",
+      "city": "Florence",
+      "contact": "paul@florenceazchamber.com",
+      "status": "drafted",
+      "draft_date": "2026-12-24",
+      "subject": "Bucksworth Home Services – Greater Florence Chamber Membership Inquiry",
+      "sent": false,
+      "already_pitched_2026": true,
+      "prior_outreach": "Emailed 2026-10-08, follow-ups 2026-10-16 and 2026-10-30."
+    },
+    {
+      "prospect": "San Tan Valley Chamber",
+      "city": "San Tan Valley",
+      "contact": "santanchamber@gmail.com",
+      "status": "drafted",
+      "draft_date": "2026-12-24",
+      "subject": "Bucksworth Home Services – San Tan Valley Chamber Membership Inquiry",
+      "sent": false,
+      "already_pitched_2026": false
+    },
+    {
+      "prospect": "Green Valley Sahuarita Chamber of Commerce",
+      "city": "Green Valley/Sahuarita",
+      "contact": "info@greenvalleysahuarita.com",
+      "status": "drafted",
+      "draft_date": "2026-12-31",
+      "subject": "Bucksworth Home Services – Green Valley | Sahuarita Chamber Membership Inquiry",
+      "sent": false,
+      "already_pitched_2026": false,
+      "cost": "Partner tier $290/yr (from Claude's 2026-12-31 report)"
+    },
+    {
+      "prospect": "Tucson Metro Chamber / Chamber of Southern Arizona",
+      "city": "Tucson",
+      "contact": "info@thechambersoaz.com",
+      "status": "skipped-no-contact",
+      "logged_date": "2026-12-31",
+      "sent": false,
+      "already_pitched_2026": true,
+      "prior_outreach": "Emailed info@tucsonchamber.org 2026-06-04 (two follow-ups) and info@thechambersoaz.com 2026-07-23 (one follow-up).",
+      "note": "Claude found no public address on 2026-12-31; the contact above is from the earlier outreach log and was not rechecked."
+    },
+    {
+      "prospect": "City of Casa Grande Youth Sports Sponsorship",
+      "city": "Casa Grande",
+      "contact": "sports@casagrandeaz.gov",
+      "status": "flagged-requires-payment",
+      "logged_date": "2026-12-31",
+      "sent": false,
+      "already_pitched_2026": false,
+      "cost": "$400 / $700 / $1,000 (from Claude's 2026-12-31 report)",
+      "note": "No confirmed backlink. Needs Jordan's decision."
+    }
+  ]
+}
