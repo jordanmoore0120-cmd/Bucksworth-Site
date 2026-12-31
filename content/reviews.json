@@ -1,18 +1,18 @@
 {
  "totals": {
-  "count": 2360,
+  "count": 2439,
   "rating": 4.9,
   "byBranch": {
    "phoenix": {
-    "count": 1989,
+    "count": 2038,
     "rating": 4.9
    },
    "tucson": {
-    "count": 371,
+    "count": 401,
     "rating": 4.9
    }
   },
-  "updated": "2026-08-03"
+  "updated": "2026-12-31"
  },
  "reviews": [
   {

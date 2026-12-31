@@ -242,7 +242,7 @@ export default function AboutPage() {
             <li><strong>AZ ROC License #343924</strong> &mdash; Licensed contractor with the Arizona Registrar of Contractors</li>
             <li><strong>AG License #9613</strong> &mdash; Arizona Department of Agriculture licensed pest management company</li>
             <li><strong>Google Guaranteed</strong> &mdash; Background-checked and verified by Google for your protection</li>
-            <li><strong>4.8+ Star Rating</strong> &mdash; Over 2,000 five-star reviews from Arizona homeowners</li>
+            <li><strong>4.9-Star Google Rating</strong> &mdash; More than 2,000 Google reviews from Arizona homeowners</li>
             <li><strong>NATE-Certified Technicians</strong> &mdash; Industry-leading HVAC certification</li>
             <li><strong>EPA-Approved Products</strong> &mdash; Safe for families, pets, and the environment</li>
             <li><strong>Family Owned &amp; Operated</strong> &mdash; Not a franchise, not a corporation</li>

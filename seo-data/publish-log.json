@@ -1652,5 +1652,38 @@
   ],
   "h2": 8,
   "faq": 6
+ },
+ {
+  "date": "2026-12-31",
+  "slug": "what-is-a-paper-wasp-what-gilbert-homeowners-should-know-about-paper-wasps-vs-yellowjackets",
+  "city": "gilbert-az",
+  "vertical": "pest-and-termite",
+  "sub_service": "bee-wasp-removal (paper wasp identification)",
+  "target_question": "what is a paper wasp (paper wasp / paper wasp vs yellow jacket / paper wasp nest look / are paper wasps aggressive)",
+  "az_volume": "'paper wasp' AZ 1,300/mo (live DataForSEO Google Ads volume pulled 2026-11-26 and again 2026-12-14; the endpoint returned error 50301 on all 4 tries on 2026-12-31). US volume pulled live 2026-12-31 from DataForSEO Labs: 'paper wasp' 74,000 (CPC $3.89), 'paper wasp vs yellow jacket' 4,400, 'are paper wasp aggressive' 2,900.",
+  "queue_rank": "none (blog-queue.json from 11-08 is used up)",
+  "source": "DataForSEO via Zapier (AZ volume from earlier pulls, US volume live)",
+  "money_page_linked": "/gilbert-az/pest-and-termite/bee-wasp-removal",
+  "striking_distance_linked": [
+   "/gilbert-az (22.2)",
+   "/san-tan-valley-az/pest-and-termite/bee-wasp-removal (19.1)"
+  ],
+  "serp_type": "informational, from a WebSearch spot-check of 'paper wasp vs yellow jacket' (identification and comparison guides). The DataForSEO live SERP timed out 4 times on 2026-12-31, so AI Overview and local pack presence are not confirmed.",
+  "gate": "topic-check exit 0 for 'paper wasp', 'paper wasp vs yellow jacket' and 'are paper wasps aggressive'. 'paper wasp nest' exits 1 because of the Tempe nest-removal guide, so this post does not target removal and links there. The 11-26 and 12-14 runs rejected 'paper wasp' because 40+ posts cover wasps; rechecked 2026-12-31: no title names paper wasps, one heading does (the Tempe guide's removal step), and the live GSC feed has 2 impressions for it, on service pages.",
+  "information_gain": "The three common Arizona paper wasps by color, and why queens show up indoors on warm winter days, sourced to University of Arizona entomologists.",
+  "sources": [
+   "https://delange.org/Beneficial_Insects_Arizona/Wasp_Arizona_Management.pdf",
+   "https://extension.arizona.edu/sites/extension.arizona.edu/files/barnesm/PaperWasps-YellowJackets.pdf",
+   "https://ipm.ucanr.edu/home-and-landscape/yellowjackets-and-other-social-wasps/",
+   "https://ipm.ucanr.edu/home-and-landscape/bee-and-wasp-stings/"
+  ],
+  "word_count": 1661,
+  "internal_links": 10,
+  "images": [
+   "/images/photos/tech-detail-work.jpg",
+   "/images/photos/tech-residential-service.jpg"
+  ],
+  "h2": 8,
+  "faq": 6
  }
 ]

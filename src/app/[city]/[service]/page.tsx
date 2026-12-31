@@ -20,6 +20,7 @@ import { aggregateRating, tagForService } from "@/lib/reviews";
 import { getRelatedBlogPostsForServiceHub } from "@/lib/blog-links";
 import { getServiceHubOverride } from "@/lib/service-hub-overrides";
 import { EXTERMINATOR_SECTIONS } from "@/lib/exterminator-sections";
+import { WEED_SECTIONS } from "@/lib/weed-sections";
 import { nearestCities, anchorFor } from "@/lib/nearest-cities";
 import { serviceHubModified } from "@/lib/content-dates";
 
@@ -67,7 +68,9 @@ export async function generateMetadata({ params }: ServiceHubProps): Promise<Met
     ? `${service.name} in ${city.name}, AZ — headquartered locally at 2073 W Houston Ave. ${service.tagline}. Same-day service, free inspections. Call ${phone}.`
     : `${service.name} in ${city.name}, AZ. ${service.tagline}. Same-day service, free inspections. Call ${phone}.`;
   return {
-    title: isPestHub ? pestHubTitle(city.name) : `${service.name} in ${city.name}, AZ`,
+    title: isPestHub
+      ? pestHubTitle(city.name)
+      : (svcSlug === "weed-and-lawn-care" && WEED_SECTIONS[citySlug]?.metaTitle) || `${service.name} in ${city.name}, AZ`,
     description: metaDescription,
     alternates: { canonical: `https://www.getyourbucksworth.com/${citySlug}/${svcSlug}` },
   };
@@ -331,8 +334,8 @@ function getWhyChooseContent(svcSlug: string, cityName: string, branch: string, 
     ],
     "weed-and-lawn-care": [
       { heading: `Weed Expertise for ${cityName} Yards`, detail: `We know the desert around ${lm}. Spurge, puncturevine, Russian thistle, London Rocket, foxtail, Bermuda grass — we identify and treat every weed species common to ${n0}, ${n1}, and all of ${cityName}. Our technicians are trained specifically for Sonoran Desert conditions, not generic lawn care.` },
-      { heading: "Pre-Emergent Prevention Programs", detail: `The most effective weed control happens before weeds appear in ${cityName}. Our quarterly pre-emergent program creates a chemical barrier in the soil that prevents weed seeds from germinating. Applied at the right time, this keeps yards from ${n0} to ${n1} 90–95% weed-free year-round.` },
-      { heading: `Affordable Plans for ${cityName} Homeowners`, detail: `Our weed and lawn care plans start at competitive monthly rates in ${cityName}. Bundle with pest control for the best value — our Pest + Weed package starts at just $79/month for complete yard protection across ${n0} and ${n1}.` },
+      { heading: "Pre-Emergent Prevention Programs", detail: `The most effective weed control happens before weeds appear in ${cityName}. Our quarterly pre-emergent program creates a chemical barrier in the soil that prevents weed seeds from germinating. Applied at the right time, this cuts down how many weeds come up in yards from ${n0} to ${n1}, and spot treatments handle the ones that break through.` },
+      { heading: `One Team for Weeds and Pests in ${cityName}`, detail: `Rock size, yard size, weed types and how much has already sprouted decide what your ${cityName} yard needs, so we look at it first and give you a free estimate. The same company can also handle pest control, so ${n0} and ${n1} homeowners make one call for both.` },
       { heading: "Licensed Applicators", detail: `Our technicians hold Arizona pesticide applicator licenses and follow all state regulations for herbicide application in ${cityName}. We use commercial-grade products not available at retail stores, applied at precise rates for maximum effectiveness and safety across the ${metro} area.` },
       { heading: `HOA-Compliant Service in ${n0} & ${n1}`, detail: `Many ${cityName} HOAs require weed-free yards and can issue fines for violations. Our regular service schedule keeps your ${n0} or ${n1} property in compliance and looking great. We provide service documentation if your HOA requests proof of treatment.` },
       { heading: "Satisfaction Guarantee", detail: `If weeds return between treatments anywhere in ${cityName}, we come back and retreat at no extra charge. Our goal is a clean, weed-free yard every day — not just on treatment day.` },
@@ -358,6 +361,8 @@ export default async function ServiceHubPage({ params }: ServiceHubProps) {
 
   // "Exterminator" searches (GSC 2026-12-28): only the hubs with real demand get this section
   const exterminator = isPest ? EXTERMINATOR_SECTIONS[citySlug] : undefined;
+  // Weed control answer block (site-task 164): only hubs with their own weed control queries
+  const weedSection = svcSlug === "weed-and-lawn-care" ? WEED_SECTIONS[citySlug] : undefined;
 
   // Get related blog posts for internal cross-linking
   const relatedPosts = getRelatedBlogPostsForServiceHub(citySlug, svcSlug, 6);
@@ -543,6 +548,40 @@ export default async function ServiceHubPage({ params }: ServiceHubProps) {
           </section>
         )}
 
+        {/* ── WEED CONTROL ANSWER BLOCK (site-task 164) ── */}
+        {weedSection && (
+          <section className="svc-hub-content">
+            <div className="svc-hub-content-inner">
+              <h2>{weedSection.heading}</h2>
+              <p>
+                {weedSection.answer} Call <a href={`tel:${phoneRaw}`}>{phone}</a> for a free yard assessment.
+              </p>
+              <div style={{ overflowX: "auto" }}>
+                <table style={{ width: "100%", borderCollapse: "collapse", margin: "16px 0", fontSize: "15px", lineHeight: 1.5 }}>
+                  <thead>
+                    <tr>
+                      <th scope="col" style={{ textAlign: "left", padding: "10px", borderBottom: "2px solid var(--navy)" }}>What you see</th>
+                      <th scope="col" style={{ textAlign: "left", padding: "10px", borderBottom: "2px solid var(--navy)" }}>What we do</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {weedSection.rows.map((r) => (
+                      <tr key={r.sub}>
+                        <th scope="row" style={{ textAlign: "left", padding: "10px", borderBottom: "1px solid var(--g200)" }}>{r.see}</th>
+                        <td style={{ padding: "10px", borderBottom: "1px solid var(--g200)" }}>
+                          <Link href={`/${city.slug}/weed-and-lawn-care/${r.sub}`}>{r.label}</Link>: {r.does}
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <h3>{weedSection.timingHeading}</h3>
+              <p>{weedSection.timing}</p>
+            </div>
+          </section>
+        )}
+
         {/* ── PROCESS STEPS ── */}
         <ProcessSteps steps={service.process} color={service.color} title={`Our ${service.name} Process in ${city.name}`} />
 
@@ -637,7 +676,7 @@ export default async function ServiceHubPage({ params }: ServiceHubProps) {
                 Unlike other companies that serve Apache Junction from miles away, <strong>Bucksworth Home Services is headquartered at 2073 W Houston Ave, Suite 101, Apache Junction, AZ 85120</strong>. When you call us, you are calling your neighbors. Our technicians live in the 85118, 85119, and 85120 zip codes, and we know the unique {service.name.toLowerCase()} challenges that come with living at the base of the Superstition Mountains.
               </p>
               <p>
-                Because our main office is in Apache Junction, we offer the fastest response times in the area — often arriving same-day for {service.name.toLowerCase()} calls. We have been serving the Superstition Foothills, Gold Canyon, Apache Trail corridor, and surrounding communities since 2013, and our 4.9-star rating with nearly 2,000 reviews from the Apache Junction area speaks for itself.
+                Because our main office is in Apache Junction, we offer the fastest response times in the area — often arriving same-day for {service.name.toLowerCase()} calls. We have been serving the Superstition Foothills, Gold Canyon, Apache Trail corridor, and surrounding communities since 2013, and our Phoenix-area Google profile, based at this office, has a 4.9-star rating from more than 2,000 reviews.
               </p>
               <p>
                 <strong>Call your local team directly: <a href="tel:+14804228388">(480) 422-8388</a></strong>
@@ -660,7 +699,7 @@ export default async function ServiceHubPage({ params }: ServiceHubProps) {
               <li><strong>AZ ROC License #343924</strong> — Licensed contractor with the Arizona Registrar of Contractors</li>
               <li><strong>AG License #9613</strong> — Arizona Department of Agriculture licensed pest management company</li>
               <li><strong>Google Guaranteed</strong> — Background-checked and verified by Google for your protection</li>
-              <li><strong>4.8+ Star Rating</strong> — Over 2,000 five-star reviews from Arizona homeowners</li>
+              <li><strong>4.9-Star Google Rating</strong> — More than 2,000 Google reviews from Arizona homeowners</li>
               <li><strong>BBB Accredited</strong> — Committed to trust, transparency, and ethical business practices</li>
               <li><strong>Family Owned</strong> — Not a franchise, not a corporation. A real Arizona family serving real Arizona families.</li>
             </ul>

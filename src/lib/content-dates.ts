@@ -13,6 +13,7 @@
  *  - 2026-12-28: "exterminator" section on the Phoenix and Mesa pest hubs
  *  - 2026-12-29: exterminator sections on Tucson roach and Phoenix bee/wasp pages
  *  - 2026-12-30: exterminator/service sections on Tucson and Surprise bed bug and Phoenix rodent pages
+ *  - 2026-12-31: exterminator section on the Paradise Valley pest hub, weed control section on the Queen Creek weed hub
  *  - 2026-10-10 86d1433: "How to choose a pest control company" table on pest hubs
  */
 
@@ -46,6 +47,8 @@ const SUB_SERVICE_DEFAULT = "2026-10-07";
 const CITY_HUB_MODIFIED: Record<string, string> = {
   "phoenix-az/pest-and-termite": "2026-12-28",
   "mesa-az/pest-and-termite": "2026-12-28",
+  "paradise-valley-az/pest-and-termite": "2026-12-31",
+  "queen-creek-az/weed-and-lawn-care": "2026-12-31",
 };
 
 export function serviceHubModified(serviceSlug: string, citySlug?: string): string {

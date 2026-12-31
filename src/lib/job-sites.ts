@@ -192,7 +192,7 @@ export const JOB_SITES: JobSite[] = [
     id: "l3", lat: 33.6060, lng: -112.3710, category: "lawn",
     neighborhood: "Surprise", city: "Phoenix",
     title: "Monthly Weed & Pest Combo",
-    description: "Monthly combo service — pest control perimeter treatment plus targeted weed control on 12,000 sq ft lot. Customer bundles both services for $79/mo. Yard has been weed-free for 8 consecutive months.",
+    description: "Monthly combo service — pest control perimeter treatment plus targeted weed control on 12,000 sq ft lot. Customer bundles both services. Yard has been weed-free for 8 consecutive months.",
     photo: "/images/photos/tech-outdoor-service.jpg", date: "2026-03-12",
   },
   {

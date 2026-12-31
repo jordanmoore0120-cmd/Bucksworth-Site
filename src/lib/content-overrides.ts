@@ -303,7 +303,7 @@ const OVERRIDES: Record<string, ContentOverride> = {
         heading: "Why Oro Valley Homeowners Trust Bucksworth",
         paragraphs: [
           "Bucksworth is family-owned by Jordan and Taylor Moore, founded in 2013 with one principle: treat every home like it is Gigi's. For Oro Valley homeowners, that means honest scorpion assessments based on what we actually find during inspection — not fear-based upselling. We recommend what your property genuinely needs, explain the options clearly, and let you decide.",
-          "We are Google Guaranteed, meaning Google independently verified our licenses, insurance, and employee backgrounds. Arizona ROC #343924 and AG License #9613 are active and in good standing. With over 2,000 five-star reviews across the metro area and a 4.8-star average, Bucksworth has earned the trust of thousands of Arizona families — including hundreds throughout Oro Valley and the Tucson metro.",
+          "We are Google Guaranteed, meaning Google independently verified our licenses, insurance, and employee backgrounds. Arizona ROC #343924 and AG License #9613 are active and in good standing. With more than 2,000 Google reviews across our two offices and a 4.9-star average, Bucksworth has earned the trust of thousands of Arizona families — including hundreds throughout Oro Valley and the Tucson metro.",
           "Ready for your free scorpion inspection in Oro Valley? Call (520) 284-9930 today. No trip fees, no hidden charges, no high-pressure sales. Just an honest evaluation, a thorough blacklight inspection, and a written estimate you can count on. Same-day appointments available.",
         ],
       },
@@ -923,7 +923,7 @@ const OVERRIDES: Record<string, ContentOverride> = {
     faqs: [
       {
         q: "How much does scorpion control cost in Gilbert, AZ?",
-        a: "Initial scorpion treatments in Gilbert typically range from $175 to $350 depending on property size, severity of infestation, and exclusion work needed. Ongoing maintenance plans run $99 to $149 per treatment. Every estimate includes a free blacklight inspection. Call (480) 422-8388 for your free quote.",
+        a: "It depends on the size of the home and yard, how many scorpions the blacklight inspection turns up, and how many gaps need sealing. Homes that back onto open land or canals often need more perimeter work. The blacklight inspection and estimate are free. Call (480) 422-8388.",
       },
       {
         q: "How often should I treat my Gilbert home for scorpions?",
@@ -1022,7 +1022,7 @@ const OVERRIDES: Record<string, ContentOverride> = {
     faqs: [
       {
         q: "How much does scorpion control cost in Queen Creek, AZ?",
-        a: "Initial scorpion treatments in Queen Creek typically range from $175 to $350 depending on property size, infestation severity, and exclusion work required. Ongoing maintenance plans run $99 to $149 per treatment. Larger rural properties may cost more due to extended treatment zones. Call (480) 422-8388 for your free estimate.",
+        a: "Lot size matters most in Queen Creek. A horse property or acre lot has more walls, sheds and perimeter to treat than a standard subdivision lot. How active the scorpions are and how much sealing the house needs also change the estimate. Call (480) 422-8388 for a free estimate.",
       },
       {
         q: "How often should I treat for scorpions in Queen Creek?",
@@ -1122,7 +1122,7 @@ const OVERRIDES: Record<string, ContentOverride> = {
     faqs: [
       {
         q: "How much does scorpion control cost in Scottsdale, AZ?",
-        a: "Scorpion treatment costs in Scottsdale range from $175 to $500+ depending on property size and complexity. Standard residential homes run $175 to $350. Larger estate properties with guest houses, extensive landscaping, and desert-edge exposure may cost more. Ongoing maintenance plans run $99 to $199 per treatment. Call (480) 422-8388 for your free estimate.",
+        a: "Property size and complexity decide it. A guest house, long block walls, heavy landscaping and a desert-edge lot all add area to inspect and treat, while a smaller lot in central Scottsdale takes less. We inspect first and put the estimate in writing. Call (480) 422-8388.",
       },
       {
         q: "How often should Scottsdale homes be treated for scorpions?",
@@ -1300,7 +1300,7 @@ const OVERRIDES: Record<string, ContentOverride> = {
     faqs: [
       {
         q: "How much does scorpion control cost in Phoenix, AZ?",
-        a: "Most Phoenix homes cost between $150 and $300 for initial scorpion treatment depending on home size, infestation severity, and the amount of exclusion work needed. Ongoing maintenance plans run $45-$75 per treatment. Bucksworth provides free inspections and written estimates with no trip fees — call (480) 422-8388 for your property-specific quote.",
+        a: "Three things set the cost: the size of your home, how severe the scorpion activity is, and how much sealing (exclusion) work is needed. We inspect for free and give you a written estimate with no trip fees. Call (480) 422-8388.",
       },
       {
         q: "Are bark scorpions dangerous in Phoenix?",
@@ -1400,7 +1400,7 @@ const OVERRIDES: Record<string, ContentOverride> = {
     faqs: [
       {
         q: "How much does scorpion control cost in Tempe, AZ?",
-        a: "Most Tempe homes cost between $150 and $300 for initial scorpion treatment depending on home size, infestation severity, and exclusion work needed. Apartments and condos may be less. Ongoing maintenance plans run $45-$75 per treatment. Call (480) 422-8388 for a free inspection and written estimate.",
+        a: "It depends on home size, how active the scorpions are and how much sealing is needed. Apartments and condos usually have less area to treat than a house with a block-wall yard. Call (480) 422-8388 for a free inspection and written estimate.",
       },
       {
         q: "Do you treat apartments and condos in Tempe for scorpions?",
@@ -1500,7 +1500,7 @@ const OVERRIDES: Record<string, ContentOverride> = {
     faqs: [
       {
         q: "How much does scorpion control cost in Peoria, AZ?",
-        a: "Most Peoria homes cost between $150 and $300 for initial scorpion treatment. Desert-edge properties in Vistancia and Westwing Mountain requiring extended barrier zones may be toward the higher end. Ongoing maintenance plans run $45-$75 per treatment. Call (480) 422-8388 for a free inspection and written estimate.",
+        a: "The size of the home and how close it sits to open desert make the biggest difference. Desert-edge lots in Vistancia and Westwing Mountain often need a wider treatment zone than homes in older parts of Peoria. Call (480) 422-8388 for a free inspection and written estimate.",
       },
       {
         q: "Why does my Vistancia home have so many scorpions?",
@@ -1575,7 +1575,7 @@ const OVERRIDES: Record<string, ContentOverride> = {
       },
       {
         q: "How much does pest control cost in Apache Junction?",
-        a: "Initial pest treatment in Apache Junction typically ranges from $149-$299 depending on home size and pest type. Quarterly maintenance plans run $99-$149 per visit. Termite treatments are quoted separately after inspection. We offer free estimates with no obligation.",
+        a: "It depends on the size of your home, which pests you have and whether you want one treatment or regular visits. Termite work is always quoted separately after an inspection. Estimates are free. Call our Apache Junction office at (480) 422-8388.",
       },
       {
         q: "Does Bucksworth offer same-day pest service in Apache Junction?",
@@ -1667,7 +1667,7 @@ const OVERRIDES: Record<string, ContentOverride> = {
     faqs: [
       {
         q: "How much does scorpion control cost in Surprise, AZ?",
-        a: "Most Surprise homes cost between $150 and $300 for initial scorpion treatment. Desert-edge properties in Asante and Desert Oasis requiring extended barrier zones are typically toward the higher end. Ongoing maintenance plans run $45-$75 per treatment. Call (480) 422-8388 for a free inspection and written estimate.",
+        a: "Home size, scorpion activity and sealing work set the cost. Desert-edge homes in Asante and Desert Oasis usually need a wider treated perimeter, so their estimates tend to cover more work. Call (480) 422-8388 for a free inspection and written estimate.",
       },
       {
         q: "Why does my home near White Tank Mountains have so many scorpions?",
@@ -1766,7 +1766,7 @@ const OVERRIDES: Record<string, ContentOverride> = {
     faqs: [
       {
         q: "How much does scorpion control cost in Buckeye, AZ?",
-        a: "Most Buckeye homes cost between $150 and $300 for initial scorpion treatment. Desert-edge properties in Verrado and Tartesso requiring extended barrier zones are typically toward the higher end. New-construction pre-occupancy treatments are $175-$250. Ongoing maintenance plans run $45-$75 per treatment. Call (480) 422-8388 for a free inspection and written estimate.",
+        a: "It depends on home size, how close you are to open desert and whether the house is occupied yet. Desert-edge lots in Verrado and Tartesso often need a wider treated perimeter, and a new build can be treated before you move in. Call (480) 422-8388 for a free inspection and written estimate.",
       },
       {
         q: "Why does my new-construction home in Buckeye already have scorpions?",
@@ -1854,7 +1854,7 @@ const OVERRIDES: Record<string, ContentOverride> = {
         heading: "Why Catalina Foothills Homeowners Choose Bucksworth",
         paragraphs: [
           "Bucksworth is family-owned by Jordan and Taylor Moore, founded in 2013 on one principle: treat every home like it is Gigi's. For Catalina Foothills homeowners, that means honest scorpion assessments grounded in what we actually find during inspection — not fear-based upselling designed to exploit your proximity to the mountains. We recommend only what your property genuinely needs, explain the options clearly, and let you decide.",
-          "We are Google Guaranteed, meaning Google independently verified our licenses, insurance, and employee backgrounds. Arizona ROC #343924 and AG License #9613 are active and in good standing. With over 2,000 five-star reviews across the metro area and a 4.8-star average, Bucksworth has earned the trust of thousands of Arizona families — including homeowners throughout Catalina Foothills and the greater Tucson metro.",
+          "We are Google Guaranteed, meaning Google independently verified our licenses, insurance, and employee backgrounds. Arizona ROC #343924 and AG License #9613 are active and in good standing. With more than 2,000 Google reviews across our two offices and a 4.9-star average, Bucksworth has earned the trust of thousands of Arizona families — including homeowners throughout Catalina Foothills and the greater Tucson metro.",
           "Ready for your free scorpion inspection in Catalina Foothills? Call (520) 284-9930 today. No trip fees, no hidden charges, no high-pressure sales. Just an honest evaluation, a thorough blacklight inspection, and a written estimate you can count on.",
         ],
       },
@@ -2042,7 +2042,7 @@ const OVERRIDES: Record<string, ContentOverride> = {
         heading: "Why Green Valley Homeowners Choose Bucksworth",
         paragraphs: [
           "Bucksworth is family-owned by Jordan and Taylor Moore, founded in 2013 with one principle: treat every home like it is Gigi's. For Green Valley homeowners, that means respectful, transparent service — clear communication, honest assessments, and no pressure to buy treatments you do not need. We explain what we find, what it means, and what we recommend in plain language.",
-          "We are Google Guaranteed, meaning Google independently verified our licenses, insurance, and employee backgrounds. Arizona ROC #343924 and AG License #9613 are active and in good standing. With over 2,000 five-star reviews and a 4.8-star average, Bucksworth has earned the trust of thousands of Arizona families — including a growing number in Green Valley and the greater Tucson metro.",
+          "We are Google Guaranteed, meaning Google independently verified our licenses, insurance, and employee backgrounds. Arizona ROC #343924 and AG License #9613 are active and in good standing. With more than 2,000 Google reviews across our two offices and a 4.9-star average, Bucksworth has earned the trust of thousands of Arizona families — including a growing number in Green Valley and the greater Tucson metro.",
           "Ready for your free scorpion inspection in Green Valley? Call (520) 284-9930. No trip fees, no hidden charges, and no high-pressure sales. Just an honest evaluation, a UV blacklight inspection, and a written estimate you can count on. Same-day appointments available.",
         ],
       },

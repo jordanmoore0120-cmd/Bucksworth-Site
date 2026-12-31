@@ -79,6 +79,24 @@ function staticBlogLeaks() {
   }
 }
 
+/* ---------- A2 (static): prices on pest and weed service pages (found live 2026-12-31: "$79/month" on the weed hubs) ---------- */
+function staticServicePrices() {
+  const files = ["src/lib/content-overrides.ts", "src/lib/service-hub-overrides.ts", "src/lib/local-notes.ts", "src/lib/exterminator-sections.ts", "src/lib/weed-sections.ts", "src/lib/job-sites.ts", "src/app/[city]/[service]/page.tsx", "src/app/[city]/[service]/[subservice]/page.tsx", "src/app/[city]/page.tsx"];
+  for (const f of files) {
+    const full = path.join(ROOT, f);
+    if (!fs.existsSync(full)) continue;
+    let block = "";
+    fs.readFileSync(full, "utf8").split("\n").forEach((ln, i) => {
+      const k = ln.match(/^ {2}"([a-z0-9-]+\/[a-z0-9/-]+)": \{/);
+      if (k) block = k[1];
+      const m = ln.match(/\$\d[\d,]*/);
+      if (!m || /Google backs our work/.test(ln)) return;
+      if (block ? /air-conditioning|plumbing/.test(block) : !/pest|weed|termite|scorpion/i.test(ln)) return;
+      add("FAIL", "service-price(src)", `${f}:${i + 1}`, `"${m[0]}" on a pest or weed page (house rule: no prices).`, "Describe what changes the cost, and offer a free estimate.");
+    });
+  }
+}
+
 /* ---------- B (static): grep source for service-truth violations ---------- */
 function staticServiceTruth() {
   const dirs = ["src", "content"].map((d) => path.join(ROOT, d)).filter(fs.existsSync);
@@ -232,6 +250,7 @@ async function checkPage(browser, p) {
 }
 
 async function main() {
+  staticServicePrices();
   staticServiceTruth();
 staticBlogLeaks();
   if (!STATIC_ONLY) {
