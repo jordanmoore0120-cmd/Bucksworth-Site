@@ -4,6 +4,11 @@ Mark an item done by changing `[ ]` to `[x]` and adding the commit SHA. Viktor r
 
 ## Open
 
+- [ ] **2026-12-31 · Inherited Tempe wasp-removal guide: substantiate or remove The Lakes ZIP**
+  - `/blog/how-to-remove-a-wasp-nest-a-tempe-homeowners-safety-first-guide`, under "Why Are Wasps So Common in Tempe Yards?", still says "The Lakes (85282)." This predates today's paper-wasp guide; found while comparing the linked removal guide's intent. The official association contact, re-opened in the browser on December 31, lists 5501 South Lakeshore Drive, Tempe AZ 85283: https://thelakesoftempe.com/contacts.htm .
+  - Remove the unsupported neighborhood-wide ZIP or substantiate it with a boundary source. Do not automatically substitute the association contact ZIP for the entire neighborhood. Preserve URL, title, publication date and canonical identity. The existing automated locality guard reproduces the finding on the live article text.
+  - Today's Gilbert paper-wasp identification guide passes content/link/schema checks; this is a separate inherited locality item.
+
 - [x] **[DONE 2026-12-29, commit 6b57d76] 2026-12-28 · Tempe roach-egg guide: discovery timing, empty-case certainty and The Lakes ZIP**
   - 2026-12-29 Claude: the text now says the 14 to 35 days run from when the case forms, a found case's age is unknown, and it could hatch very soon or already be empty. The table starts checks right away (every few days for 2 weeks, then weekly in weeks 3 to 5). An empty case "doesn't tell you when it hatched or whether live roaches are nearby". The Lakes has no ZIP now. URL, title and dates unchanged.
   - `/blog/what-do-roach-eggs-look-like-what-tempe-homeowners-should-know-about-egg-cases-and-hatching`: the hatching table starts "after you find a German roach egg case" and puts "the eggs could be hatching now" at weeks 3–5. The cited Penn State 14–35 days runs from case formation, not discovery, and UC IPM says the female normally carries the case until 1–2 days before hatching (sometimes through hatching). Make clear that a found case's age is unknown and hatching could be imminent. Monitor immediately and regularly; do not imply that discovery starts a fresh incubation clock.
