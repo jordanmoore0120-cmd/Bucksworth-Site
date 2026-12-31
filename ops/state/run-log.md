@@ -353,3 +353,15 @@ One line per agent action: `YYYY-MM-DD HH:MM | agent | task | what changed | com
 - Lesson: publish-log.json does not round-trip through json.dumps; append text to it instead of rewriting. Wait for the new deploy to finish rolling out before reading old text on a page as a miss.
 - Validation: `next build` PASS, tsc PASS, url-guard prepush PASS, site-qa --static 1 pre-existing FAIL + 21 WARN. Live: 83/83 changed or new pages 200 with the new text, 18/18 links and images on the new post 200, post in sitemap. Lighthouse live mobile: home 76, Phoenix pest hub 73, Mesa bed bug 76 (task 161). The live site-qa browser run was not done.
 - Connectors: DataForSEO ok (2 volume pulls, 2 SERPs) · GBP ok (Phoenix 4.9 / 2,037, Tucson 4.9 / 401; the 10 reviews read on each are all replied to) · Drive GSC feed ok (generated 12-30, 0 errors) · Slack read ok (no messages in Jordan's own words in 48h) · Google Ads, GA4, FB, IG not tested.
+
+## 2026-12-31 · Daily site + blog (Claude)
+- Fix-list: nothing new. Phoenix aeration photo item: still ASSET GAP.
+- site-tasks 162, 163, 164 done, 160 step 1 done, 165 and 166 opened (all 14cc593).
+- Prices off all 35 weed hubs and 8 scorpion cost FAQs (the commit message says 9; the ninth entry is not used on any page); 4.9 rating text on service hubs, About and three Tucson-area scorpion pages; review totals refreshed from the GBP API (2,038 + 401).
+- Paradise Valley pest hub and Queen Creek weed hub: answer sections chosen from the live GSC feed. Leave alone until 2027-01-14.
+- Search visibility stepped down on 12-16 (task 165). Cause not confirmed.
+- Blog: "What Is a Paper Wasp?" (Gilbert; 'paper wasp' AZ 1,300/mo from the 12-14 DataForSEO pull). Money page /gilbert-az/pest-and-termite/bee-wasp-removal + striking /gilbert-az (22.2) and San Tan Valley bee/wasp (19.1). Sources UA Cooperative Extension, UA entomologists' wasp guide, UC IPM. ~1,660 words, 8 H2, 6 FAQ, 2 tables, 2 photos, 10 internal links.
+- Gate rejects: dandelion 5,400 (mostly non-weed intent), bed bug eggs, baby scorpion, crabgrass, rat droppings (own posts).
+- Lesson: price checks covered blog posts only, so prices in page templates and FAQ data stayed live. Check src/ as well as content/. For site-qa's browser run, symlink the preinstalled Playwright into node_modules.
+- Validation: `next build` PASS, tsc PASS, url-guard prepush PASS. Live: 147/147 checked pages 200 with no pest or weed prices, 93/93 links and images on the new post and both hubs OK. site-qa live browser run (5 sampled pages): only the 1 pre-existing static FAIL. Lighthouse mobile (local) 77 to 81, below the 90 budget (task 161).
+- Connectors: DataForSEO partly down (AZ volume error 50301 on 4 of 4 tries, live SERP timed out on 4 of 4; Labs suggestions ok) · GBP ok (Phoenix 4.9 / 2,038, Tucson 4.9 / 401; the 10 reviews read on each are all replied to) · Drive GSC + GA4 feed ok (generated 12-31, 0 errors) · Slack read ok (no messages in Jordan's own words in 48h) · Google Ads, FB, IG and the Zapier GA4 app not tested.

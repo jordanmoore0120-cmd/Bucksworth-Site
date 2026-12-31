@@ -1,7 +1,7 @@
 {
-  "ran_at": "2026-12-31T16:19:01.122Z",
+  "ran_at": "2026-12-31T16:24:01.443Z",
   "base": "https://www.getyourbucksworth.com",
-  "static_only": true,
+  "static_only": false,
   "fails": 1,
   "warns": 21,
   "findings": [
