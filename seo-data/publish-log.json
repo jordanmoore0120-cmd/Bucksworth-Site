@@ -1694,7 +1694,7 @@
   "sub_service": "rodent-exclusion (pack rat identification)",
   "target_question": "what are pack rats (pack rats / pack rats in arizona / what do pack rats look like / pack rat nest / how to get rid of pack rats)",
   "az_volume": "'pack rats' 2,900/mo (CPC $9.36; 3,600 in Oct and Nov 2026), 'pack rats in arizona' 880 (CPC $12.47), 'pack rat exterminator' 320 (CPC $92.41), 'pack rat nest' 110, 'how to get rid of pack rats' 110, 'what are pack rats' 90. Live DataForSEO Google Ads volume, Arizona, 2027-01-01. Rejected: yellow jacket, jumping spider, earwig, carpet beetles, tarantula hawk, kissing bug (own posts or no matching service); weevils 2,900 (CPC $0.04, pantry pest post is the closest); millipede 3,600 (no CPC, mixed intent).",
-  "queue_rank": "6 of 12 in blog-queue.json (11-08), 'what are pack rats', queued for Scottsdale; moved to Apache Junction because its rodent page is in striking distance (19.6) and that is the GBP city. Items 1 to 5 are published or already covered.",
+  "queue_rank": "6 of 12 in blog-queue.json (11-08), 'what are pack rats', queued for Scottsdale; moved to Apache Junction because its rodent page is in striking distance (19.6) and that is the GBP city. Items 1 to 4 are published or overlap existing posts; item 5 ('how many legs do scorpions have', 210/mo) was skipped because demand here is far higher.",
   "source": "live DataForSEO via Zapier 2027-01-01",
   "money_page_linked": "/apache-junction-az/pest-and-termite/rodent-exclusion",
   "striking_distance_linked": [

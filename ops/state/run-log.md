@@ -365,3 +365,16 @@ One line per agent action: `YYYY-MM-DD HH:MM | agent | task | what changed | com
 - Lesson: price checks covered blog posts only, so prices in page templates and FAQ data stayed live. Check src/ as well as content/. For site-qa's browser run, symlink the preinstalled Playwright into node_modules.
 - Validation: `next build` PASS, tsc PASS, url-guard prepush PASS. Live: 147/147 checked pages 200 with no pest or weed prices, 93/93 links and images on the new post and both hubs OK. site-qa live browser run (5 sampled pages): only the 1 pre-existing static FAIL. Lighthouse mobile (local) 77 to 81, below the 90 budget (task 161).
 - Connectors: DataForSEO partly down (AZ volume error 50301 on 4 of 4 tries, live SERP timed out on 4 of 4; Labs suggestions ok) · GBP ok (Phoenix 4.9 / 2,038, Tucson 4.9 / 401; the 10 reviews read on each are all replied to) · Drive GSC + GA4 feed ok (generated 12-31, 0 errors) · Slack read ok (no messages in Jordan's own words in 48h) · Google Ads, FB, IG and the Zapier GA4 app not tested.
+
+## 2027-01-01 · Daily site + blog (Claude)
+- Fix-list (5899157): The Lakes ZIP removed from the Tempe wasp guide, plus the same claim in neighborhoods.ts and the Tempe scorpion page. Phoenix aeration photo item: still ASSET GAP.
+- site-tasks 167, 168 done, 160 step 2 done (all 5899157); 169 and 170 opened. Footer copyright year is now 2027.
+- Vail, Marana, Oro Valley and Catalina Foothills rodent pages and the Marana weed hub: sections chosen from the live GSC feed. Leave alone until 2027-01-15.
+- Task 165 check (not final): 12-16 to 12-29 averages 13.5 clicks and 6,796 impressions a day, still at the lower level. Recheck after 01-10 as planned.
+- Blog: "What Are Pack Rats?" (Apache Junction; 'pack rats' AZ 2,900/mo, 'pack rats in arizona' 880, 'pack rat exterminator' 320 at CPC $92.41; live DataForSEO). Blog-queue item 6, moved from Scottsdale. SERP informational. Money page /apache-junction-az/pest-and-termite/rodent-exclusion (19.6). Sources UA Cooperative Extension (3), CDC. ~1,900 words, 9 H2, 6 FAQ, 2 tables, 2 photos, 10 internal links.
+- Gate rejects: see publish-log entry (yellow jacket, jumping spider, earwig, carpet beetles, tarantula hawk, kissing bug, weevils, millipede).
+- AI-search guidelines: Friday review done (partial), no rule change.
+- Lesson: the repo has no package-lock.json, so `npm ci` fails; use `npm install --no-package-lock`. Before writing a pest post, check the live feed for "{pest} control {city}" searches: the service pages may already rank for them.
+- Validation: `next build` PASS, tsc PASS, url-guard prepush PASS, site-qa --static 1 pre-existing FAIL + 21 WARN (browser run not done), 46/46 checked pages OK locally, 123/123 links on three key pages 200. Lighthouse mobile (local): 77 to 79 on changed pages, 78 on an untouched one; below the 90 budget (task 161).
+- Connectors: DataForSEO ok again (3 volume pulls, 1 SERP) · GBP ok (Phoenix 4.9 / 2,038, Tucson 4.9 / 401; the 10 reviews read on each are all replied to) · Drive GSC + GA4 feed ok · Slack read ok (no messages in Jordan's own words in 48h) · Google Ads, FB, IG and the Zapier GA4 app not tested.
+- Live: 46/46 checked pages (all 35 city pages, 4 rodent pages, Marana weed hub, new post, Tempe pages, sitemap) return 200 on www with the new text.

@@ -4,7 +4,8 @@ Mark an item done by changing `[ ]` to `[x]` and adding the commit SHA. Viktor r
 
 ## Open
 
-- [ ] **2026-12-31 · Inherited Tempe wasp-removal guide: substantiate or remove The Lakes ZIP**
+- [x] **[DONE 2027-01-01, commit 5899157] 2026-12-31 · Inherited Tempe wasp-removal guide: substantiate or remove The Lakes ZIP**
+  - 2027-01-01 Claude: the ZIP is removed, not replaced. The same unsupported pairing was in src/lib/neighborhoods.ts (feeds every Tempe service page) and twice in the Tempe scorpion page copy; removed there too. URL, title and dates unchanged.
   - `/blog/how-to-remove-a-wasp-nest-a-tempe-homeowners-safety-first-guide`, under "Why Are Wasps So Common in Tempe Yards?", still says "The Lakes (85282)." This predates today's paper-wasp guide; found while comparing the linked removal guide's intent. The official association contact, re-opened in the browser on December 31, lists 5501 South Lakeshore Drive, Tempe AZ 85283: https://thelakesoftempe.com/contacts.htm .
   - Remove the unsupported neighborhood-wide ZIP or substantiate it with a boundary source. Do not automatically substitute the association contact ZIP for the entire neighborhood. Preserve URL, title, publication date and canonical identity. The existing automated locality guard reproduces the finding on the live article text.
   - Today's Gilbert paper-wasp identification guide passes content/link/schema checks; this is a separate inherited locality item.
