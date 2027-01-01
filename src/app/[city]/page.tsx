@@ -88,7 +88,7 @@ export default async function CityPage({ params }: CityPageProps) {
     },
     {
       q: `Is Bucksworth licensed and insured in Arizona?`,
-      a: `Yes. Bucksworth Home Services is fully licensed (AZ ROC #343924, AG License #9613), bonded, and insured. We are Google Guaranteed, meaning Google has verified our licenses and insurance. We have maintained a 4.8+ star rating across 2,000+ reviews from homeowners throughout ${city.name} and the ${branch} metro.`,
+      a: `Yes. Bucksworth Home Services is fully licensed (AZ ROC #343924, AG License #9613), bonded, and insured. We are Google Guaranteed, meaning Google has verified our licenses and insurance. Our two Google profiles, Phoenix and Tucson, are both rated 4.9 stars, with more than 2,400 reviews combined.`,
     },
     {
       q: `Does Bucksworth offer free estimates in ${city.name}?`,
@@ -396,7 +396,7 @@ export default async function CityPage({ params }: CityPageProps) {
 
           <h2>Arizona Licensed &amp; Google Guaranteed</h2>
           <p>
-            Bucksworth Home Services is family-owned by Jordan and Taylor Moore, founded right here in Arizona in 2013. We treat every home like it&apos;s Gigi&apos;s &mdash; with honest work, quality materials, and genuine care. That philosophy has earned us a 4.8-star rating across 2,000+ reviews from Arizona homeowners, including many of your neighbors right here in {city.name}.
+            Bucksworth Home Services is family-owned by Jordan and Taylor Moore, founded right here in Arizona in 2013. We treat every home like it&apos;s Gigi&apos;s &mdash; with honest work, quality materials, and genuine care. That philosophy has earned us a 4.9-star Google rating across 2,400+ reviews from Arizona homeowners, including many of your neighbors right here in {city.name}.
           </p>
           <p>
             We hold Arizona ROC License #343924 and AG License #9613. We are Google Guaranteed, meaning Google has independently verified our business licenses, insurance coverage, and employee background checks. Every technician is fully licensed, insured, and undergoes ongoing training to stay current with the latest techniques, materials, and industry best practices.

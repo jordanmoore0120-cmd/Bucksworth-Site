@@ -14,6 +14,7 @@
  *  - 2026-12-29: exterminator sections on Tucson roach and Phoenix bee/wasp pages
  *  - 2026-12-30: exterminator/service sections on Tucson and Surprise bed bug and Phoenix rodent pages
  *  - 2026-12-31: exterminator section on the Paradise Valley pest hub, weed control section on the Queen Creek weed hub
+ *  - 2027-01-01: pack rat sections on the Vail, Marana, Oro Valley and Catalina Foothills rodent pages, year-round section on the Marana weed hub
  *  - 2026-10-10 86d1433: "How to choose a pest control company" table on pest hubs
  */
 
@@ -40,6 +41,10 @@ const SUB_SERVICE_MODIFIED: Record<string, string> = {
   "tucson-az/pest-and-termite/bed-bug-treatment": "2026-12-30",
   "surprise-az/pest-and-termite/bed-bug-treatment": "2026-12-30",
   "phoenix-az/pest-and-termite/rodent-exclusion": "2026-12-30",
+  "vail-az/pest-and-termite/rodent-exclusion": "2027-01-01",
+  "marana-az/pest-and-termite/rodent-exclusion": "2027-01-01",
+  "oro-valley-az/pest-and-termite/rodent-exclusion": "2027-01-01",
+  "catalina-foothills-az/pest-and-termite/rodent-exclusion": "2027-01-01",
 };
 const SUB_SERVICE_DEFAULT = "2026-10-07";
 
@@ -49,6 +54,7 @@ const CITY_HUB_MODIFIED: Record<string, string> = {
   "mesa-az/pest-and-termite": "2026-12-28",
   "paradise-valley-az/pest-and-termite": "2026-12-31",
   "queen-creek-az/weed-and-lawn-care": "2026-12-31",
+  "marana-az/weed-and-lawn-care": "2027-01-01",
 };
 
 export function serviceHubModified(serviceSlug: string, citySlug?: string): string {

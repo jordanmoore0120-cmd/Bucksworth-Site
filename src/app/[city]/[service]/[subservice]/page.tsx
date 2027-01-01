@@ -58,6 +58,11 @@ export async function generateStaticParams() {
 /* 2026-11-21 (site-task 32, GSC striking-distance 2026-11-08): sub-service pages near page 1 with 0 clicks that
    still used the generic template description. City-specific wording from src/lib/neighborhoods.ts; no prices. */
 const SUB_META: Record<string, string> = {
+  /* 2027-01-01 (site-task 167): "pack rat control {city}" at positions 5 to 23 with 0 clicks and the generic description. */
+  "vail-az/pest-and-termite/rodent-exclusion": "Pack rat control in Vail, AZ. We trap and remove pack rats, roof rats and mice, clean up, then seal the gaps, from Del Lago to Rocking K Ranch. Call (520) 284-9930.",
+  "marana-az/pest-and-termite/rodent-exclusion": "Pack rat and rodent control in Marana, AZ for Continental Ranch, Dove Mountain and Gladden Farms. We trap, remove and seal entry points. Call (520) 284-9930.",
+  "oro-valley-az/pest-and-termite/rodent-exclusion": "Pack rat removal and rodent control in Oro Valley, AZ, from Rancho Vistoso to Canada Hills. Free inspection, trapping, cleanup and sealing. Call (520) 284-9930.",
+  "catalina-foothills-az/pest-and-termite/rodent-exclusion": "Pack rat control in the Catalina Foothills near Ventana Canyon and Sabino Canyon. We find the nest, remove the rats and seal the house. Call (520) 284-9930.",
   /* 2026-12-30 (site-tasks 156 to 158): live GSC feed, 0 clicks with the generic description. */
   "tucson-az/pest-and-termite/bed-bug-treatment": "Bed bug exterminator in Tucson, AZ for homes, apartments and rentals. We inspect first, treat with heat and targeted products, then re-check. Call (520) 284-9930.",
   "surprise-az/pest-and-termite/bed-bug-treatment": "Bed bug services in Surprise, AZ: free inspection, heat and targeted treatment, and follow-up visits from Sun City Grand to Asante. Call (480) 422-8388.",

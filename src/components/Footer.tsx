@@ -135,7 +135,7 @@ export default function Footer() {
       <div className="footer-bottom">
         <div className="container">
           <p>
-            &copy; 2026 Bucksworth Home Services LLC. All rights reserved. AZ
+            &copy; 2027 Bucksworth Home Services LLC. All rights reserved. AZ
             ROC #343924 | AG License #9613
           </p>
         </div>

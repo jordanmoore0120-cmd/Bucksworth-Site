@@ -265,8 +265,8 @@ const OVERRIDES: Record<string, ServiceHubOverride> = {
      Competitors: Hunter Pest, John Officer Custom Weed (tiny locals)
      ═══════════════════════════════════════════════════════════════ */
   "marana-az/weed-and-lawn-care": {
-    metaTitle: "Weed Control Marana AZ — Pre-Emergent & Post-Emergent Treatment | Bucksworth",
-    metaDescription: "Professional weed control in Marana, AZ. Pre-emergent barriers, post-emergent treatment, and rock yard weed control for Continental Ranch, Dove Mountain, Gladden Farms & Saguaro Ranch. Call (520) 284-9930.",
+    metaTitle: "Weed Control Marana AZ — Year-Round Pre-Emergent & Weed Removal",
+    metaDescription: "Year-round weed control in Marana, AZ: we kill goatheads, tumbleweeds and spurge, then stop new seeds with pre-emergent, from Dove Mountain to Gladden Farms. Call (520) 284-9930.",
     heroHeadline: "Marana Weed Control — Desert Landscape Specialists",
     heroDescription: "Marana's rapid expansion northwest of Tucson pushes master-planned communities directly into raw Sonoran Desert — where dormant weed seeds sit waiting for irrigation to trigger explosive growth. Bucksworth Home Services provides professional weed control for every Marana neighborhood, from Continental Ranch and Dove Mountain to Gladden Farms and Saguaro Ranch. Licensed applicators, commercial-grade herbicides, and year-round programs that keep your yard clean.",
     introContent: [
@@ -274,7 +274,7 @@ const OVERRIDES: Record<string, ServiceHubOverride> = {
         heading: "Understanding Weed Control Service in Pima County",
         paragraphs: [
           "Marana stretches from the Tortolita Mountain foothills through broad desert flats northwest of Tucson, spanning zip codes 85653 and 85658. The town's population has more than tripled over the past two decades, with developments like Continental Ranch, Dove Mountain, Gladden Farms, and Saguaro Ranch converting thousands of acres of native Sonoran Desert into residential neighborhoods. That conversion exposes seed banks that have been dormant for years — and when homeowners install drip irrigation or the monsoon season arrives, those seeds germinate into thick stands of spurge, Russian thistle, foxtail, London Rocket, and puncturevine.",
-          "Bucksworth Home Services already protects hundreds of Marana homes from scorpions and termites, and our weed control program uses the same neighborhood-specific approach. We know that Dove Mountain properties in 85658, perched in the Tortolita foothills, face different weed pressure than Gladden Farms homes on the flatter western corridor. Rock yards at Continental Ranch develop distinct weed patterns compared to irrigated turf in newer Saguaro Ranch sections. Every Marana yard gets a custom treatment plan based on its landscape type, soil conditions, and weed species.",
+          "Bucksworth Home Services also protects Marana homes from scorpions and termites, and our weed control program uses the same neighborhood-specific approach. We know that Dove Mountain properties in 85658, perched in the Tortolita foothills, face different weed pressure than Gladden Farms homes on the flatter western corridor. Rock yards at Continental Ranch develop distinct weed patterns compared to irrigated turf in newer Saguaro Ranch sections. Every Marana yard gets a custom treatment plan based on its landscape type, soil conditions, and weed species.",
           "Need weed control in Marana today? Call (520) 284-9930 for a free yard assessment. Same-day and next-day appointments available across Marana, Oro Valley, and the entire northwest Tucson metro.",
         ],
       },

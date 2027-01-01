@@ -1685,5 +1685,40 @@
   ],
   "h2": 8,
   "faq": 6
+ },
+ {
+  "date": "2027-01-01",
+  "slug": "what-are-pack-rats-what-apache-junction-homeowners-should-know-about-nests-car-wiring-and-roof-rat-look-alikes",
+  "city": "apache-junction-az",
+  "vertical": "pest-and-termite",
+  "sub_service": "rodent-exclusion (pack rat identification)",
+  "target_question": "what are pack rats (pack rats / pack rats in arizona / what do pack rats look like / pack rat nest / how to get rid of pack rats)",
+  "az_volume": "'pack rats' 2,900/mo (CPC $9.36; 3,600 in Oct and Nov 2026), 'pack rats in arizona' 880 (CPC $12.47), 'pack rat exterminator' 320 (CPC $92.41), 'pack rat nest' 110, 'how to get rid of pack rats' 110, 'what are pack rats' 90. Live DataForSEO Google Ads volume, Arizona, 2027-01-01. Rejected: yellow jacket, jumping spider, earwig, carpet beetles, tarantula hawk, kissing bug (own posts or no matching service); weevils 2,900 (CPC $0.04, pantry pest post is the closest); millipede 3,600 (no CPC, mixed intent).",
+  "queue_rank": "6 of 12 in blog-queue.json (11-08), 'what are pack rats', queued for Scottsdale; moved to Apache Junction because its rodent page is in striking distance (19.6) and that is the GBP city. Items 1 to 5 are published or already covered.",
+  "source": "live DataForSEO via Zapier 2027-01-01",
+  "money_page_linked": "/apache-junction-az/pest-and-termite/rodent-exclusion",
+  "striking_distance_linked": [
+   "/apache-junction-az/pest-and-termite/rodent-exclusion (19.6)",
+   "/apache-junction-az (15.9)",
+   "/apache-junction-az/pest-and-termite (23.5)",
+   "/san-tan-valley-az/pest-and-termite/rodent-exclusion (21.3)"
+  ],
+  "serp_type": "informational (live DataForSEO SERP 2027-01-01, Phoenix, mobile, depth 20): Wikipedia, university extension, museum and identification pages, people also ask and video; no local pack in the returned item types. The regular endpoint may not report AI Overviews, so that is not confirmed.",
+  "gate": "topic-check exit 1, reviewed by hand: its hits are the Tucson rodent service post (ranks only for 'pack rat ... tucson' queries, positions 28 to 40) and the Gold Canyon kissing bug post (different question). No page targets 'what are pack rats' and no identification or nest query has impressions in the live GSC feed. The post does not target Tucson or 'pack rat control {city}' and links to both posts.",
+  "information_gain": "Pack rat vs roof rat vs mouse by tail, belly and first sign; the two University of Arizona publications disagree on legal status, stated openly; what to check after a home or RV sits closed all summer.",
+  "sources": [
+   "https://extension.arizona.edu/sites/extension.arizona.edu/files/attachment/Packrats-Shaku.pdf",
+   "https://extension.arizona.edu/sites/extension.arizona.edu/files/attachment/Woodrats.pdf",
+   "https://www.extension.arizona.edu/node/1770",
+   "https://www.cdc.gov/healthy-pets/rodent-control/clean-up.html"
+  ],
+  "word_count": 1899,
+  "internal_links": 10,
+  "images": [
+   "/images/photos/tech-outdoor-service.jpg",
+   "/images/photos/tech-chuck-with-truck.jpg"
+  ],
+  "h2": 9,
+  "faq": 6
  }
 ]

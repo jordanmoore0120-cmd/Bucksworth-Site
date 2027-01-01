@@ -7,6 +7,42 @@
 import type { ContentBlock } from "./content-overrides";
 
 const NOTES: Record<string, ContentBlock> = {
+  /* 2027-01-01 (site-task 167, GSC feed, 28 days to 2026-12-29, 0 clicks): these pages rank near page 1 for "pack rat control {city}"
+     but said "pack rats" only in the service description. Vail 48 imp at 5.8, Marana 51 at 10.6, Oro Valley 28 at 23.0, Catalina
+     Foothills 16 at 7.1. Biology from UA Cooperative Extension (Packrats-Shaku.pdf 2023, Woodrats.pdf 2022); service facts from
+     services.ts; places from neighborhoods.ts. Do not copy to a city without its own pack rat queries. */
+  "vail-az/pest-and-termite/rodent-exclusion": {
+    heading: "Need Pack Rat Control in Vail?",
+    paragraphs: [
+      "Yes, we handle pack rat control in Vail. A technician finds the nest and the places the rats are getting in, traps and removes them, cleans up the contaminated area, then seals the gaps. Call (520) 284-9930 for a free rodent inspection.",
+      "Vail gives pack rats what they like best: cactus, brush and quiet places to build. On semi-rural lots around Rocking K Ranch and near Saguaro National Park East, check sheds, wood piles, horse trailers and any vehicle that sits for weeks. In Del Lago, start with the prickly pear and cholla closest to the house, then the garage door seal and the spot where the AC lines enter the wall.",
+      "A pack rat nest looks like a heap of sticks, cactus pieces and trash, and University of Arizona Cooperative Extension puts ground nests at 3 to 5 feet across. Don't rake one apart yourself. Nests can hold kissing bugs, ticks, fleas and droppings that carry disease, and dry sweeping puts that dust in the air.",
+    ],
+  },
+  "marana-az/pest-and-termite/rodent-exclusion": {
+    heading: "How Does Pack Rat Control Work in Marana?",
+    paragraphs: [
+      "Pack rat control in Marana takes three steps: trap and remove the rats, clean up the nest area, and seal the house so the next one can't get in. Trapping alone doesn't last, because an empty nest next to good food can attract a new rat. Call (520) 284-9930 and we'll inspect for free.",
+      "Where we look depends on the lot. Continental Ranch homes border desert washes, so the first stop is the back wall, the landscape rock and anything stored along the side yard. In the Tortolita foothills around Dove Mountain, pack rats nest in cholla and boulder piles and then explore garages. By the farm fields near Gladden Farms, rodents can also move toward houses when a field is cleared, so garage doors and utility openings matter most.",
+      "Not sure which rodent you have? A pack rat has a furry tail, big ears and a pale belly and feet. A roof rat's tail is scaly and nearly bare. Roof rats climb to attics, while pack rats usually build a stick nest outside first. We treat both, along with mice, and the inspection tells us which plan fits.",
+    ],
+  },
+  "oro-valley-az/pest-and-termite/rodent-exclusion": {
+    heading: "Who Handles Pack Rats and Rodent Control in Oro Valley?",
+    paragraphs: [
+      "Bucksworth handles pack rat removal and rodent control across Oro Valley, in 85737 and 85755. We inspect the yard, garage and roofline, trap and remove the rodents, sanitize, and close the entry points. Call (520) 284-9930 for a free inspection.",
+      "Pusch Ridge and Catalina State Park put wild desert right beside the neighborhoods. In Rancho Vistoso, look where the landscaping meets open desert or a golf course edge. In Canada Hills, check under decks and around boulders on sloped lots. In Sun City Oro Valley, pay attention to a second car, golf cart or RV that sits while you travel, since pack rats build in engine compartments of vehicles that are rarely driven and chew the wiring.",
+      "Three habits make a yard less inviting: pick up fallen fruit and mesquite pods, keep cactus and dense shrubs away from the walls of the house, and open the hood of a parked car every week or two. If you find sticks or cactus pieces on the engine, don't start it. Call us first.",
+    ],
+  },
+  "catalina-foothills-az/pest-and-termite/rodent-exclusion": {
+    heading: "Pack Rat Control in the Catalina Foothills: What to Expect",
+    paragraphs: [
+      "On our first visit for pack rat control in the Catalina Foothills, a technician walks the property for nests, checks the house for openings and tells you which problem to fix first. Then we trap, remove, sanitize and seal. Call (520) 284-9930 to set up a free inspection.",
+      "Large desert lots near Ventana Canyon, Sabino Canyon and Skyline Country Club are natural pack rat country, so the goal isn't to clear every nest in sight. The ones that matter are against the house, under a guest house or shed, in a pool equipment area or beside the driveway. Nests farther out in natural desert can often be left alone.",
+      "Pack rats also bring company. University of Arizona entomologists list their nests as common breeding sites for kissing bugs, which can crawl indoors through cracks and bite. If you have found a kissing bug in a bedroom, ask us to look for a nest close to that wall.",
+    ],
+  },
   "apache-junction-az/pest-and-termite/scorpion-control": {
     heading: "What We See on Scorpion Calls in Apache Junction",
     paragraphs: [

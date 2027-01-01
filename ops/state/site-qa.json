@@ -1,7 +1,7 @@
 {
-  "ran_at": "2026-12-31T16:24:01.443Z",
+  "ran_at": "2027-01-01T16:15:20.788Z",
   "base": "https://www.getyourbucksworth.com",
-  "static_only": false,
+  "static_only": true,
   "fails": 1,
   "warns": 21,
   "findings": [
@@ -40,7 +40,7 @@
     {
       "sev": "WARN",
       "check": "service-truth(src)",
-      "where": "src/lib/local-notes.ts:169",
+      "where": "src/lib/local-notes.ts:205",
       "detail": "\"…inter ryegrass. Before we feed a lawn, we look at watering, mowing height and any weeds, because fertilizer on a weedy o…\" (We don't mow.)",
       "fix": "Labels/menus/options: reword to the real service (weed control / treatment). Body copy: OK only as homeowner advice, never as something we do. NEVER change the URL slug (page-identity Rule #1); change the visible label only.",
       "count": 1
@@ -48,7 +48,7 @@
     {
       "sev": "WARN",
       "check": "service-truth(src)",
-      "where": "src/lib/local-notes.ts:192",
+      "where": "src/lib/local-notes.ts:228",
       "detail": "\"…s mean more open ground, more irrigation and more weed seed blowing in from fields and the Queen Creek Wash. Most of the…\" (We don't do leaf blowing / yard cleanup.)",
       "fix": "Labels/menus/options: reword to the real service (weed control / treatment). Body copy: OK only as homeowner advice, never as something we do. NEVER change the URL slug (page-identity Rule #1); change the visible label only.",
       "count": 1

@@ -88,7 +88,7 @@ export const NEIGHBORHOODS: Record<string, CityNeighborhoods> = {
     neighborhoods: [
       { name: "ASU Campus Area", zips: ["85281"], desc: "Dense housing near Arizona State University with apartment-specific pest challenges." },
       { name: "South Tempe", zips: ["85284"], desc: "Family neighborhoods with established trees, block walls, and seasonal roof rat pressure." },
-      { name: "The Lakes", zips: ["85282"], desc: "Lakefront community where water features attract mosquitoes and create humid microclimate." },
+      { name: "The Lakes", zips: [], desc: "Lakefront community where water features attract mosquitoes and create humid microclimate." },
       { name: "Tempe Royal Palms", zips: ["85283"], desc: "Established central Tempe neighborhood with older homes needing termite and HVAC service." },
       { name: "Papago Park Area", zips: ["85281"], desc: "Near the park and zoo, where desert wildlife migrates into residential areas." },
     ],
