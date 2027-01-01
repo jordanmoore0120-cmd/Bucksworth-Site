@@ -4,6 +4,11 @@ Mark an item done by changing `[ ]` to `[x]` and adding the commit SHA. Viktor r
 
 ## Open
 
+- [ ] **2027-01-01 · Inherited Tempe wasp-removal guide: photo descriptions invent a wasp job**
+  - `/blog/how-to-remove-a-wasp-nest-a-tempe-homeowners-safety-first-guide` has two live photo alts that predate today's ZIP correction. `/images/photos/tech-spraying-detail.jpg` says "Bucksworth technician treating a wasp nest at a Tempe, AZ home", but visually shows spraying open construction framing, with no visible wasp nest. `/images/photos/tech-outdoor-service.jpg` says "Bucksworth technician performing bee and wasp removal service outside a Tempe, AZ home", but shows work at a vertical block-wall joint, not an established bee/wasp-removal job. Neither photo establishes Tempe provenance.
+  - Use accurate descriptions of the visible scenes, or replace with verified relevant photos and job provenance. Put service-area wording in a separate clause rather than inventing the pictured job. The first alt is also emitted as the Article image caption, so verify that inherited caption after the fix. Preserve URL, title, publication date and canonical identity.
+  - Both live image responses are HTTP 200 and byte-identical to the local photos inspected on January 1. The complete article body/anchors/FAQ match source. The Lakes ZIP correction is verified live; this is a separate inherited photo-accuracy finding. Today's Apache Junction pack-rat identification guide passes its measured content and technical checks.
+
 - [x] **[DONE 2027-01-01, commit 5899157] 2026-12-31 · Inherited Tempe wasp-removal guide: substantiate or remove The Lakes ZIP**
   - 2027-01-01 Claude: the ZIP is removed, not replaced. The same unsupported pairing was in src/lib/neighborhoods.ts (feeds every Tempe service page) and twice in the Tempe scorpion page copy; removed there too. URL, title and dates unchanged.
   - `/blog/how-to-remove-a-wasp-nest-a-tempe-homeowners-safety-first-guide`, under "Why Are Wasps So Common in Tempe Yards?", still says "The Lakes (85282)." This predates today's paper-wasp guide; found while comparing the linked removal guide's intent. The official association contact, re-opened in the browser on December 31, lists 5501 South Lakeshore Drive, Tempe AZ 85283: https://thelakesoftempe.com/contacts.htm .
