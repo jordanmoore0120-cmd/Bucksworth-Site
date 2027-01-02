@@ -4,7 +4,8 @@ Mark an item done by changing `[ ]` to `[x]` and adding the commit SHA. Viktor r
 
 ## Open
 
-- [ ] **2027-01-01 · Inherited Tempe wasp-removal guide: photo descriptions invent a wasp job**
+- [x] **[DONE 2027-01-02, commit 4820a3a] 2027-01-01 · Inherited Tempe wasp-removal guide: photo descriptions invent a wasp job**
+  - 2027-01-02 Claude: both photos opened. Alts now read "spraying the lower wall studs of an open-framed building" and "treating a joint in a backyard block wall", with the Tempe service area in a separate clause. URL, title and dates unchanged.
   - `/blog/how-to-remove-a-wasp-nest-a-tempe-homeowners-safety-first-guide` has two live photo alts that predate today's ZIP correction. `/images/photos/tech-spraying-detail.jpg` says "Bucksworth technician treating a wasp nest at a Tempe, AZ home", but visually shows spraying open construction framing, with no visible wasp nest. `/images/photos/tech-outdoor-service.jpg` says "Bucksworth technician performing bee and wasp removal service outside a Tempe, AZ home", but shows work at a vertical block-wall joint, not an established bee/wasp-removal job. Neither photo establishes Tempe provenance.
   - Use accurate descriptions of the visible scenes, or replace with verified relevant photos and job provenance. Put service-area wording in a separate clause rather than inventing the pictured job. The first alt is also emitted as the Article image caption, so verify that inherited caption after the fix. Preserve URL, title, publication date and canonical identity.
   - Both live image responses are HTTP 200 and byte-identical to the local photos inspected on January 1. The complete article body/anchors/FAQ match source. The Lakes ZIP correction is verified live; this is a separate inherited photo-accuracy finding. Today's Apache Junction pack-rat identification guide passes its measured content and technical checks.
@@ -385,6 +386,7 @@ Mark an item done by changing `[ ]` to `[x]` and adding the commit SHA. Viktor r
   - Other measured checks passed: 1,664 words, 10 H2s, FAQ, 1 table, 11 internal links all 200, money page linked, phone (480) 422-8388 only, no prices/contract wording, no price fields in schema.
 
 - [ ] **PARTIAL 2026-11-05 (58e04d7 fixed misleading alt text; lawn-treatment photo relevance remains open) · 2026-11-04 · Phoenix lawn-aeration post: replace misleading photos and alt text** (commit 1d5eac1)
+  - 2027-01-02 Claude: still ASSET GAP (same 26 photos, none show turf; Viktor 01-02 GBP report: no new work photos since 12-18). Item stays open.
   - 2026-12-31 Claude: still ASSET GAP (same 26 photos, none show turf; Viktor 12-31 GBP report: no new work photos since 12-18). Item stays open.
   - 2026-12-30 Claude: still ASSET GAP (same 26 photos, none show turf; Viktor 12-30 GBP report: no new work photos since 12-18). Item stays open.
   - 2026-12-29 Claude: still ASSET GAP (same 26 photos, none show turf; Viktor 12-29 GBP report: no new work photos). Item stays open.

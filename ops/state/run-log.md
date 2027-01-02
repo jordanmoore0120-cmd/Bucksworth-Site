@@ -378,3 +378,16 @@ One line per agent action: `YYYY-MM-DD HH:MM | agent | task | what changed | com
 - Validation: `next build` PASS, tsc PASS, url-guard prepush PASS, site-qa --static 1 pre-existing FAIL + 21 WARN (browser run not done), 46/46 checked pages OK locally, 123/123 links on three key pages 200. Lighthouse mobile (local): 77 to 79 on changed pages, 78 on an untouched one; below the 90 budget (task 161).
 - Connectors: DataForSEO ok again (3 volume pulls, 1 SERP) · GBP ok (Phoenix 4.9 / 2,038, Tucson 4.9 / 401; the 10 reviews read on each are all replied to) · Drive GSC + GA4 feed ok · Slack read ok (no messages in Jordan's own words in 48h) · Google Ads, FB, IG and the Zapier GA4 app not tested.
 - Live: 46/46 checked pages (all 35 city pages, 4 rodent pages, Marana weed hub, new post, Tempe pages, sitemap) return 200 on www with the new text.
+
+## 2027-01-02 · Daily site + blog (Claude)
+- Fix-list (4820a3a): Tempe wasp guide photo alts now describe the photos. Phoenix aeration photo item: still ASSET GAP.
+- site-tasks 160 (step 3, finished), 170, 171, 172, 173 done (all 4820a3a). Leave the Gilbert rodent and Tucson bee/wasp pages alone until 2027-01-16.
+- Task 165 check (not final): 12-16 to 12-30 averages 13.5 clicks a day, still at the lower level. Recheck after 01-10 as planned.
+- site-task 174 (fb53fed): the desktop Services menu offered AC and plumbing on Tucson-area pages; now filtered by branch. 175 opened for Jordan (desktop header phone is always Phoenix).
+- Blog: "What Do Carpenter Ants Look Like?" (San Tan Valley; 'carpenter ants' AZ 1,600/mo, 'carpenter ant exterminator' 590; live DataForSEO). Not in blog-queue. topic-check exit 0. SERP informational with AI Overview. Sources UC IPM and UA Cooperative Extension (3). ~1,900 words, 9 H2, 6 FAQ, 2 tables, 2 photos, 11 internal links.
+- Skipped: bed bug pages for Apache Junction, Coolidge, Avondale and others. "bed bug exterminators in {city}, az" shows 140 to 260 impressions each at positions 2 to 19 with 0 clicks, and DataForSEO returned no AZ volume for the Apache Junction versions, so the impressions may not be real customers.
+- Lesson: cities.ts population is a string like "275K". Parse the K/M suffix before comparing. site-qa also reads code comments, so don't put CPC dollar figures in src/.
+- Validation: `next build` PASS, tsc PASS, url-guard prepush PASS, site-qa --static 1 pre-existing FAIL + 21 WARN. Lighthouse mobile (local): new post 77, Gilbert rodent 76, untouched Chandler rodent 78; below the 90 budget (task 161).
+- Connectors: DataForSEO ok (2 volume pulls, 2 SERPs) · GBP ok (Phoenix 4.9 / 2,038, Tucson 4.9 / 401; the 10 reviews read on each are all replied to) · Drive GSC feed ok (generated 01-02, 0 errors) · Slack read ok (no messages in Jordan's own words in 48h) · Google Ads, FB, IG and the Zapier GA4 app not tested.
+- Live: 1,516 URLs (new post, Tempe guide, the 433 edited posts, 1,080 service pages, sitemap) return 200 on www with no 4.8 rating left; 145/145 links and images on the three key pages 200.
+- site-qa browser mode works here with `ln -s "$(npm root -g)/playwright" node_modules/playwright`, then `--url` per page in parallel. Run on 4 pages today (home, Gilbert rodent, Tucson bee/wasp, new post). It found task 174. The full sample run did not finish within 2 minutes.
