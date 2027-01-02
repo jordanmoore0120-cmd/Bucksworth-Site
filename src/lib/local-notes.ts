@@ -67,10 +67,15 @@ const NOTES: Record<string, ContentBlock> = {
       "Rodent work in Chandler looks different from one side of the city to the other. In Andersen Springs (85224, 85226), near Chandler Fashion Center, mature trees and dense shrubs give roof rats cover and a path onto the roof, so we check roof vents, eaves and where branches touch the house. In Ocotillo (85248, 85249), the lakes and desert edge bring more rodent traffic into yards and garages. In Chandler Heights, on the semi-rural southern border, we also look at sheds, wood piles and block walls. Whatever the neighborhood, we remove the rodents first, then seal the gaps they used so they can't come back in.",
     ],
   },
+  /* 2027-01-02 (site-task 171, GSC feed, 28 days to 2026-12-30, 0 clicks): "rodent control gilbert az" 104 imp at 20.8, "rodent control
+     gilbert" 88 at 19.1, "rat exterminator gilbert" 27 at 15.7. AZ volume 170/mo (480 in Oct 2026) (DataForSEO).
+     The page said "exclusion" but never answered "rodent control" or "rat exterminator". */
   "gilbert-az/pest-and-termite/rodent-exclusion": {
-    heading: "What We See on Rodent Calls in Gilbert",
+    heading: "Who Handles Rodent Control in Gilbert, AZ?",
     paragraphs: [
-      "In Gilbert, rodent pressure tends to follow water and trees. Val Vista Lakes (85234, 85295) is a lakefront community where water features draw rodents into yards, and Cooley Station's mature trees give roof rats a way onto the roof. Higley and Agritopia (85236, 85296) were farmland not long ago, and rodents that lived in the fields now live beside homes. At Power Ranch and Seville on the southeast edge, desert-side lots bring pack rats close to garages and block walls. Our technicians trap and remove first, then seal roof vents, garage door gaps and utility openings, the entry points we find most often on Gilbert homes.",
+      "Bucksworth does. Our rodent control in Gilbert covers the whole job: a free inspection, trapping and removing the rats or mice, cleaning up the contaminated area, and sealing the openings. If you searched for a rat exterminator in Gilbert, this is the page you want. Call (480) 422-8388.",
+      "In Gilbert, rodent pressure tends to follow water and trees. Val Vista Lakes (85234, 85295) is a lakefront community where water features draw rodents into yards, and Cooley Station's mature trees give roof rats a way onto the roof. Higley and Agritopia (85236, 85296) were farmland not long ago, and rodents that lived in the fields now live beside homes. At Power Ranch and Seville on the southeast edge, desert-side lots bring pack rats close to garages and block walls. Our technicians trap and remove first, then seal roof vents, garage door gaps and utility openings, which are common ways in.",
+      "Not sure what you have? Scratching overhead at night points to roof rats. A pile of sticks and cactus near a wall or under a parked vehicle points to pack rats. Small droppings in a pantry or drawer usually mean mice. Before we arrive, pick up fallen citrus, bring pet food inside at night, and take a photo of any droppings instead of sweeping them, because dry sweeping can put germs in the air.",
     ],
   },
   "tucson-az/pest-and-termite/rodent-exclusion": {
@@ -91,9 +96,14 @@ const NOTES: Record<string, ContentBlock> = {
       "Ant problems in Mesa change with the setting. In Dobson Ranch (85202) and Alta Mesa (85204), mature landscaping and irrigated yards keep ant colonies close to the house, and trails show up along patios, kitchens and bathrooms. In Las Sendas, Red Mountain and Eastmark, where homes sit next to open desert, we see more harvester ant mounds in gravel yards and along sidewalks. Before we treat, our technicians identify the ant, because baits that work on one species can be ignored by another. Then we follow the trails back toward the nest and treat the colony, the trails and the entry points.",
     ],
   },
+  /* 2027-01-02 (site-task 172, GSC feed, 28 days to 2026-12-30, 0 clicks): "wasp removal tucson" 48 imp at 12.6, "wasp nest removal
+     tucson" 43 at 17.6, "tucson wasp removal" 33 at 14.4. AZ volume 50/mo (140 in Nov 2026) (DataForSEO).
+     The page talked almost only about bees. */
   "tucson-az/pest-and-termite/bee-wasp-removal": {
-    heading: "What We See on Bee and Wasp Calls in Tucson",
+    heading: "Need Wasp Removal in Tucson?",
     paragraphs: [
+      "Yes, we do wasp removal in Tucson. A technician identifies what built the nest, treats and removes it, then treats the spot so wasps are less likely to rebuild there. Keep kids and pets away from it, and call (520) 284-9930 with the location and a photo if you can take one from a safe distance.",
+      "Paper wasp nests are open and umbrella-shaped, and they usually hang under eaves, patio covers, playsets and grill lids. Yellowjackets often nest out of sight, in the ground or inside a wall, so you notice steady traffic at one hole instead of a nest. Don't plug that hole or pour anything into it. That can leave angry wasps looking for another way out, sometimes into the house.",
       "Bee and wasp calls in Tucson come from two kinds of homes. In older central neighborhoods like Sam Hughes (85716), Midtown (85711, 85712) and South Tucson, older construction has more gaps, so bees often move into wall voids, attics and eaves. On the desert edge, in Rita Ranch (85747), Tanque Verde (85749) and the Catalina Foothills (85718), we find hives in meter boxes, irrigation valve boxes, sheds and block walls, and paper wasp nests under patio covers. Bees in Arizona can be defensive, so don't spray or seal a hive yourself. We find where the bees go in, remove the hive or nest, and treat the spot so a new colony is less likely to move in.",
     ],
   },

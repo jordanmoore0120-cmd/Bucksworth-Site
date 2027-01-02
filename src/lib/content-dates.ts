@@ -15,6 +15,7 @@
  *  - 2026-12-30: exterminator/service sections on Tucson and Surprise bed bug and Phoenix rodent pages
  *  - 2026-12-31: exterminator section on the Paradise Valley pest hub, weed control section on the Queen Creek weed hub
  *  - 2027-01-01: pack rat sections on the Vail, Marana, Oro Valley and Catalina Foothills rodent pages, year-round section on the Marana weed hub
+ *  - 2027-01-02: rodent control section on the Gilbert rodent page, wasp removal section on the Tucson bee/wasp page
  *  - 2026-10-10 86d1433: "How to choose a pest control company" table on pest hubs
  */
 
@@ -45,6 +46,8 @@ const SUB_SERVICE_MODIFIED: Record<string, string> = {
   "marana-az/pest-and-termite/rodent-exclusion": "2027-01-01",
   "oro-valley-az/pest-and-termite/rodent-exclusion": "2027-01-01",
   "catalina-foothills-az/pest-and-termite/rodent-exclusion": "2027-01-01",
+  "gilbert-az/pest-and-termite/rodent-exclusion": "2027-01-02",
+  "tucson-az/pest-and-termite/bee-wasp-removal": "2027-01-02",
 };
 const SUB_SERVICE_DEFAULT = "2026-10-07";
 

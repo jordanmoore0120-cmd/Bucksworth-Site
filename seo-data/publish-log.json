@@ -1720,5 +1720,37 @@
   ],
   "h2": 9,
   "faq": 6
+ },
+ {
+  "date": "2027-01-02",
+  "slug": "what-do-carpenter-ants-look-like-what-san-tan-valley-homeowners-should-know-about-big-ants-sawdust-and-termites",
+  "city": "san-tan-valley-az",
+  "vertical": "pest-and-termite",
+  "sub_service": "ant-control (carpenter ant identification)",
+  "target_question": "what do carpenter ants look like (carpenter ants / carpenter ants arizona / carpenter ants vs termites / how to get rid of carpenter ants)",
+  "az_volume": "'carpenter ants' 1,600/mo (590 in Jan 2026, 2,400 June to Aug), 'carpenter ant exterminator' 590, 'carpenter ants arizona' 110, 'how to get rid of carpenter ants' 110, 'carpenter ants vs termites' 70, 'what do carpenter ants look like' 70. Live DataForSEO Google Ads volume, Arizona, 2027-01-02.",
+  "queue_rank": "none. Every remaining blog-queue.json item (11-08) is published or overlaps an existing post, except 'how many legs do scorpions have' (210/mo, close to the Queen Creek arachnid post).",
+  "source": "live DataForSEO via Zapier 2027-01-02",
+  "money_page_linked": "/san-tan-valley-az/pest-and-termite/ant-control",
+  "striking_distance_linked": [
+   "/san-tan-valley-az/pest-and-termite/ant-control (18.8; 'ant control san tan valley' 73 imp at 15.3)"
+  ],
+  "serp_type": "informational (live DataForSEO SERP for 'carpenter ants arizona', 2027-01-02, Phoenix, mobile, depth 20): AI Overview, people also ask, identification guides and extension pages, with a local pack lower down.",
+  "gate": "topic-check exit 0 for 'carpenter ants': no existing URL owns it. Live GSC feed has only 'carpenter ant treatment tucson' (15 imp at 8.4, Tucson ant page) and one near-me query; both are service intent. Earlier runs skipped the topic for low winter volume. Rejected today: wolf spider 12,100 (five existing wolf spider posts), german cockroach, roof rats, fire ants, sewer roach, bed bug bites, subterranean and flying termites (own posts).",
+  "information_gain": "What-you-notice table that separates a stray worker from a nest; why large ants indoors in winter deserve attention (Arizona Extension: outdoor colonies forage in spring and summer); the 300-foot satellite nest distance applied to San Tan Valley lots.",
+  "sources": [
+   "https://ipm.ucanr.edu/home-and-landscape/carpenter-ants/",
+   "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1677-2015.pdf",
+   "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1369.pdf",
+   "https://extension.arizona.edu/sites/extension.arizona.edu/files/attachment/Ants.pdf"
+  ],
+  "word_count": 1907,
+  "internal_links": 11,
+  "images": [
+   "/images/photos/tech-residential-service.jpg",
+   "/images/photos/tech-treating-home.jpg"
+  ],
+  "h2": 9,
+  "faq": 6
  }
 ]

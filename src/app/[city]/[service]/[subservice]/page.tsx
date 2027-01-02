@@ -85,11 +85,11 @@ const SUB_META: Record<string, string> = {
   "marana-az/weed-and-lawn-care/pre-emergent-weed-control": "Pre-emergent weed control in Marana, AZ 85653 and 85658 for gravel yards in Continental Ranch, Dove Mountain and Gladden Farms. Stop weeds before they sprout. Call (520) 284-9930.",
   "tucson-az/pest-and-termite/rodent-exclusion": "Rodent and pack rat exclusion in Tucson, AZ. We remove rats and mice, then seal entry points on homes from Sam Hughes to Tanque Verde. Call (520) 284-9930 for a free inspection.",
   "chandler-az/pest-and-termite/rodent-exclusion": "Rodent exclusion in Chandler, AZ for homes in Ocotillo, Andersen Springs and Chandler Heights. We remove rats and mice, then seal the gaps they use. Call (480) 422-8388 for a free inspection.",
-  "gilbert-az/pest-and-termite/rodent-exclusion": "Rodent exclusion in Gilbert, AZ for homes in Val Vista Lakes, Cooley Station and Power Ranch. We remove rats and mice, then seal the gaps they use. Call (480) 422-8388 for a free inspection.",
+  "gilbert-az/pest-and-termite/rodent-exclusion": "Rodent control in Gilbert, AZ: we trap and remove roof rats, pack rats and mice, then seal the gaps they use. Free inspection. Call (480) 422-8388.",
   "mesa-az/pest-and-termite/mosquito-control": "Mosquito control in Mesa, AZ for yards near Dobson Ranch Lake, Red Mountain Park and Superstition Springs. We find standing water and treat where mosquitoes rest. Call (480) 422-8388.",
   "mesa-az/pest-and-termite/ant-control": "Ant control in Mesa, AZ from Dobson Ranch to Las Sendas and Eastmark. We find the colony and treat trails, nests and entry points. Call (480) 422-8388 for a free inspection.",
   "phoenix-az/pest-and-termite/spider-prevention": "Spider control in Phoenix, AZ for black widows and other spiders in block walls, garages and patios, from Arcadia to Desert Ridge. Call (480) 422-8388 for a free inspection.",
-  "tucson-az/pest-and-termite/bee-wasp-removal": "Bee and wasp removal in Tucson, AZ: hives in walls, eaves and meter boxes, paper wasp and yellowjacket nests, from Midtown to Rita Ranch and Tanque Verde. Call (520) 284-9930.",
+  "tucson-az/pest-and-termite/bee-wasp-removal": "Wasp removal and bee removal in Tucson, AZ: nests under eaves and patio covers, hives in walls and meter boxes, from Midtown to Rita Ranch. Call (520) 284-9930.",
   "phoenix-az/weed-and-lawn-care/gravel-rock-yard-maintenance": "Gravel and rock yard weed control in Phoenix, AZ: pre-emergent to stop new weeds plus post-emergent sprays on what's already up, from Arcadia to Desert Ridge. Call (480) 422-8388.",
   "tucson-az/pest-and-termite/mosquito-control": "Mosquito control in Tucson, AZ after monsoon rains. We find standing water and treat where mosquitoes rest, from Sam Hughes and Midtown to Tanque Verde. Call (520) 284-9930.",
   "apache-junction-az/pest-and-termite/bee-wasp-removal": "Bee and wasp removal in Apache Junction, AZ 85119 and 85120: hives in walls, eaves and sheds, plus wasp nests, near the Superstitions and the Apache Trail. Call (480) 422-8388.",
@@ -463,12 +463,13 @@ function buildContent(
     : `The Tucson basin sits at 2,600 feet elevation where the Santa Cruz River corridor and five surrounding mountain ranges create a unique microclimate. ${cityName} in ${county} County experiences intense monsoon storms from July through September that bring flash flooding, humidity spikes, and rapid pest migration.`;
 
   // Population-based community description
-  const popNum = parseInt(population.replace(/[^0-9]/g, ""));
+  // cities.ts stores "275K" / "1.6M"; reading only the digits made Gilbert, Mesa and Phoenix "tight-knit" (site-task 173).
+  const popNum = parseFloat(population) * (/M/i.test(population) ? 1_000_000 : /K/i.test(population) ? 1_000 : 1);
   const communityType = popNum > 200000
-    ? `As one of Arizona's largest cities with approximately ${population} residents, ${cityName} has an enormous range of housing stock — from 1960s ranch homes to brand-new master-planned communities`
+    ? `As one of Arizona's largest cities with approximately ${population} residents, ${cityName} has a wide range of housing, from older single-story homes to newer master-planned communities`
     : popNum > 50000
     ? `${cityName}'s growing population of approximately ${population} residents means a mix of established neighborhoods and new construction, each presenting different ${svc} challenges`
-    : `${cityName} is a tight-knit community of approximately ${population} residents where neighbors share recommendations and word of mouth matters — which is exactly why Bucksworth maintains a 4.8-star rating here`;
+    : `${cityName} is a tight-knit community of approximately ${population} residents where neighbors share recommendations and word of mouth matters, and Bucksworth holds a 4.9-star rating on Google`;
 
   return [
     {
