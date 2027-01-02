@@ -261,7 +261,8 @@ export default function Header() {
               {servicesOpen && (
                 <div className="nav-mega">
                   <div className="mega-services-grid">
-                    {SERVICES.map((svc) => (
+                    {/* branchServices, not SERVICES: no AC or plumbing in the Tucson menu (site-task 174) */}
+                    {branchServices.map((svc) => (
                       <div key={svc.slug} className="mega-svc-col">
                         <Link
                           href={`/${branchCitySlug}/${svc.slug}`}
